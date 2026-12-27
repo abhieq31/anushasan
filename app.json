@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Anushasan",
+    "slug": "anushasan",
+    "version": "0.1.0",
+    "scheme": "anushasan",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F5F2EA",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "name": "Anushasan",
+      "shortName": "Anushasan",
+      "backgroundColor": "#F5F2EA",
+      "themeColor": "#3D4F2F"
+    },
+    "plugins": ["expo-router"]
+  }
+}

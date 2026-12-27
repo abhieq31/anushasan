@@ -1,0 +1,72 @@
+[
+  {
+    "key": "professional_knowledge",
+    "title": "Professional Knowledge",
+    "one_line": "",
+    "verses": ["4.38", "4.39"],
+    "orders": []
+  },
+  {
+    "key": "decision",
+    "title": "Decision",
+    "one_line": "",
+    "verses": ["2.3", "2.31", "18.73"],
+    "orders": []
+  },
+  {
+    "key": "justice_impartiality",
+    "title": "Justice & Impartiality",
+    "one_line": "",
+    "verses": ["5.18", "6.9"],
+    "orders": []
+  },
+  {
+    "key": "moral_courage",
+    "title": "Moral Courage",
+    "one_line": "",
+    "verses": ["3.35", "2.33"],
+    "orders": []
+  },
+  {
+    "key": "physical_courage",
+    "title": "Physical Courage",
+    "one_line": "",
+    "verses": ["2.14", "2.56"],
+    "orders": []
+  },
+  {
+    "key": "loyalty",
+    "title": "Loyalty",
+    "one_line": "",
+    "verses": ["3.11"],
+    "orders": []
+  },
+  {
+    "key": "human_touch",
+    "title": "Human Touch",
+    "one_line": "",
+    "verses": ["12.13"],
+    "orders": []
+  },
+  {
+    "key": "discipline",
+    "title": "Discipline",
+    "one_line": "",
+    "verses": ["3.8", "6.16", "6.17", "6.26", "6.35", "17.14", "17.15", "17.16"],
+    "orders": []
+  },
+  {
+    "key": "character",
+    "title": "Character",
+    "one_line": "",
+    "verses": ["6.5", "6.6", "16.4"],
+    "orders": []
+  },
+  {
+    "key": "self_confession",
+    "title": "Self-Confession",
+    "one_line": "",
+    "verses": ["6.5", "2.62", "2.63"],
+    "orders": []
+  }
+]

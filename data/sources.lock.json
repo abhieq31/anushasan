@@ -1,0 +1,2461 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "scripts/build-gita.ts --write-lock",
+  "sanskritWikisource": {
+    "endpoint": "https://sa.wikisource.org/w/api.php",
+    "license": "Ancient text public domain; Wikisource transcription CC BY-SA 4.0",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "भगवद्गीता/अर्जुनविषादयोगः",
+        "revid": 422481,
+        "timestamp": "2026-12-22T04:52:39Z",
+        "mw_sha1": "c499f145adcbbc940f9488ac3924e151358b35dc",
+        "sha256": "51483adf853ebb21fc1af4de75ed3f4bbd4c77b69727d410ac8d50de4dd70471"
+      },
+      {
+        "chapter": 2,
+        "title": "भगवद्गीता/साङ्ख्ययोगः",
+        "revid": 408369,
+        "timestamp": "2025-04-24T23:57:44Z",
+        "mw_sha1": "e9a33a6e778580fcb142c75cdfc15d07d6c6f0a5",
+        "sha256": "9d365c91e86947c2c0b5b55a852566a7ef029877e78dc5d10358f753111fc3d9"
+      },
+      {
+        "chapter": 3,
+        "title": "भगवद्गीता/कर्मयोगः",
+        "revid": 216838,
+        "timestamp": "2019-11-18T03:16:38Z",
+        "mw_sha1": "1008d1eeafd46380aa546da041d949056e31b31b",
+        "sha256": "b11fad003e4b2bde357de95d8e3df43b554b78888340e06bd8bfebc4cd2802d9"
+      },
+      {
+        "chapter": 4,
+        "title": "भगवद्गीता/ज्ञानकर्मसंन्यासयोगः",
+        "revid": 335464,
+        "timestamp": "2022-04-08T20:26:29Z",
+        "mw_sha1": "065fd84876c67fe88d1c8e5930b2d235e8ad767d",
+        "sha256": "bbfa4b1b448f9e55877042ac2cc810744d7f86e316808d460ee6e882705e5eba"
+      },
+      {
+        "chapter": 5,
+        "title": "भगवद्गीता/कर्मसंन्यासयोगः",
+        "revid": 422511,
+        "timestamp": "2026-12-22T05:36:57Z",
+        "mw_sha1": "bd3eb65f19bd6411ec20ab669708c5e2b3632c81",
+        "sha256": "3f06db7143853c248489905f0b1936068b97dfcba7f5ca9934906085a4819295"
+      },
+      {
+        "chapter": 6,
+        "title": "भगवद्गीता/आत्मसंयमयोगः",
+        "revid": 216842,
+        "timestamp": "2019-11-18T03:20:58Z",
+        "mw_sha1": "68c2904d50635af48f0d5344fdfa428fd5fbe827",
+        "sha256": "5b851da36db9d17cfc3f60ccf4ba155f6dab6fedf819247d7f58b94ad2204c5f"
+      },
+      {
+        "chapter": 7,
+        "title": "भगवद्गीता/ज्ञानविज्ञानयोगः",
+        "revid": 416795,
+        "timestamp": "2026-06-15T23:04:55Z",
+        "mw_sha1": "79f80607a84f04f86fcf4614bd7ee760b46bfa75",
+        "sha256": "1e993ba48d6523ed5495487fdd719e36553dbb313ae226acc8cc56865e596f8b"
+      },
+      {
+        "chapter": 8,
+        "title": "भगवद्गीता/अक्षरब्रह्मयोगः",
+        "revid": 417779,
+        "timestamp": "2026-07-08T00:27:36Z",
+        "mw_sha1": "fe507904fa82a81848385916a465ef3678a337b5",
+        "sha256": "0094d22df14c783706febc5b605fbc43fbaf101e55b03f59edf7fd320ba6a563"
+      },
+      {
+        "chapter": 9,
+        "title": "भगवद्गीता/राजविद्याराजगुह्ययोगः",
+        "revid": 334069,
+        "timestamp": "2022-03-23T08:46:40Z",
+        "mw_sha1": "34c38977d434bc67773ae6999b187fa54aa6a4e1",
+        "sha256": "da8416c1c9d6aad3e74d4cc3b2ff15792b1d82a2b33a93cc127e1f55b69f1b40"
+      },
+      {
+        "chapter": 10,
+        "title": "भगवद्गीता/विभूतियोगः",
+        "revid": 422513,
+        "timestamp": "2026-12-22T05:42:08Z",
+        "mw_sha1": "09cdc9542a1d85eb09b14f905c302edd3a0a011b",
+        "sha256": "7e3f0a96ab4446e44dbd4baabb92895b580ff82c018a8f69fd4a9fc826c72a2e"
+      },
+      {
+        "chapter": 11,
+        "title": "भगवद्गीता/विश्वरूपदर्शनयोगः",
+        "revid": 333355,
+        "timestamp": "2022-03-05T05:12:06Z",
+        "mw_sha1": "a395d44245b47939de9a7334f2b996ee84aaf0b2",
+        "sha256": "2ad8ac994985a68f7c4a699eca8223cc20f1c874f1acefe4684514bd0965a5af"
+      },
+      {
+        "chapter": 12,
+        "title": "भगवद्गीता/भक्तियोगः",
+        "revid": 333675,
+        "timestamp": "2022-03-15T03:56:17Z",
+        "mw_sha1": "9ae09c84821ef197972945b7a5d55a652bd7404b",
+        "sha256": "d485e6d6a238ce59ae88d8b047486fdaf9d870f770ba58d761e80584db14e788"
+      },
+      {
+        "chapter": 13,
+        "title": "भगवद्गीता/क्षेत्रक्षेत्रज्ञविभागयोगः",
+        "revid": 216831,
+        "timestamp": "2019-11-17T13:52:45Z",
+        "mw_sha1": "2a5767408cb1bb50745ce1adf81609cc6b4f3bcc",
+        "sha256": "a5da291f00c33fb369e1a5c10a2423304f3a0dfdedd125085202c6fce5cff49e"
+      },
+      {
+        "chapter": 14,
+        "title": "भगवद्गीता/गुणत्रयविभागयोगः",
+        "revid": 333879,
+        "timestamp": "2022-03-18T22:26:47Z",
+        "mw_sha1": "f28a8fda03b6dc89e620450894b87f73da930975",
+        "sha256": "2b4401565fc5147ee6099e16c47b346eaf029efbab9d0c1e244bd3f4ff9c721c"
+      },
+      {
+        "chapter": 15,
+        "title": "भगवद्गीता/पुरुषोत्तमयोगः",
+        "revid": 422519,
+        "timestamp": "2026-12-22T05:47:54Z",
+        "mw_sha1": "93b1f9cecb9c57db95b7486a84d3f93a2baea462",
+        "sha256": "b1e7ff9ce6f2b0c79da0dfdd9e297cde19df2f2350899df610881699c6feef7e"
+      },
+      {
+        "chapter": 16,
+        "title": "भगवद्गीता/दैवासुरसम्पद्विभागयोगः",
+        "revid": 422521,
+        "timestamp": "2026-12-22T05:50:11Z",
+        "mw_sha1": "b3b05fca68771d25bfb03281ae26e3954343c09d",
+        "sha256": "f88bcdd01aa39a9ed0d466e2612a94ecd1890aaa7bcae772464877a1ef829a75"
+      },
+      {
+        "chapter": 17,
+        "title": "भगवद्गीता/श्रद्धात्रयविभागयोगः",
+        "revid": 422523,
+        "timestamp": "2026-12-22T05:52:09Z",
+        "mw_sha1": "054a883970657e1cd37b2446a05c6e313e538d9a",
+        "sha256": "4fe5060489fb2fc1f4154c921d39d8dd1321406de5259ce30d536fd78e46d9fa"
+      },
+      {
+        "chapter": 18,
+        "title": "भगवद्गीता/मोक्षसंन्यासयोगः",
+        "revid": 422526,
+        "timestamp": "2026-12-22T05:57:33Z",
+        "mw_sha1": "c1d772866238f2c70727f4b2af7c46d03a5b4de0",
+        "sha256": "2ab2fe849f02906c9cef651ca98280edfe270cdf8227665f510836d9110296df"
+      }
+    ]
+  },
+  "englishBesantWikisource": {
+    "endpoint": "https://en.wikisource.org/w/api.php",
+    "license": "Public domain worldwide (1895 / 4th ed. 1922; Annie Wood Besant, d. 1933); Wikisource transcription CC BY-SA 4.0",
+    "edition": "Bhagavad-Gita (Besant 4th edition, 1922) — Page:Bhagavad Gita - Annie Besant 4th edition.djvu/11..274",
+    "discourses": [
+      {
+        "chapter": 1,
+        "pageStart": 11,
+        "pageEnd": 27,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 1",
+        "revid": 9204505,
+        "timestamp": "2019-04-18T09:55:32Z",
+        "mw_sha1": "8ddce9d1eac47fdcb3e2b146ef4f60a8fdbf302c",
+        "sha256": "5fb884b96cad6b0f22097ee428f4da128295bb2fa7d7c961e432b935bc5c958a"
+      },
+      {
+        "chapter": 2,
+        "pageStart": 28,
+        "pageEnd": 55,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 2",
+        "revid": 9206900,
+        "timestamp": "2019-04-19T16:38:57Z",
+        "mw_sha1": "bd9157f575292faad6b2d84284e1f0f13ac64d9b",
+        "sha256": "c25ebb3b0b37d29bd44913e0d90a832e19d80322f0fbf7e42655763d70af56a2"
+      },
+      {
+        "chapter": 3,
+        "pageStart": 56,
+        "pageEnd": 70,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 3",
+        "revid": 9212044,
+        "timestamp": "2019-04-22T01:24:12Z",
+        "mw_sha1": "c4b5aed4f3d075f5f119aa7a942da89e62374485",
+        "sha256": "dc74851cf88caab689e755566a69b71cb530e055f1b0c85a2a04869758265db5"
+      },
+      {
+        "chapter": 4,
+        "pageStart": 71,
+        "pageEnd": 85,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 4",
+        "revid": 9212274,
+        "timestamp": "2019-04-22T06:51:09Z",
+        "mw_sha1": "e8a325a3ce0031a1a34cffac2df373c9b558a84f",
+        "sha256": "b90c04c7d0e50220e2d2d074ca1e726dedcef8a0a8880be0df7ced1e064172c7"
+      },
+      {
+        "chapter": 5,
+        "pageStart": 86,
+        "pageEnd": 96,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 5",
+        "revid": 9233254,
+        "timestamp": "2019-05-02T11:34:55Z",
+        "mw_sha1": "f7c6a8a80aec16bd2e72b825c14918ee92d6a761",
+        "sha256": "ec15b34f85a15259c33a260453fd2c732095103c785cc79ea0bc1384ecdc37ad"
+      },
+      {
+        "chapter": 6,
+        "pageStart": 97,
+        "pageEnd": 112,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 6",
+        "revid": 9444867,
+        "timestamp": "2019-07-16T06:43:58Z",
+        "mw_sha1": "a679cb3271b91689bba3e4509e9420d2dd0e7077",
+        "sha256": "6644b5c5d673698c8978b94828509a51a603857e7d9928e795cd0a0d5f10b8fe"
+      },
+      {
+        "chapter": 7,
+        "pageStart": 113,
+        "pageEnd": 123,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 7",
+        "revid": 9475755,
+        "timestamp": "2019-07-24T12:41:53Z",
+        "mw_sha1": "0eb625e4851c5537125c358a1670db0e49df3729",
+        "sha256": "782570cb84ed5b751f09660c15ac2ae54ae0507f0adaa11a4b1f29cb92b877cf"
+      },
+      {
+        "chapter": 8,
+        "pageStart": 124,
+        "pageEnd": 135,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 8",
+        "revid": 9514547,
+        "timestamp": "2019-08-04T04:17:08Z",
+        "mw_sha1": "e3fe14e11c98d4b67f8c13103b773cf8e5ae92bd",
+        "sha256": "7e6605a12cd6b3a1f7586f5b0d8a293c2b67ca3596ec50436142843e73644b86"
+      },
+      {
+        "chapter": 9,
+        "pageStart": 136,
+        "pageEnd": 147,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 9",
+        "revid": 9813578,
+        "timestamp": "2019-12-30T19:55:27Z",
+        "mw_sha1": "c75bb514dd20d41a88867ee25830d286b9236d2d",
+        "sha256": "cf174722fcc9873832da45924d24e4015ab037c6c4773674179f21ef4f1c46f1"
+      },
+      {
+        "chapter": 10,
+        "pageStart": 148,
+        "pageEnd": 162,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 10",
+        "revid": 9814624,
+        "timestamp": "2019-12-31T11:36:29Z",
+        "mw_sha1": "c0313d208176e75f4b1340c914fede703f5dea4e",
+        "sha256": "1c520dfbe5b514a1f0a32108bed1d7c2cbbc59792a70d62fcb0f6f9c42507900"
+      },
+      {
+        "chapter": 11,
+        "pageStart": 163,
+        "pageEnd": 187,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 11",
+        "revid": 9822557,
+        "timestamp": "2020-01-02T15:23:05Z",
+        "mw_sha1": "7b669f3813d1949a29ebec131c826b3ca2308a4c",
+        "sha256": "b63d6815bbf84f7c9fde74e3fda0744e47b77803c03851d6fad01fd0afb30067"
+      },
+      {
+        "chapter": 12,
+        "pageStart": 188,
+        "pageEnd": 195,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 12",
+        "revid": 9815155,
+        "timestamp": "2019-12-31T17:36:23Z",
+        "mw_sha1": "bae93e4320a78564e734e2cd6e12981c0059de61",
+        "sha256": "dab04cd59d3853655d5e84d4f61577735a30fa44d317df6b3cde11f60c2a20a9"
+      },
+      {
+        "chapter": 13,
+        "pageStart": 196,
+        "pageEnd": 208,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 13",
+        "revid": 9818683,
+        "timestamp": "2020-01-01T16:36:34Z",
+        "mw_sha1": "e31eaa1b3794a52e2a275cb810c24d09bf3f3392",
+        "sha256": "b7387740efb72fdf3a9f682ea681f58ece5107de532027acdb18b54b34891ad8"
+      },
+      {
+        "chapter": 14,
+        "pageStart": 209,
+        "pageEnd": 218,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 14",
+        "revid": 9816245,
+        "timestamp": "2020-01-01T00:07:48Z",
+        "mw_sha1": "7609f651419561ab9ab64f7632b4b927281ae424",
+        "sha256": "9ba6eaae19eeeabdd8748415d04eb480204cfacfec44b67ad5f5540c4ac4e53c"
+      },
+      {
+        "chapter": 15,
+        "pageStart": 219,
+        "pageEnd": 227,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 15",
+        "revid": 9815370,
+        "timestamp": "2019-12-31T20:10:12Z",
+        "mw_sha1": "f107b20cfa462be35c18c871c6b0467a94f44a9d",
+        "sha256": "cf98d708e2ff4f5e2c01759e047e5b5e9ea0c161cb350869a4c0253fcacd6a11"
+      },
+      {
+        "chapter": 16,
+        "pageStart": 228,
+        "pageEnd": 236,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 16",
+        "revid": 11729226,
+        "timestamp": "2021-09-26T21:14:49Z",
+        "mw_sha1": "1151991f13a6b60993ee44cd2425c4de4d879451",
+        "sha256": "66b933d0961dfaeab45f857bda66159d1749e72520decf9ae05900185a4800fd"
+      },
+      {
+        "chapter": 17,
+        "pageStart": 237,
+        "pageEnd": 247,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 17",
+        "revid": 9818224,
+        "timestamp": "2020-01-01T11:46:54Z",
+        "mw_sha1": "c4b3e24a5aa052956236cda55e96065ff2faa42f",
+        "sha256": "afec720a04a06bf08d9cd1733009d2bfd9326494b708b261db11c1314e739b2c"
+      },
+      {
+        "chapter": 18,
+        "pageStart": 248,
+        "pageEnd": 274,
+        "title": "Bhagavad-Gita (Besant 4th)/Discourse 18",
+        "revid": 9823331,
+        "timestamp": "2020-01-02T20:47:56Z",
+        "mw_sha1": "d95512b6c186140e32e1afb296d607436b11492d",
+        "sha256": "2adda408f3b946a8b5a15b92b426819e7ea184baf7c7f3f76f11740c35903fc6"
+      }
+    ],
+    "pages": [
+      {
+        "page": 11,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/11",
+        "revid": 9460956,
+        "timestamp": "2019-07-20T17:11:33Z",
+        "mw_sha1": "04673b15743601527581eff2cfc54294df4ff694",
+        "sha256": "eb5dec1b5f2c4784a4f4e0ea8aed84c8f9f2d8b55b6b9d3931f45c938c09f459"
+      },
+      {
+        "page": 12,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/12",
+        "revid": 15365499,
+        "timestamp": "2025-09-16T18:03:33Z",
+        "mw_sha1": "4163549f7e611f9cd8bb931f8571d070aa437eda",
+        "sha256": "10a3cf8f2bc43ba94f24eeef7c42f44a41f3627bc646349fae10ca4bfa653b33"
+      },
+      {
+        "page": 13,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/13",
+        "revid": 9461240,
+        "timestamp": "2019-07-20T19:48:04Z",
+        "mw_sha1": "bca117a99f12f8a4c7a8c6508f1c07b9d17fb43e",
+        "sha256": "0ad0a2f8e91cc2c7619196775b786e00ca06f5b78f61b9670c899b0268de0440"
+      },
+      {
+        "page": 14,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/14",
+        "revid": 9461252,
+        "timestamp": "2019-07-20T20:08:02Z",
+        "mw_sha1": "05c1115be98cfa1334a9310beb4b1968d3e00bde",
+        "sha256": "34d3ca93237cbefb97b97c6dc4a4ea69778d3fa9f34efdf20fa80de71609f48d"
+      },
+      {
+        "page": 15,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/15",
+        "revid": 9461267,
+        "timestamp": "2019-07-20T20:23:50Z",
+        "mw_sha1": "b7cf31e936170cc6d9fa0443386ea4e02c25a264",
+        "sha256": "539285acecc676a1340f437a9c45369abf2fcb920db6223aabfa4641799d61c0"
+      },
+      {
+        "page": 16,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/16",
+        "revid": 9461310,
+        "timestamp": "2019-07-20T21:06:53Z",
+        "mw_sha1": "12aacd049203221c4b5b70453cfeec03bb07fee1",
+        "sha256": "bf4edf512a6bfa527ce1653de3d8fae2bae435ef8681500ec2260cbcfcf59899"
+      },
+      {
+        "page": 17,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/17",
+        "revid": 9461325,
+        "timestamp": "2019-07-20T21:12:08Z",
+        "mw_sha1": "aaae26b41e3a1965279159096b48052fae346ad5",
+        "sha256": "849115354e3968cd1020db60390c0afef7dfafb6fb38b6eaa761d4204052b6ad"
+      },
+      {
+        "page": 18,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/18",
+        "revid": 9461333,
+        "timestamp": "2019-07-20T21:15:31Z",
+        "mw_sha1": "8aa1ca22606ac4343e86cdb83d4f6298e8110164",
+        "sha256": "a1a2125ae7e2acec2631ac3b2c4e8ee1de84521902e08153e4b0e65566fcfa40"
+      },
+      {
+        "page": 19,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/19",
+        "revid": 9461359,
+        "timestamp": "2019-07-20T21:27:36Z",
+        "mw_sha1": "040a506f38437dbaf140c4134a30056d47fe98db",
+        "sha256": "fec31fc3c225faedb60115814316ee761c6e1d3d7e0b4444361b7722514e05e7"
+      },
+      {
+        "page": 20,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/20",
+        "revid": 9463890,
+        "timestamp": "2019-07-21T13:57:42Z",
+        "mw_sha1": "348f27722f5108ff050fb36618461133b0f17e52",
+        "sha256": "6be7fb5125cbd26a79711e8de96487f29847232f00b95517a80b4a063e58302b"
+      },
+      {
+        "page": 21,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/21",
+        "revid": 9464770,
+        "timestamp": "2019-07-21T23:23:35Z",
+        "mw_sha1": "67366b9d34aa88cb8815a2443bc92fad84007d50",
+        "sha256": "aa4086534a8a69b6b396c05ddbb81676b831c2d38bd1bc7dd81c0c952adb58af"
+      },
+      {
+        "page": 22,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/22",
+        "revid": 9464805,
+        "timestamp": "2019-07-21T23:50:53Z",
+        "mw_sha1": "2569d706d15b17781fd553bcde041e119c9786f3",
+        "sha256": "d50df85e873d3311fcd651209833ff40920f16df50febc3be9ec2f516229c4f5"
+      },
+      {
+        "page": 23,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/23",
+        "revid": 16058924,
+        "timestamp": "2026-06-30T07:48:48Z",
+        "mw_sha1": "d40b1fdba07bc425973ded2a8291a8d94e4aca6e",
+        "sha256": "ee9459ada6ff4fccfe503f17c6ea10f2ff60a1df3722a8f7f1afabb488458d40"
+      },
+      {
+        "page": 24,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/24",
+        "revid": 9209707,
+        "timestamp": "2019-04-21T03:36:04Z",
+        "mw_sha1": "c5631d92892ceed8649650f781bf0e1e30961d7c",
+        "sha256": "7e9908125674c26aec99175784cb124da8135b59b8752286523ca323a31d5f34"
+      },
+      {
+        "page": 25,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/25",
+        "revid": 9209711,
+        "timestamp": "2019-04-21T03:44:40Z",
+        "mw_sha1": "fa52ada4c51d1accc9c637ebe4dc4f874ca029fa",
+        "sha256": "256a9a8204be17209d7e17c86321c43fbed6c16dea15513a7cd8d7e154a01bcb"
+      },
+      {
+        "page": 26,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/26",
+        "revid": 9209713,
+        "timestamp": "2019-04-21T03:52:25Z",
+        "mw_sha1": "f9468fe1d6952ec868ee192fac9fe760fec6493c",
+        "sha256": "6924a0fe2ee9935b7480abcb853ceb5c7b352282babdc2822634e25d8693da84"
+      },
+      {
+        "page": 27,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/27",
+        "revid": 9209714,
+        "timestamp": "2019-04-21T04:01:34Z",
+        "mw_sha1": "be3d9ada4bee2e6d2a9b9d8ae2870242ff4bc92b",
+        "sha256": "689ef4193708c88aafc223171219beb47f87a3eaa210a9df4996e4672be81e63"
+      },
+      {
+        "page": 28,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/28",
+        "revid": 9209720,
+        "timestamp": "2019-04-21T04:09:47Z",
+        "mw_sha1": "0ccd8b24c6ca77b1d6c644f02e2c030018cb4ff3",
+        "sha256": "6d0a2d8d46efcf2c0fee1eabe3a13e8865d42ccc85a9b07b381ea2b4e4f45920"
+      },
+      {
+        "page": 29,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/29",
+        "revid": 9209780,
+        "timestamp": "2019-04-21T05:20:26Z",
+        "mw_sha1": "82cf3ad00596e7e4f19219c225066320d2bdfbe8",
+        "sha256": "179738332e46fe0bb1236ad9c9d56750e7348ecff92e2ad26680975db0383c24"
+      },
+      {
+        "page": 30,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/30",
+        "revid": 9209781,
+        "timestamp": "2019-04-21T05:21:37Z",
+        "mw_sha1": "3c1110456ec31580bd4375f166254f43b34b1175",
+        "sha256": "9f3b96ef9b66eaf2d886a77adb977fc9343aa4b53a1a4012aaff90724a1e382b"
+      },
+      {
+        "page": 31,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/31",
+        "revid": 9209782,
+        "timestamp": "2019-04-21T05:22:50Z",
+        "mw_sha1": "323a95f33144677edab3e548a1e1423e0f9a0b2c",
+        "sha256": "9b3fcbfe1cffb6d2f8f58ea24ed8b0ad3e817476eb4493fb18ac49c378e9eb55"
+      },
+      {
+        "page": 32,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/32",
+        "revid": 9209756,
+        "timestamp": "2019-04-21T04:52:12Z",
+        "mw_sha1": "1c9260ae9d07cd3063742120150617ae985308ac",
+        "sha256": "0ce190b64324517abdecf272fb44d94362d81bb0b7b278d272d058aac285edee"
+      },
+      {
+        "page": 33,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/33",
+        "revid": 9209759,
+        "timestamp": "2019-04-21T04:55:28Z",
+        "mw_sha1": "393cc78d3bee5f093b50ca8e79a0e28c5aefc405",
+        "sha256": "4cde4f1d69c5156b35d624870be8ea87da51122fc95d92fc6e068fe438a09c62"
+      },
+      {
+        "page": 34,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/34",
+        "revid": 9209772,
+        "timestamp": "2019-04-21T05:03:36Z",
+        "mw_sha1": "f5069c693d28726420b5e313594f2ccf24c9d250",
+        "sha256": "80bdd67475d6624c04a46f23930ad9a07b50e1223d5f125bbae7890b9b991655"
+      },
+      {
+        "page": 35,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/35",
+        "revid": 9209778,
+        "timestamp": "2019-04-21T05:11:39Z",
+        "mw_sha1": "70fc11206c3324565e217e55784b0afb4abeaf62",
+        "sha256": "635bee6b8d631ec0789d28581a7ac45d1c1eb98b87eea8534309bddb7126c59d"
+      },
+      {
+        "page": 36,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/36",
+        "revid": 9209779,
+        "timestamp": "2019-04-21T05:17:06Z",
+        "mw_sha1": "c4366ce0d7bc75a02da5850e9dcb24d463f4c798",
+        "sha256": "ec7ab97e5809b15fc58dad65b9cedb60cb440228050a85b2df5a2b45d6515ad5"
+      },
+      {
+        "page": 37,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/37",
+        "revid": 9209790,
+        "timestamp": "2019-04-21T05:28:38Z",
+        "mw_sha1": "754a0fd586213b422afe4c68a81dc680ae67801b",
+        "sha256": "7770ed6f60eb90a33bebd3008a1ac85e065c9cd29c93ae5a93d66cf1cff606bd"
+      },
+      {
+        "page": 38,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/38",
+        "revid": 9209813,
+        "timestamp": "2019-04-21T05:57:49Z",
+        "mw_sha1": "7601b8b188e6076f05f0f2addfdfb5c0b410797c",
+        "sha256": "fbb086be716c93e90a41fac3763913bb7ff3427328c6e77b33d41ca2fbc07b00"
+      },
+      {
+        "page": 39,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/39",
+        "revid": 9209818,
+        "timestamp": "2019-04-21T06:04:14Z",
+        "mw_sha1": "c87fd1e26e1124c8d330645809bbb097505f4220",
+        "sha256": "e8069aef3a295a3c1ac4179c00afedef19841d67b87486e20bb6eb81eaa4af96"
+      },
+      {
+        "page": 40,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/40",
+        "revid": 9209823,
+        "timestamp": "2019-04-21T06:10:47Z",
+        "mw_sha1": "8cfd0f94cd2f75d3626700523265f07642cf10eb",
+        "sha256": "64193b598947c911582c5e31b525de5ed65c1b5ce3e907eb76c55c2a506e5ba3"
+      },
+      {
+        "page": 41,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/41",
+        "revid": 9209834,
+        "timestamp": "2019-04-21T06:17:03Z",
+        "mw_sha1": "250ce29f9241142eca7b7c8a876274eaedf4dabc",
+        "sha256": "67ceffe1b2da5cbc2816f243be1cc1682d7382a1f3efc371e93b5860efb56c6d"
+      },
+      {
+        "page": 42,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/42",
+        "revid": 11728396,
+        "timestamp": "2021-09-26T14:06:53Z",
+        "mw_sha1": "2ec8acecf455a6c8ef7469e3d3f916d725a00da9",
+        "sha256": "a9e5a3c5225c16ea74b5ae736d454d1eabe2c31bac7e83d6f19f5f381f47b98e"
+      },
+      {
+        "page": 43,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/43",
+        "revid": 9209860,
+        "timestamp": "2019-04-21T07:01:16Z",
+        "mw_sha1": "80461c14759d3926c17b82a722d8d1970b24d171",
+        "sha256": "528ac2bb1507a2cd5dd4921fb906e6e5e85f7bea4415084c2ef642c3a7c3f30c"
+      },
+      {
+        "page": 44,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/44",
+        "revid": 9210621,
+        "timestamp": "2019-04-21T12:31:16Z",
+        "mw_sha1": "0142cb11a7327f49c93cfd752ef9389b407ddeb5",
+        "sha256": "2c92520155f6312ac9d92e9684e8626051c8883810256ebfb1e3f7d427a75045"
+      },
+      {
+        "page": 45,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/45",
+        "revid": 9210635,
+        "timestamp": "2019-04-21T12:38:47Z",
+        "mw_sha1": "3261933bf2102056ccb659572f3988dc9819490d",
+        "sha256": "c554eb6379789bf875887460f0dedb5d5d90f82da10427fca1a2c225b31c6230"
+      },
+      {
+        "page": 46,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/46",
+        "revid": 9210642,
+        "timestamp": "2019-04-21T12:45:32Z",
+        "mw_sha1": "a4fa9441e72b80e184396804c78ebe76c2415ba2",
+        "sha256": "61bab447b6ec1703c24aeb21312821c46b18e1ceb40f8aeadd4f5893cad9fd55"
+      },
+      {
+        "page": 47,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/47",
+        "revid": 9210660,
+        "timestamp": "2019-04-21T13:04:24Z",
+        "mw_sha1": "51ee58ea3d162c95e657806cdb3fe42a4c7df718",
+        "sha256": "de94d2fc954e362ffdbb89535d4668fa988e00e07a5227725b23b391e195e6cf"
+      },
+      {
+        "page": 48,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/48",
+        "revid": 9210665,
+        "timestamp": "2019-04-21T13:11:06Z",
+        "mw_sha1": "367d4a176ff30795b37312ea708c5c6e65b72562",
+        "sha256": "8859f91977284a047c6920db846e41520171cb26705bb818c0dc047e048f0e8f"
+      },
+      {
+        "page": 49,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/49",
+        "revid": 9210668,
+        "timestamp": "2019-04-21T13:17:50Z",
+        "mw_sha1": "51c5cd5880e45672b0ce86bd37f9e9467dae9a0a",
+        "sha256": "3088c5709fc9b2042c4a0c12ddb7a4a5f8ebe48c27383ea8c186fd35d70aae9e"
+      },
+      {
+        "page": 50,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/50",
+        "revid": 9210671,
+        "timestamp": "2019-04-21T13:23:03Z",
+        "mw_sha1": "8dec182a9fccf1d32c3c724565a869af20b44c10",
+        "sha256": "dc464b5be0a26787e7502fd9c65d6983f324bdf5cbe8a807cd38e468e94d303b"
+      },
+      {
+        "page": 51,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/51",
+        "revid": 9210679,
+        "timestamp": "2019-04-21T13:31:39Z",
+        "mw_sha1": "f52b293032884f030bc0efe83c81cffca4be2dbd",
+        "sha256": "e2fd124bf3fa288cac0c71e5634af1d766b105d186be6c2a6a88436f63dd8518"
+      },
+      {
+        "page": 52,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/52",
+        "revid": 9210682,
+        "timestamp": "2019-04-21T13:39:43Z",
+        "mw_sha1": "13188c3a07ec20be0a20d54c9c54546e06a94443",
+        "sha256": "8f5020e67690fa23bc6fb6018592327ae2f67d113246807d4c0d87d72668c064"
+      },
+      {
+        "page": 53,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/53",
+        "revid": 9210686,
+        "timestamp": "2019-04-21T13:43:47Z",
+        "mw_sha1": "d4dca5f44e820c69fa20318ffe02de4b861d4e4b",
+        "sha256": "e29b5c725f959753e3b27948389cb213e71e2cb3fdedf8a640a5bbd29a7864b4"
+      },
+      {
+        "page": 54,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/54",
+        "revid": 9210689,
+        "timestamp": "2019-04-21T13:49:11Z",
+        "mw_sha1": "fb1b10717359864e65dfaa0dc326593e28727330",
+        "sha256": "3538b8feb856340e2c4476475ee7f0ac796dd1260915d708869ba65827dedabd"
+      },
+      {
+        "page": 55,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/55",
+        "revid": 9210703,
+        "timestamp": "2019-04-21T14:00:10Z",
+        "mw_sha1": "1f3e1952a87629c9f9b17cdf3698a7e1d991d616",
+        "sha256": "6f483ea76e756bff957561c2c40c541fcb1d3f998556bf47098dde5bfaecf33b"
+      },
+      {
+        "page": 56,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/56",
+        "revid": 9210712,
+        "timestamp": "2019-04-21T14:08:34Z",
+        "mw_sha1": "16c7e33434fe9f7877450b278aaf83864f0a54ca",
+        "sha256": "54740b6b0d62e6f2f98c13def4392a78d60be0189b01897cfb986faba197ea46"
+      },
+      {
+        "page": 57,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/57",
+        "revid": 9210717,
+        "timestamp": "2019-04-21T14:17:37Z",
+        "mw_sha1": "d6167b23ecbe11c0b5690c3b4b852c5abe44d84f",
+        "sha256": "17a37ea6884951e07dd9a136ea87e7b35cd88839d234ccbe0de636af26691919"
+      },
+      {
+        "page": 58,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/58",
+        "revid": 9210721,
+        "timestamp": "2019-04-21T14:27:26Z",
+        "mw_sha1": "87aa6925a5686471cdd493aeabd8de06e8c96670",
+        "sha256": "a6a59f7e72560c03ed8a30d653654b30a0198a12e13e515378b1f7e1bc7e6af1"
+      },
+      {
+        "page": 59,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/59",
+        "revid": 9210750,
+        "timestamp": "2019-04-21T15:13:26Z",
+        "mw_sha1": "b635af4d93b895f53508c8c8c1a9310e862cc467",
+        "sha256": "c11056afa5d48dcfcfc954be39839a6010d9e2487d65c024393e793b2d398469"
+      },
+      {
+        "page": 60,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/60",
+        "revid": 9210812,
+        "timestamp": "2019-04-21T16:03:17Z",
+        "mw_sha1": "168f0e2c4463a1a1c4683921bb1fc0549c3be7b0",
+        "sha256": "ee27e586b44660a0bdc1ac2499789db69195a4f7542429aaaa12fd72a9ce86db"
+      },
+      {
+        "page": 61,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/61",
+        "revid": 11734713,
+        "timestamp": "2021-09-28T19:38:02Z",
+        "mw_sha1": "514f1ffa499921cc8492da5264e0546a1427e1b8",
+        "sha256": "42eb0c1530c66f1bc7eca6f4d39322bec1ac7df649655c3e0edd8aa3b25aef80"
+      },
+      {
+        "page": 62,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/62",
+        "revid": 9210825,
+        "timestamp": "2019-04-21T16:17:25Z",
+        "mw_sha1": "0a8df266022155b9d5b547f236460e32f09011c0",
+        "sha256": "f7234a1fe198791c3b67b4abe75c69a31e1045f165bc36d0571cf6421bfe5032"
+      },
+      {
+        "page": 63,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/63",
+        "revid": 9210830,
+        "timestamp": "2019-04-21T16:22:56Z",
+        "mw_sha1": "c633e5f8845c4201f361bdafad1be8122cc3cbb5",
+        "sha256": "21c4e1621aa5f4ea9b9899f00c3cf71906f0abfe859233f01f0090e800b380b1"
+      },
+      {
+        "page": 64,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/64",
+        "revid": 9210835,
+        "timestamp": "2019-04-21T16:28:02Z",
+        "mw_sha1": "875ed6002588ef5c1180e1866ac13f32ee199379",
+        "sha256": "e189f108bd2d3ab8ddd12785f2ed458971a7397ba4d3fd74d1901bd07280309d"
+      },
+      {
+        "page": 65,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/65",
+        "revid": 9210844,
+        "timestamp": "2019-04-21T16:33:46Z",
+        "mw_sha1": "8440d13a9196577bf98148dd96ec13d720680b3b",
+        "sha256": "05fd983202ad4350d3cf9c8e9ad8d7f4259d3e38ee1657c959a00f31bee93513"
+      },
+      {
+        "page": 66,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/66",
+        "revid": 9210848,
+        "timestamp": "2019-04-21T16:38:21Z",
+        "mw_sha1": "1cf32bb42bc1c8753c8cc66826cf38cc3dc823bf",
+        "sha256": "fcc508e607198882755afe5b2bb7a39e1134cb8ca0a167205bd5a6cb479a39e4"
+      },
+      {
+        "page": 67,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/67",
+        "revid": 9210851,
+        "timestamp": "2019-04-21T16:42:26Z",
+        "mw_sha1": "2a1fa48680369b69d64bd8bb3f130262db677b2e",
+        "sha256": "67a6d88310f7bfe925a4cef57a68930b0934b0cc3e4c27ca8c8f92f48e3794fb"
+      },
+      {
+        "page": 68,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/68",
+        "revid": 9212010,
+        "timestamp": "2019-04-22T01:06:58Z",
+        "mw_sha1": "70654d7b50e338027033979de5a2418cf2f42edf",
+        "sha256": "2f6a9eb291414903bb1453e09466fe81a989e0d01da50055605c86eb0940dca1"
+      },
+      {
+        "page": 69,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/69",
+        "revid": 9212023,
+        "timestamp": "2019-04-22T01:12:28Z",
+        "mw_sha1": "f1cb597c831b65277e9d85942f89be00c03b08bf",
+        "sha256": "7b557f653ea2229e1a71b34f7f607fcd744c1287e20f0941193f7aeb2313ff6f"
+      },
+      {
+        "page": 70,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/70",
+        "revid": 9212037,
+        "timestamp": "2019-04-22T01:18:42Z",
+        "mw_sha1": "cc65ddccb93631931925618223a049bfe25eb43f",
+        "sha256": "bfd571d2878fb79fb5a08fa8fda093525ed545b4a24ac0cdcc0469ffd3c5cde1"
+      },
+      {
+        "page": 71,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/71",
+        "revid": 9212057,
+        "timestamp": "2019-04-22T01:31:21Z",
+        "mw_sha1": "76fe3d3d019f1aaf1cbd17104e521e093d2df6da",
+        "sha256": "7bd6e95fe9bb7073a77fdbd659379f2d20dfd910389f26acb07e5b5493b1ec58"
+      },
+      {
+        "page": 72,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/72",
+        "revid": 9212060,
+        "timestamp": "2019-04-22T01:36:58Z",
+        "mw_sha1": "2b387b09f1cea03d5c5d9f45688d226757fc4ba7",
+        "sha256": "79da007c705cef9b2cee97b49ff17b922daba46853d8dabaef4aacb6e619f945"
+      },
+      {
+        "page": 73,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/73",
+        "revid": 9212063,
+        "timestamp": "2019-04-22T01:42:52Z",
+        "mw_sha1": "6d725d1e3de14a92836bedd2789c6913eb9f2b13",
+        "sha256": "2b6258491a94330faaaa730c37b2700738203a4c168aae5fcbfa33e51a9e458f"
+      },
+      {
+        "page": 74,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/74",
+        "revid": 9212066,
+        "timestamp": "2019-04-22T01:48:50Z",
+        "mw_sha1": "14a7e1fbcc662234bc0a5fdde850891b34efda41",
+        "sha256": "440996709745bf15d62906a67e2e4af039cd9ce09d51a94f3e075ee25b2b0822"
+      },
+      {
+        "page": 75,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/75",
+        "revid": 9212069,
+        "timestamp": "2019-04-22T01:55:12Z",
+        "mw_sha1": "2e9cbc732c8b88ca6cf3efb6a7f21e5c6c732621",
+        "sha256": "ff4a9fe5905fd5459d4f2b9e07cea8f9a09de23fb80a09140d21ceadfdfdf097"
+      },
+      {
+        "page": 76,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/76",
+        "revid": 9212073,
+        "timestamp": "2019-04-22T02:02:59Z",
+        "mw_sha1": "c8788d62bdf62201b2cc2b64db6857241ee781d9",
+        "sha256": "74a0ed500c2b22c522591993076e94609fc27d2944c374f90e49991e38e50398"
+      },
+      {
+        "page": 77,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/77",
+        "revid": 9212075,
+        "timestamp": "2019-04-22T02:09:09Z",
+        "mw_sha1": "00e58f89663cee0d3587b78152272414dd05de4e",
+        "sha256": "d68d2577620c66d6281b7537cb06b1b53a5d86e5bf478b477e17d6ade29d0d17"
+      },
+      {
+        "page": 78,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/78",
+        "revid": 9212079,
+        "timestamp": "2019-04-22T02:16:37Z",
+        "mw_sha1": "f4e760fecc874b92946ccf2970072cc4b67da5fd",
+        "sha256": "87e5c7ef6e974eed1e5a747990818b3f05c403e65d96c340cbcc28542e5db26d"
+      },
+      {
+        "page": 79,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/79",
+        "revid": 9212083,
+        "timestamp": "2019-04-22T02:21:32Z",
+        "mw_sha1": "8927b70d5af4d920d43dcb4474e65e32cb2f5428",
+        "sha256": "d533c31917370456e5048df2af3058149cd29d203e058a2bfeb9dae3f3d1b672"
+      },
+      {
+        "page": 80,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/80",
+        "revid": 9212085,
+        "timestamp": "2019-04-22T02:30:09Z",
+        "mw_sha1": "c69b7bdab3b602ec794a82df949fac27cb9c97b4",
+        "sha256": "9773217af45e0311202a4f409667bbf6ccfe8682539da1305014ce64d1a1d30b"
+      },
+      {
+        "page": 81,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/81",
+        "revid": 9212207,
+        "timestamp": "2019-04-22T05:41:27Z",
+        "mw_sha1": "0c8bfd6e94197a4adaae7ff60d7e6fa756dbb14f",
+        "sha256": "32d5a32bc846bdac720f7fa303a9e27d177dc617569a902d32531b7791b44586"
+      },
+      {
+        "page": 82,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/82",
+        "revid": 9212228,
+        "timestamp": "2019-04-22T05:59:45Z",
+        "mw_sha1": "850c1ab378902817cfe227087280119aeec363a8",
+        "sha256": "6cc99b9a9eeefd03ce5b49a01a1b9c24c1dee0cd28f2ce186a1e4e90f22bfdcc"
+      },
+      {
+        "page": 83,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/83",
+        "revid": 9212232,
+        "timestamp": "2019-04-22T06:04:35Z",
+        "mw_sha1": "67c978143c21dc132005e1afe56572eb86fcddc7",
+        "sha256": "eaacacb8a201fc9eb95ccc7669219c40d70e90672db4675dade41f7e65075a60"
+      },
+      {
+        "page": 84,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/84",
+        "revid": 9212236,
+        "timestamp": "2019-04-22T06:08:52Z",
+        "mw_sha1": "ca4e6f6f18a7980f0a9c2bb5e3ec7251bd660588",
+        "sha256": "48d456a41e752e4a6771d9929fead99ade1cc2bfc7ed21b3b78428015f3cd6ab"
+      },
+      {
+        "page": 85,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/85",
+        "revid": 9212240,
+        "timestamp": "2019-04-22T06:16:12Z",
+        "mw_sha1": "4415cf9dda401a46eca6397c1da2f6c40a6d6933",
+        "sha256": "5ff99b021538f0e79d25f31384940e9cec32e4b084a3f8c9a97e2c79cd68b448"
+      },
+      {
+        "page": 86,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/86",
+        "revid": 9233038,
+        "timestamp": "2019-05-02T05:13:05Z",
+        "mw_sha1": "d18028a8705b96471ae9e531b0f3f8f2b2a335c7",
+        "sha256": "d8d2126c9cde69df6aed2552b31de8cd1b303f672939ac120ce31583b9242cd9"
+      },
+      {
+        "page": 87,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/87",
+        "revid": 9233050,
+        "timestamp": "2019-05-02T06:11:24Z",
+        "mw_sha1": "36cd3b6de93dc1d9aa8621516ea14841d07fa8aa",
+        "sha256": "29bb694662f552279617cfa851c74179f33fdcdd27cb8b1040747833c5d04209"
+      },
+      {
+        "page": 88,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/88",
+        "revid": 9239873,
+        "timestamp": "2019-05-06T02:12:49Z",
+        "mw_sha1": "7bda62f1b7cf24bcb4ec539626b676a723bb19bd",
+        "sha256": "5f559a00ecb49e1a53c40cb370f10cf37dede8beb48a592c063b844e37067dc9"
+      },
+      {
+        "page": 89,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/89",
+        "revid": 9233107,
+        "timestamp": "2019-05-02T07:21:00Z",
+        "mw_sha1": "7c2c17cf13f3c27f789c2e42be3fcb2e95087173",
+        "sha256": "c14febc6909c286cffc3498d634118bc72da885f839e6f3e7d2083cfadc81f2c"
+      },
+      {
+        "page": 90,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/90",
+        "revid": 9233118,
+        "timestamp": "2019-05-02T07:31:35Z",
+        "mw_sha1": "095418e5ae7bc7d208701b1f8af144cbf5ca7054",
+        "sha256": "a0276813f4b146ad5f4bb8d2fffa887277396eb8ff6b3cac4ca30c4104f1959a"
+      },
+      {
+        "page": 91,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/91",
+        "revid": 9233173,
+        "timestamp": "2019-05-02T10:01:58Z",
+        "mw_sha1": "bae01e3e74b3a6ea3b4eab994b45813e22b90e1e",
+        "sha256": "2648fc8a3f75e258543d727ae29b74800dfbc03cc7eaac9dbbf1f0ab29bcb458"
+      },
+      {
+        "page": 92,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/92",
+        "revid": 9233176,
+        "timestamp": "2019-05-02T10:07:48Z",
+        "mw_sha1": "cd06ed65b63d280796ca4b724b19e9a9ca4bd4ee",
+        "sha256": "0cb7a26215a2d1a73aa07f8804277aa989b2dbd079ca44c5617115bd2cdd764c"
+      },
+      {
+        "page": 93,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/93",
+        "revid": 9233180,
+        "timestamp": "2019-05-02T10:11:27Z",
+        "mw_sha1": "98dfe758356c1e4aff5815f079409677161e377a",
+        "sha256": "b1aa19b6478eeaf0b4f4a952f33b44aa070a6867a50e2da9e6a702627013881e"
+      },
+      {
+        "page": 94,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/94",
+        "revid": 9233199,
+        "timestamp": "2019-05-02T10:18:47Z",
+        "mw_sha1": "76f141a0e97cec788a54bfbf1ff85f5964b6bfeb",
+        "sha256": "274ba8e2545dfef41111deb57a4d017ec44426e4ff7b297058dd2788bbda318b"
+      },
+      {
+        "page": 95,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/95",
+        "revid": 9233252,
+        "timestamp": "2019-05-02T11:27:08Z",
+        "mw_sha1": "e9c04c52950d930a5efec24894b455a05cd7fc29",
+        "sha256": "915323885269912c26ee48e658fbd1b8e5549d103addf9e322560d68762da887"
+      },
+      {
+        "page": 96,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/96",
+        "revid": 9233253,
+        "timestamp": "2019-05-02T11:30:35Z",
+        "mw_sha1": "d5e7c8e6ce25e0d3e9f5183a0fd5c04b6331a78d",
+        "sha256": "8d2eb6795f8f8963adc15e8542f55c09ecb8f906e3edf46593c377d27307ec24"
+      },
+      {
+        "page": 97,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/97",
+        "revid": 9239889,
+        "timestamp": "2019-05-06T02:19:01Z",
+        "mw_sha1": "b2b23e81c07ab644ac35ea6228c11056f797e09b",
+        "sha256": "8082b04e1759bc85f891be0210ba94cd10930e80ad061575226bd430a29edf16"
+      },
+      {
+        "page": 98,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/98",
+        "revid": 9239907,
+        "timestamp": "2019-05-06T02:24:54Z",
+        "mw_sha1": "92be7f3b22344b03f05e5ec7913a800eeb313aeb",
+        "sha256": "d1b82648a445c416666f6ce2988e38bc94eb4cc0b940058e989334a4dcbbb0df"
+      },
+      {
+        "page": 99,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/99",
+        "revid": 9252161,
+        "timestamp": "2019-05-13T05:22:59Z",
+        "mw_sha1": "b2920015b3bc057c63ac7e70f4f0e21284d48d0d",
+        "sha256": "5cfcb93b7ff88ba2a263a943d374ebc1430315d2832e10ec34d0a04b65c0e6c5"
+      },
+      {
+        "page": 100,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/100",
+        "revid": 9252170,
+        "timestamp": "2019-05-13T05:29:03Z",
+        "mw_sha1": "bd327b28c693a1829d371d382cf9b70d7caa471e",
+        "sha256": "e2416246523f6f861eb3f4d6c8d83706a8299a0750d3b9fd5181ef7d5be63862"
+      },
+      {
+        "page": 101,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/101",
+        "revid": 9438885,
+        "timestamp": "2019-07-14T03:19:37Z",
+        "mw_sha1": "2b02907ad37c7dde15c0edefffbc59842f665984",
+        "sha256": "31dd65ac86c28eaf5594e9ce48681bd6f42ddb2f1ed9151e422cd8b423358b7f"
+      },
+      {
+        "page": 102,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/102",
+        "revid": 9438989,
+        "timestamp": "2019-07-14T05:17:35Z",
+        "mw_sha1": "47fa4e201ca2fae50ca7caac7285cf8daa1a904e",
+        "sha256": "0edfaab02dfe435614d8283ebca82c24d8bb33649b8b9401245d9fe948fc1f24"
+      },
+      {
+        "page": 103,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/103",
+        "revid": 9439146,
+        "timestamp": "2019-07-14T05:47:10Z",
+        "mw_sha1": "382a584d3f25307b9caf6fd1d1759dc5864e15b7",
+        "sha256": "b5cdee8ddd0722ed581c89b997ddded09ef7c371aa66a8c04d61417a4957649c"
+      },
+      {
+        "page": 104,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/104",
+        "revid": 9439186,
+        "timestamp": "2019-07-14T05:53:53Z",
+        "mw_sha1": "595ca570dee91c3f61e7fc10ccff499acac6addb",
+        "sha256": "e913cb5ed12416ad247213c8beed22e4feea0a7bfab0dd737b2139d53c9cf5d8"
+      },
+      {
+        "page": 105,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/105",
+        "revid": 9441721,
+        "timestamp": "2019-07-15T05:14:43Z",
+        "mw_sha1": "2186096055846c9e2773408637981f672eafacc0",
+        "sha256": "8965b0d2f1faa4c369a5451c60b6b9bf28b265a411336d12757ac7ecb9f54ccb"
+      },
+      {
+        "page": 106,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/106",
+        "revid": 9441739,
+        "timestamp": "2019-07-15T05:31:09Z",
+        "mw_sha1": "80a885b18f5006f1f17b0a074fa5c12f442aee0f",
+        "sha256": "1bba28dfb8c635216c6efd83e80797117773f00b1d059ebb69794849ff60361c"
+      },
+      {
+        "page": 107,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/107",
+        "revid": 9441761,
+        "timestamp": "2019-07-15T05:38:24Z",
+        "mw_sha1": "11ded0af40cf14a630aec3423facfbc7bb90c1ae",
+        "sha256": "77ba52a33f68b4a561c0406b68e17bfe4f921c20be30dba9a73f42cbf51decad"
+      },
+      {
+        "page": 108,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/108",
+        "revid": 9444737,
+        "timestamp": "2019-07-16T05:46:53Z",
+        "mw_sha1": "576ca85ba72157f377a613e26fae5bd5c0a36ed0",
+        "sha256": "d170a5d00e3f4142a653a61de59ec08a8ca081f1e950a7c4ea61862b3c8181f9"
+      },
+      {
+        "page": 109,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/109",
+        "revid": 9444821,
+        "timestamp": "2019-07-16T06:08:11Z",
+        "mw_sha1": "20b8b9c356683f8e6fc06513a651039c056c9278",
+        "sha256": "eb78723f8071459c2f48cd47e77c76928d44ef23fdba6b166884d3dce0dacad9"
+      },
+      {
+        "page": 110,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/110",
+        "revid": 9444839,
+        "timestamp": "2019-07-16T06:13:02Z",
+        "mw_sha1": "44dbbaa2b324899781c19bd040e64953d2a04835",
+        "sha256": "4f33e2903cb5c83bff91167664faea3f5097f6aa13955f26ed75be434497ca5a"
+      },
+      {
+        "page": 111,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/111",
+        "revid": 9444846,
+        "timestamp": "2019-07-16T06:21:16Z",
+        "mw_sha1": "0650e75d8dd5d00b4853d2163c6e3a38b963eab0",
+        "sha256": "119e9086cba6a6a70c103c5d566b2b8dfdb443722d14fcd244e89d68ee9e2257"
+      },
+      {
+        "page": 112,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/112",
+        "revid": 9444863,
+        "timestamp": "2019-07-16T06:41:04Z",
+        "mw_sha1": "2fa6374900f296725d2940e44e11c961e6d8d9e9",
+        "sha256": "4dcbb6523275844800f2049f0198e72d1643b23718515786d6b7c9ac7c065738"
+      },
+      {
+        "page": 113,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/113",
+        "revid": 9445731,
+        "timestamp": "2019-07-16T10:24:44Z",
+        "mw_sha1": "7eaeda8dcc8d0df85b35ee3279155c4d910b9ac5",
+        "sha256": "7ae1d3b0bc00e23216ab28444d78911e11f6d4264a90fc976c87676df5aee1db"
+      },
+      {
+        "page": 114,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/114",
+        "revid": 9445738,
+        "timestamp": "2019-07-16T10:31:00Z",
+        "mw_sha1": "69fca506a492c69db8dfc8100fa4ae58b8573fb7",
+        "sha256": "237709cf623c9cf81f12329ff99edd82f9711e188429d6c43c260f5892bb49eb"
+      },
+      {
+        "page": 115,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/115",
+        "revid": 9445752,
+        "timestamp": "2019-07-16T10:47:35Z",
+        "mw_sha1": "d9628811d69c6dba94378ea5bd519ca893c5ecfd",
+        "sha256": "0b5aee7db6fe09b7d022fe90e01d0808f3c8817432dd6bb7b0d0a96ed1b8e8ea"
+      },
+      {
+        "page": 116,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/116",
+        "revid": 9445758,
+        "timestamp": "2019-07-16T10:54:14Z",
+        "mw_sha1": "3798a44910b8d6d194cee67469cb66ec0765f5c1",
+        "sha256": "c8b046770d521bb9d9af28fa044663f12edc70968093a1015b93699f7783143b"
+      },
+      {
+        "page": 117,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/117",
+        "revid": 9445801,
+        "timestamp": "2019-07-16T11:32:00Z",
+        "mw_sha1": "a07fe41d233cf0925053c176b41a6b40c1353f3f",
+        "sha256": "194f337a515446b6bcfb84d7e5f50700c57c0e45ae11bd698a875ed18f4a7672"
+      },
+      {
+        "page": 118,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/118",
+        "revid": 9447426,
+        "timestamp": "2019-07-16T15:29:07Z",
+        "mw_sha1": "3558fe5f7df45ae022f0d4dc039d709dcdbf7513",
+        "sha256": "df1cd6bcf6b149fe7905569123ce0f380b9f2599175e35b4fd742c7efb4703db"
+      },
+      {
+        "page": 119,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/119",
+        "revid": 9447465,
+        "timestamp": "2019-07-16T15:45:58Z",
+        "mw_sha1": "e52cdfa040ead9803b0eea3b3706070b5c1ba62f",
+        "sha256": "a4c1c5d25549fa247d3be9506d624084b4a3d424d316bd259b7e0f11540ec781"
+      },
+      {
+        "page": 120,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/120",
+        "revid": 9447576,
+        "timestamp": "2019-07-16T16:12:22Z",
+        "mw_sha1": "a3552004fafe5eb5210fb017a487f1a70fabef7b",
+        "sha256": "42ee035ee677bf793fc597a75ccb35553c93bb63fb45781d2302507902f61c5d"
+      },
+      {
+        "page": 121,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/121",
+        "revid": 9447608,
+        "timestamp": "2019-07-16T16:35:56Z",
+        "mw_sha1": "d94125b1a5e649071c85ace904edaba0d7dbe853",
+        "sha256": "cbb3828c954532678e843814a798d5a445ad7e15186b3b8a4a9b0947741fcc4f"
+      },
+      {
+        "page": 122,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/122",
+        "revid": 11734709,
+        "timestamp": "2021-09-28T19:37:49Z",
+        "mw_sha1": "6730c8b99a662bce8956c48097918567d425cf1b",
+        "sha256": "6037894397db4dfa070e3412a25e442d7e0acc7eee3897508333d38b0aad6e23"
+      },
+      {
+        "page": 123,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/123",
+        "revid": 9475749,
+        "timestamp": "2019-07-24T12:40:36Z",
+        "mw_sha1": "51aedcf76ded663c22d28388caabde19d4630cd0",
+        "sha256": "224e5514cbc619ebdbab6ba96c1f1393bdf976e2a238920ca6b7fb974355c1f4"
+      },
+      {
+        "page": 124,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/124",
+        "revid": 9514444,
+        "timestamp": "2019-08-04T02:54:07Z",
+        "mw_sha1": "21157e47d0406209ce25e0aa2a9e1150e7bef47f",
+        "sha256": "5a9c3c3082fbb810f5b437d336363bf2c99c1cc32dc84c0bc33c300e246ebb41"
+      },
+      {
+        "page": 125,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/125",
+        "revid": 9514452,
+        "timestamp": "2019-08-04T03:01:20Z",
+        "mw_sha1": "375b86974f04c24c23c260727b11c4c09a863bdd",
+        "sha256": "560f20757eb3fc6c866ee4ab927a7c1e9dcfca7cd146cab406a47dbe0f9441fa"
+      },
+      {
+        "page": 126,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/126",
+        "revid": 9514458,
+        "timestamp": "2019-08-04T03:04:24Z",
+        "mw_sha1": "b49497b07450d36c4ddcbd1d8f3616482bfa0bb0",
+        "sha256": "437ce72d18410fdc4a8d1ff391f1fe7ab8129a32e2d304467ec8db5c449f1798"
+      },
+      {
+        "page": 127,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/127",
+        "revid": 9514480,
+        "timestamp": "2019-08-04T03:23:03Z",
+        "mw_sha1": "39413dec3ab20d570b062d3473c29b7d9431d79f",
+        "sha256": "cb1fd2b615b9cd993c5bdbcea940c217cf262528d5871b19982b8fd4df985bab"
+      },
+      {
+        "page": 128,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/128",
+        "revid": 9514488,
+        "timestamp": "2019-08-04T03:27:27Z",
+        "mw_sha1": "960b9585610a776ecd3fac772392c275a6d98647",
+        "sha256": "d928cd7969be44ad3d34c446a359ec0a6d398c9a0afa637a98612f107d266bd5"
+      },
+      {
+        "page": 129,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/129",
+        "revid": 9514496,
+        "timestamp": "2019-08-04T03:31:48Z",
+        "mw_sha1": "61e2694f642fd562be0184b74ccfdcbf1452c2ae",
+        "sha256": "95108f24c712803084d1fa0bbd1e9425713e9cb36af8072f1e6eb1e981eff2e1"
+      },
+      {
+        "page": 130,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/130",
+        "revid": 9514499,
+        "timestamp": "2019-08-04T03:35:33Z",
+        "mw_sha1": "3bc6a3435279fc57fe955de5c93c19ad1634d97c",
+        "sha256": "46306af512cac9b40389163aec0277a31efe4d8372eec26718a2c4b2c9c29d81"
+      },
+      {
+        "page": 131,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/131",
+        "revid": 9514507,
+        "timestamp": "2019-08-04T03:40:51Z",
+        "mw_sha1": "ff111f99178ca5069171da15d08e8a43ba4a5f4e",
+        "sha256": "4dcc871a6039fcf1ae8127008e9efde0176f9d9382efe0b56e8a30e1a6046d1f"
+      },
+      {
+        "page": 132,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/132",
+        "revid": 9514528,
+        "timestamp": "2019-08-04T04:02:59Z",
+        "mw_sha1": "d9da1ca8a244f7def8ee17a729a9044861e2af77",
+        "sha256": "7f8c0697a68937dfb194c4a6aba5bcc279d2c5c6d84df61aed92759a2d4789dc"
+      },
+      {
+        "page": 133,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/133",
+        "revid": 9514530,
+        "timestamp": "2019-08-04T04:06:36Z",
+        "mw_sha1": "8cad7ec69eb51191cc0c7bba377bf888f922b91d",
+        "sha256": "3ee05a287f7a27fd85a5fe095ea9e7fb180fcd8cf46293cfdd19c3eb88c83db3"
+      },
+      {
+        "page": 134,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/134",
+        "revid": 11734710,
+        "timestamp": "2021-09-28T19:37:50Z",
+        "mw_sha1": "efcc9e6502dc94bb61aa579061c1a028554d32d3",
+        "sha256": "f08b31a5678d9b72cac512cd1dcf148631204d64207b7d6f5b4fdf79be47f294"
+      },
+      {
+        "page": 135,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/135",
+        "revid": 9514544,
+        "timestamp": "2019-08-04T04:15:09Z",
+        "mw_sha1": "697b4cfd269abbb5eeac899ff745630e3d412342",
+        "sha256": "e1968b9b5db73d26e332fe540f0d787473a38851bae5b5e8ec032af42c13366a"
+      },
+      {
+        "page": 136,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/136",
+        "revid": 9538019,
+        "timestamp": "2019-08-13T16:20:37Z",
+        "mw_sha1": "e117c7d049cd122060d0dd2ce5476b422431d780",
+        "sha256": "43e92a6a5f73fba1160d08deb0c5a673e87f17cda7afb7e83487f1789429c1c0"
+      },
+      {
+        "page": 137,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/137",
+        "revid": 9538767,
+        "timestamp": "2019-08-14T01:50:02Z",
+        "mw_sha1": "f02924c9e27803b40ecfefa14d3160ea3538a697",
+        "sha256": "de9cb2cb47aea64381c6204d58a6f8c78be3cecb27243aaaf2020331bb1491e9"
+      },
+      {
+        "page": 138,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/138",
+        "revid": 9538769,
+        "timestamp": "2019-08-14T01:55:01Z",
+        "mw_sha1": "ade74032b87e06cca4aec6c6ed37c859001f3f21",
+        "sha256": "e9e888800dfb53659c9ec2658bb0f7f973c97f51dd2b24d2eac8c6b9532460ad"
+      },
+      {
+        "page": 139,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/139",
+        "revid": 9538772,
+        "timestamp": "2019-08-14T02:00:53Z",
+        "mw_sha1": "a2b41eef450ad0547bec8283500328ea72914ab5",
+        "sha256": "71c7a923299d0c06574f85bcbf8bf44da38ea434c9faf88301ab883188680eae"
+      },
+      {
+        "page": 140,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/140",
+        "revid": 9539377,
+        "timestamp": "2019-08-14T12:55:37Z",
+        "mw_sha1": "2cfec1e73473235b7ac514ae492c2d73c202e38c",
+        "sha256": "1e94afed3eb22e6493b9dcabe5d4778ecc5088a7ed6070b0617236481f8c8605"
+      },
+      {
+        "page": 141,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/141",
+        "revid": 9540423,
+        "timestamp": "2019-08-15T07:22:57Z",
+        "mw_sha1": "c4c1793c1d8fba258e450950a0889b2c6901fa74",
+        "sha256": "ccf7e4c4a1b4bfb0bfb64db2b4b8a52ca717fcfb5a3183a39744c6912e67a61f"
+      },
+      {
+        "page": 142,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/142",
+        "revid": 11728433,
+        "timestamp": "2021-09-26T14:21:48Z",
+        "mw_sha1": "b7dc9ea704b6296b48af32f6595b5cbe1ff35de8",
+        "sha256": "71edb75feb48cd0a3a3dc91016d59d6f926dd2243bee371c6d2535f161e7b994"
+      },
+      {
+        "page": 143,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/143",
+        "revid": 9541851,
+        "timestamp": "2019-08-16T01:34:55Z",
+        "mw_sha1": "e476def2d3510217a7120bb1e32f114aea7a09cc",
+        "sha256": "cd49acfff6c7381d4cc0979f9c51b972fa0ed5a083464eae1cd377cc2aa12ae7"
+      },
+      {
+        "page": 144,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/144",
+        "revid": 9541886,
+        "timestamp": "2019-08-16T02:18:12Z",
+        "mw_sha1": "ae8afcfdb4394c3ca0242d34d2835ccd6371e1cb",
+        "sha256": "8fc8e9d782868174fc4f90dc639940776e78458929951caa274bc555f82d14cb"
+      },
+      {
+        "page": 145,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/145",
+        "revid": 9814602,
+        "timestamp": "2019-12-31T11:16:45Z",
+        "mw_sha1": "70487f38d65eb0a25461d5acf06f2e6955614ca1",
+        "sha256": "ba669ceafe10c4ac8b8f9a1620c565c151a0c558e2f5c838c03ce5f7575c3ab6"
+      },
+      {
+        "page": 146,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/146",
+        "revid": 9814607,
+        "timestamp": "2019-12-31T11:25:19Z",
+        "mw_sha1": "b293cd2db52730909bb250ebc9ea8646aee9837e",
+        "sha256": "0b55a32ff06a60af037ba1badad4a67471a4a2e44601145b2c6f8fb6ece6e68b"
+      },
+      {
+        "page": 147,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/147",
+        "revid": 9814617,
+        "timestamp": "2019-12-31T11:32:38Z",
+        "mw_sha1": "0dfa3744dc932649045cb81e9f7b1d7d0834d49e",
+        "sha256": "7adf56559f696ef4756a52433443643b97ec5474def80aea54c79ce69bd3050b"
+      },
+      {
+        "page": 148,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/148",
+        "revid": 9814626,
+        "timestamp": "2019-12-31T11:39:44Z",
+        "mw_sha1": "9d09b3b41216a66094207bdc9a4745b3acfd3c57",
+        "sha256": "58146fde6b0d6a141ab3ee1f2578127f345649f59f950211bf6b9a22bf7ffa47"
+      },
+      {
+        "page": 149,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/149",
+        "revid": 9814635,
+        "timestamp": "2019-12-31T11:48:34Z",
+        "mw_sha1": "1bea8c77ff9e1634b832ac294f6cbdb63769a5ba",
+        "sha256": "ca93f36eae5928475d35526410afc5198edb349a3dd5e8f25ac52b21f510b2a2"
+      },
+      {
+        "page": 150,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/150",
+        "revid": 9814638,
+        "timestamp": "2019-12-31T11:53:12Z",
+        "mw_sha1": "ebe11c0b09f8408ee58ab7606893e3fa6e26a5eb",
+        "sha256": "8fc7ea857359391f8b8ad45bb5beb47c23654da898e1fb3e0579af9579658286"
+      },
+      {
+        "page": 151,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/151",
+        "revid": 9814798,
+        "timestamp": "2019-12-31T14:35:51Z",
+        "mw_sha1": "0c514f2826e25ca7bdc4851737218d317241bf01",
+        "sha256": "df2e084a29d6a5b81eab55221fad6c74cee50cbeb7a3a7e189ffe149a10004d4"
+      },
+      {
+        "page": 152,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/152",
+        "revid": 9814841,
+        "timestamp": "2019-12-31T14:45:07Z",
+        "mw_sha1": "376eb5fbda4c68a22d13ec781cd93b506f39efb1",
+        "sha256": "9e77bda6de5be7db141098dfafadc194327a892e236ad68ace27402bd8954119"
+      },
+      {
+        "page": 153,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/153",
+        "revid": 9814849,
+        "timestamp": "2019-12-31T14:49:33Z",
+        "mw_sha1": "24c853dff9e1ae2904dbdaf00fd993205f6de15a",
+        "sha256": "22eeab505ca9ec1ae8b25b80bc919e81c35fd6688747a2811024ce19237aee23"
+      },
+      {
+        "page": 154,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/154",
+        "revid": 9814873,
+        "timestamp": "2019-12-31T14:53:56Z",
+        "mw_sha1": "38a9d2457e7248dab6c0b4bb66d8a1a482498beb",
+        "sha256": "a95a5c85c23374b16b3f40767c22e1aa85afb9054c8aa064b30c2ce64f50bba6"
+      },
+      {
+        "page": 155,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/155",
+        "revid": 9814878,
+        "timestamp": "2019-12-31T15:00:47Z",
+        "mw_sha1": "f6ce36b9df862fd789b8ccfb89f84e201d626216",
+        "sha256": "95a1775edb28568dda337e54fdba17fe83e34c0f514127506d6849c9305133fe"
+      },
+      {
+        "page": 156,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/156",
+        "revid": 9814889,
+        "timestamp": "2019-12-31T15:06:27Z",
+        "mw_sha1": "381b4ea4357884b3a344355286ea9ae43c0e366d",
+        "sha256": "9c820398b13a971a2df21805baaa3c0d8b9a5366d6a8a2743e4c19d1038f2746"
+      },
+      {
+        "page": 157,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/157",
+        "revid": 9814891,
+        "timestamp": "2019-12-31T15:12:33Z",
+        "mw_sha1": "18f110aba087dd09c4191b903020826fef2070da",
+        "sha256": "65fac2e22a342f8933b9533f5eaa2fb775a7a1091ffcaba29c75c02d379976dc"
+      },
+      {
+        "page": 158,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/158",
+        "revid": 9814908,
+        "timestamp": "2019-12-31T15:23:25Z",
+        "mw_sha1": "00f87a0e0518f084ea38cc896b489e0bba4c0a5b",
+        "sha256": "e216d13b2add459ff30d73424877f1aa8a562c23e252e8467b403ebe5646560a"
+      },
+      {
+        "page": 159,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/159",
+        "revid": 9814927,
+        "timestamp": "2019-12-31T15:28:01Z",
+        "mw_sha1": "c9be7c23b25bd611abd78cec92bea7f630713ed1",
+        "sha256": "cd6798b38ae00b3a5510f91c4e8b21c9948308fdd5a1c432e6daa699f57acd27"
+      },
+      {
+        "page": 160,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/160",
+        "revid": 9814976,
+        "timestamp": "2019-12-31T15:45:01Z",
+        "mw_sha1": "171aad1c82f5b0569c44e47f70ada8d913efc83f",
+        "sha256": "45f360459cbc93c7982521300cfe2ab6b4e5c32bd31b9db659683204c5a398a1"
+      },
+      {
+        "page": 161,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/161",
+        "revid": 9814997,
+        "timestamp": "2019-12-31T15:57:40Z",
+        "mw_sha1": "3d23070e0d781dd98a4d5c81c8526b5d1ef25fe7",
+        "sha256": "8ecf53c716fbbe9ad12e8d93fe33c95046f8eae2c354499d6587b8d047474994"
+      },
+      {
+        "page": 162,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/162",
+        "revid": 9815002,
+        "timestamp": "2019-12-31T16:00:47Z",
+        "mw_sha1": "f919ba5022225594f282ec793c56e98d4de56dea",
+        "sha256": "c79d2de8081a601b475f4da39a8c00745ac6e94f87fe0cade7a3248e48901ee6"
+      },
+      {
+        "page": 163,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/163",
+        "revid": 9818656,
+        "timestamp": "2020-01-01T16:13:45Z",
+        "mw_sha1": "74f3d138d3f22959b18220a8840d39b778c45b66",
+        "sha256": "6e764374f58e437ba0cb1d9e19c5d77b6b4833ea8ed294473497c41ade94bb39"
+      },
+      {
+        "page": 164,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/164",
+        "revid": 9818672,
+        "timestamp": "2020-01-01T16:18:15Z",
+        "mw_sha1": "82002bff16025f9cd14f7036605d3b1b4ca090d9",
+        "sha256": "8eb523e5a04b371460defc527d807d7762b8d6863037144b6538338c6e447b81"
+      },
+      {
+        "page": 165,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/165",
+        "revid": 9818676,
+        "timestamp": "2020-01-01T16:22:23Z",
+        "mw_sha1": "87d37b463fe084005154773ac4814035c336b12e",
+        "sha256": "a86b838b91a45a3701d06c70c2d29b5569f81eeea27a89af9b4d555e068dd01b"
+      },
+      {
+        "page": 166,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/166",
+        "revid": 9818679,
+        "timestamp": "2020-01-01T16:26:54Z",
+        "mw_sha1": "1162739f8ce324f29a4be65a8c399899a871e528",
+        "sha256": "ef6a52ebe0df31be1fd6af621df8078988ef584a84019a34ffbbd054535b2a01"
+      },
+      {
+        "page": 167,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/167",
+        "revid": 11728447,
+        "timestamp": "2021-09-26T14:26:16Z",
+        "mw_sha1": "fe012d87d2071c0144ce557225c699ed026cea47",
+        "sha256": "4c8174cad2a7774314f63df0a22c5d57f8dbd14b3e439e2f333c09c0f15590fb"
+      },
+      {
+        "page": 168,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/168",
+        "revid": 11728453,
+        "timestamp": "2021-09-26T14:27:53Z",
+        "mw_sha1": "2db9726cde91bd5df93f0bcc2c2b47097ff9ff76",
+        "sha256": "d2287d3ce3f96379aa3e40d786adb0e29d2c28d9bd4c1d8ca9d554d616a02652"
+      },
+      {
+        "page": 169,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/169",
+        "revid": 9820326,
+        "timestamp": "2020-01-02T03:03:49Z",
+        "mw_sha1": "fba9fc2d9b312d7d712242c621af698d8adf0c3c",
+        "sha256": "3bbd22022c828b239a37b13d45ae1ef7f53c2cadf3849cbffa5ea897ffebbae3"
+      },
+      {
+        "page": 170,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/170",
+        "revid": 9820361,
+        "timestamp": "2020-01-02T03:15:55Z",
+        "mw_sha1": "cb52d8bbcad4d7b197231f6793d324b2f27048a4",
+        "sha256": "d18eb176e18efb57a73881464a71c1658dc8c2ae166e0033b6ee8114a69cbe9b"
+      },
+      {
+        "page": 171,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/171",
+        "revid": 9820465,
+        "timestamp": "2020-01-02T03:27:14Z",
+        "mw_sha1": "930383955955aff6f4e5a867fb64546985f4bcab",
+        "sha256": "207aeaf9b0bc5499d5faebea04e44a1a613e732667405e44e0893fe783faff74"
+      },
+      {
+        "page": 172,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/172",
+        "revid": 9824341,
+        "timestamp": "2020-01-03T02:18:36Z",
+        "mw_sha1": "6e5a01dcca92132c81596d33916c52744f155498",
+        "sha256": "205b15852f9f7e6a00e769b2d61cc67f65246ce791245e4d09b7c4142a41014b"
+      },
+      {
+        "page": 173,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/173",
+        "revid": 9822153,
+        "timestamp": "2020-01-02T13:07:54Z",
+        "mw_sha1": "003aaa322a996dd7c17e5dbfe96291d9b1871570",
+        "sha256": "3c47c82f683cbc8869ddcfb55cbc3e9d32154b9bb3cd99e51c08bef94b6b22a8"
+      },
+      {
+        "page": 174,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/174",
+        "revid": 9822180,
+        "timestamp": "2020-01-02T13:13:13Z",
+        "mw_sha1": "bb377e68c838a4b7fa39a29a91b76033a960c20c",
+        "sha256": "ffebbb4484c8b7f721077fec50871b71dfa964cf8df2bca18cb7a33420c515ec"
+      },
+      {
+        "page": 175,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/175",
+        "revid": 9822215,
+        "timestamp": "2020-01-02T13:19:41Z",
+        "mw_sha1": "e8cc12cb6aef5e994928013ee30c33bdceec1d25",
+        "sha256": "bce299b5eb593b3e88870e923e999be316452dc8d9f19286dc249760008108f1"
+      },
+      {
+        "page": 176,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/176",
+        "revid": 11728463,
+        "timestamp": "2021-09-26T14:31:18Z",
+        "mw_sha1": "a55da99294c745716779b51f1a70605ac616f367",
+        "sha256": "6ee9448b6c1e528277e63de7211959601b5527af31debc6039508edd333476f4"
+      },
+      {
+        "page": 177,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/177",
+        "revid": 11728466,
+        "timestamp": "2021-09-26T14:32:39Z",
+        "mw_sha1": "439794533d273aff2d935ad019b29ce4f9396d53",
+        "sha256": "b828361690d2b2f177ff6e1514dc38e9fc6bcb86a02c872ebd2ef231bad5e93d"
+      },
+      {
+        "page": 178,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/178",
+        "revid": 11728467,
+        "timestamp": "2021-09-26T14:33:17Z",
+        "mw_sha1": "b02e4443b6e64fbf21fe3a590418a90bfb023088",
+        "sha256": "17b0bd091315f51546b3c299bf3a962e2f27d722439611fabb994b94cb7c25cb"
+      },
+      {
+        "page": 179,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/179",
+        "revid": 11728469,
+        "timestamp": "2021-09-26T14:34:06Z",
+        "mw_sha1": "9c2410abea184e2c3ab78d17f57e81612ca36c7e",
+        "sha256": "00cc03ddf1ea6c2429b2411a102b77c83540ea90cde26468f8466658f39f951f"
+      },
+      {
+        "page": 180,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/180",
+        "revid": 9822587,
+        "timestamp": "2020-01-02T15:44:04Z",
+        "mw_sha1": "3345b0b5167b1bacffb20b9aaa4cfd0bc7f0fe6b",
+        "sha256": "848badef7001eb940c04b1af4acc349a22f1b6a416f009bc9820ac595750a77f"
+      },
+      {
+        "page": 181,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/181",
+        "revid": 9822596,
+        "timestamp": "2020-01-02T15:48:42Z",
+        "mw_sha1": "a3db958e9a916347e47462b0eb3193e6481b4db8",
+        "sha256": "827fc5857e25a02a92c36c4dd55c1de6df5f3063e6d1b2656a8420555dac7036"
+      },
+      {
+        "page": 182,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/182",
+        "revid": 9822597,
+        "timestamp": "2020-01-02T15:52:39Z",
+        "mw_sha1": "f291343f577ec3a1af0a297bd76790068db2201f",
+        "sha256": "361569fdcc1fa6f07e096b6c8e9795ceee2324d452e0ff3e18fa1d04b3da1766"
+      },
+      {
+        "page": 183,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/183",
+        "revid": 11728471,
+        "timestamp": "2021-09-26T14:35:09Z",
+        "mw_sha1": "5709a3dd13c388187cde5c1f0b59f04eabb5ad99",
+        "sha256": "ee717cfcf007a032877ed41756ceeaa40415b979402a248cdd968e335d9b7160"
+      },
+      {
+        "page": 184,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/184",
+        "revid": 11728482,
+        "timestamp": "2021-09-26T14:36:58Z",
+        "mw_sha1": "c62533ed7a6cca5c1842c86ee79c3a8f12d2eecf",
+        "sha256": "29a9e326c18b0bccdfb9668fda2e3fb6b6c52dc9a5aeafd20efcabce9b5fee97"
+      },
+      {
+        "page": 185,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/185",
+        "revid": 11728487,
+        "timestamp": "2021-09-26T14:37:42Z",
+        "mw_sha1": "d37fce3c2182be057899876a153a0b3e675c247f",
+        "sha256": "4c7ae358c3d1a6757260f57edecae95aedac93920fcb6926902d6d93ef2d9562"
+      },
+      {
+        "page": 186,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/186",
+        "revid": 9822611,
+        "timestamp": "2020-01-02T16:05:12Z",
+        "mw_sha1": "774c83b8435105d579ff018bb0ce57a3b00fc3c4",
+        "sha256": "40ec5acc32fa9b99bfd5b2c5847690b2a88a0871d61152883a8d75d2d6324b6d"
+      },
+      {
+        "page": 187,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/187",
+        "revid": 9822614,
+        "timestamp": "2020-01-02T16:09:32Z",
+        "mw_sha1": "a8384b41c99f0690141761ffeacb09fc8a35aec1",
+        "sha256": "0e38813d5964d3ecf62250476e4f57409e654956a54a87577bac17282083a334"
+      },
+      {
+        "page": 188,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/188",
+        "revid": 9824423,
+        "timestamp": "2020-01-03T02:27:37Z",
+        "mw_sha1": "98da0b9e6dfa7a7ab9ae1902f1b7a031d7524310",
+        "sha256": "201ae9176b05c469240f6444f9e7b009402251be6a9aea7cb8d52b69f5561939"
+      },
+      {
+        "page": 189,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/189",
+        "revid": 9824453,
+        "timestamp": "2020-01-03T02:30:51Z",
+        "mw_sha1": "7749424cd98716eac555c7d2817de4e65e3a028b",
+        "sha256": "aa77dbfbcff8d94380f97942f8b8691ec4de14cd080a6ca6d2ee5f54ba124e33"
+      },
+      {
+        "page": 190,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/190",
+        "revid": 9825486,
+        "timestamp": "2020-01-03T06:28:54Z",
+        "mw_sha1": "40d942d7a38ce470ded81ebc0c53aa1c2870a935",
+        "sha256": "87191a1b6da5795afed285e71f9b7ffab035d4b014b8095ae82963b519c9572d"
+      },
+      {
+        "page": 191,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/191",
+        "revid": 9893624,
+        "timestamp": "2020-01-27T14:33:05Z",
+        "mw_sha1": "785f0829a7771a6b76e61f77222c73d59bd34b75",
+        "sha256": "2584a7e2d76125a892aa756f982c7afda184c00107df8192e0ed4fe7591582fd"
+      },
+      {
+        "page": 192,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/192",
+        "revid": 9894962,
+        "timestamp": "2020-01-28T02:07:56Z",
+        "mw_sha1": "ad808f04dfd1727df7567f0031b54ccee112b789",
+        "sha256": "ff90afd6da723a31b2e317f8071778896bc58504b0bd7676e5117fea3b7f5a4e"
+      },
+      {
+        "page": 193,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/193",
+        "revid": 9895000,
+        "timestamp": "2020-01-28T02:11:48Z",
+        "mw_sha1": "a0fb8262aa4bdf93cf9cc02daa17e87ddef0a157",
+        "sha256": "7c95fa9d08710d8e8874be7e67a4f3084dc453d334b769970a35c4f9e4f34028"
+      },
+      {
+        "page": 194,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/194",
+        "revid": 9895117,
+        "timestamp": "2020-01-28T03:46:16Z",
+        "mw_sha1": "ebd551af190a89257ec632734292ccfa6c41d0ef",
+        "sha256": "5326b83240c6c5c7558ec4bd569c74bd49cf58b78f72b3258609baded45cf6d2"
+      },
+      {
+        "page": 195,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/195",
+        "revid": 9953772,
+        "timestamp": "2020-02-21T15:21:56Z",
+        "mw_sha1": "5c3644de0ef5b9b8f945874733f768748d9a5c05",
+        "sha256": "fbb55396fcfd2e9f5769e75ab8ac18a387c6ae70f9a43dc88e2dceb2deca80f6"
+      },
+      {
+        "page": 196,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/196",
+        "revid": 9953933,
+        "timestamp": "2020-02-21T15:35:38Z",
+        "mw_sha1": "4a2eab469cfbe511e8c5d1c10fef90342f8c5105",
+        "sha256": "96f20e805123801917d375ff35a447f1d80b4452fcd437b7648fc73251ead0ca"
+      },
+      {
+        "page": 197,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/197",
+        "revid": 13057610,
+        "timestamp": "2023-03-09T13:22:01Z",
+        "mw_sha1": "d7858b70e1b630a84329bcc7fb0fe6ccb89bb954",
+        "sha256": "16957103ce816cf4f5f1034facf8ea3ee2724673b99eab42a24f72c8adfe3b91"
+      },
+      {
+        "page": 198,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/198",
+        "revid": 13057611,
+        "timestamp": "2023-03-09T13:22:40Z",
+        "mw_sha1": "2bdc7b6218699840ba6231730968787140addcd0",
+        "sha256": "533c30284e6a43289b0114acc2a9bb7b691269c2c6531e01329aacf6bdcb1b90"
+      },
+      {
+        "page": 199,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/199",
+        "revid": 13057614,
+        "timestamp": "2023-03-09T13:23:07Z",
+        "mw_sha1": "7ca1bf1dfb79de5d9184844b8eb353b4e9b9d764",
+        "sha256": "6ed1a10ef47426a4a8e5053e84bdecfbdc9185a2000a0644a5fa4cfd11a72f43"
+      },
+      {
+        "page": 200,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/200",
+        "revid": 13057616,
+        "timestamp": "2023-03-09T13:24:42Z",
+        "mw_sha1": "f81edcb8038df9a796a9554310e5de9ff623f229",
+        "sha256": "60728ab6926ba9fb8c1e39180dabf2eb6b36f4c11103e477a8d1d622bc5c4a06"
+      },
+      {
+        "page": 201,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/201",
+        "revid": 13057618,
+        "timestamp": "2023-03-09T13:25:06Z",
+        "mw_sha1": "7cd762b827ba1cf0682ae38e3c190dc54306647d",
+        "sha256": "34de53222358811fc095e93060b921e13e6bdcadc2168571fa05f36d6c7bac72"
+      },
+      {
+        "page": 202,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/202",
+        "revid": 13057619,
+        "timestamp": "2023-03-09T13:25:29Z",
+        "mw_sha1": "47e4e6a776cdf06d85e849aa76eca977ec880ddb",
+        "sha256": "d8fdd4b475dc5ec90244d5ea759a079d7cb8683c3d4f10799fc3c4914ed36e27"
+      },
+      {
+        "page": 203,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/203",
+        "revid": 13057620,
+        "timestamp": "2023-03-09T13:25:51Z",
+        "mw_sha1": "b9328ad93864ba804a6064020f2b68dee31d3b4e",
+        "sha256": "62c062eee4bc0afa3a377e0ab4f46c08f05b0d91f6c8258d37f199488d1cbed6"
+      },
+      {
+        "page": 204,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/204",
+        "revid": 13057623,
+        "timestamp": "2023-03-09T13:26:13Z",
+        "mw_sha1": "cf357e20028c04d661bc84e0ea23c7ff1283d1a6",
+        "sha256": "ec2c3c4e75502f22b9f01a807c7b949455b3911da81a18e858eef47c1f9e74a9"
+      },
+      {
+        "page": 205,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/205",
+        "revid": 13057624,
+        "timestamp": "2023-03-09T13:26:36Z",
+        "mw_sha1": "99fed815a7ce05479301be91430101fad677abff",
+        "sha256": "2bdfb0265282f579bb46b18667f9b00e35b0da9dd1bf22c4eefaec6bfd8de9e3"
+      },
+      {
+        "page": 206,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/206",
+        "revid": 13057627,
+        "timestamp": "2023-03-09T13:27:32Z",
+        "mw_sha1": "f9971e48071dc4d59a3e093757dbb974f9ecf307",
+        "sha256": "c5fb6f7675fef5d3bdaa06e60776a4aa6a474c74cb52966a67f87fce24c05f38"
+      },
+      {
+        "page": 207,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/207",
+        "revid": 13057628,
+        "timestamp": "2023-03-09T13:27:52Z",
+        "mw_sha1": "4ddc7d245d4fd174600e3e93936fc5dfd5f98fee",
+        "sha256": "341c6e79dfa5069c2746274d23a0840eb095a826583a659b7550e9737be588b6"
+      },
+      {
+        "page": 208,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/208",
+        "revid": 10181248,
+        "timestamp": "2020-05-18T00:59:25Z",
+        "mw_sha1": "d010525cbe930dc9cf3e182d3501ec2f7720ee9b",
+        "sha256": "b02a5ec31651ae2226f58947a9f5cd78301625682a4ef4572021e2c28ecc03c4"
+      },
+      {
+        "page": 209,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/209",
+        "revid": 10394748,
+        "timestamp": "2020-08-16T03:15:27Z",
+        "mw_sha1": "bbb2adb60a4a4d1438c208beaf8d4f0fa742dd3b",
+        "sha256": "0f0c45ccc576ebc63e7b1e7b34b2036438adb92bf831a5695a49c0769280364b"
+      },
+      {
+        "page": 210,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/210",
+        "revid": 10394768,
+        "timestamp": "2020-08-16T03:33:55Z",
+        "mw_sha1": "28f20647a70bb7adc4d200aca4cdc63206ad8451",
+        "sha256": "3a1a7904c23853c7de41008f6ca8d04f5a8d4b5126fb3aed6bdd59fee590f912"
+      },
+      {
+        "page": 211,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/211",
+        "revid": 10394786,
+        "timestamp": "2020-08-16T03:50:40Z",
+        "mw_sha1": "7eb676696ad525b5b93abd24df3314a8b34c5f7f",
+        "sha256": "c06d90a49f6acaa3cf65f30c7bd3a38c1078c357b95e794a3a52a525ea0cbb0f"
+      },
+      {
+        "page": 212,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/212",
+        "revid": 10394787,
+        "timestamp": "2020-08-16T03:55:56Z",
+        "mw_sha1": "a241279591a109a4dbc8e90eb0c69b874bff6ab2",
+        "sha256": "12ca09814df497c5847551d5643142077cecd16653581a5a777761453b3fee5c"
+      },
+      {
+        "page": 213,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/213",
+        "revid": 10394791,
+        "timestamp": "2020-08-16T04:02:41Z",
+        "mw_sha1": "2cf949bee77318aed7267126964e47070b77e058",
+        "sha256": "2bda0d93d5d8acba5bb4a77809979fc94409bce700267dab0c9d6e73869e4005"
+      },
+      {
+        "page": 214,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/214",
+        "revid": 10394879,
+        "timestamp": "2020-08-16T05:53:23Z",
+        "mw_sha1": "06582e3aa15110279b5062496108953f6ad8bc65",
+        "sha256": "182ff3521c939a201041cf7b44b910326d5c91c5e96e4df7d404347b1d5c8dfb"
+      },
+      {
+        "page": 215,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/215",
+        "revid": 10396887,
+        "timestamp": "2020-08-17T11:50:36Z",
+        "mw_sha1": "bf4e6edc2b282f3d0ca192976efab00e42a16a4b",
+        "sha256": "11e1c132bf660dafa9cffa96751a2f45d7708f8c630da92c2aae6945c2a94b97"
+      },
+      {
+        "page": 216,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/216",
+        "revid": 10396982,
+        "timestamp": "2020-08-17T13:01:34Z",
+        "mw_sha1": "aaa71cebd851e39fd656843e07dea5264311da1b",
+        "sha256": "5f0cf24fedc80c111c0f86ea367f08f2e7c54e09c66cd8ff204ff6d56bcea8e4"
+      },
+      {
+        "page": 217,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/217",
+        "revid": 10397215,
+        "timestamp": "2020-08-17T16:48:44Z",
+        "mw_sha1": "885e8df7643de590a756f1e037bee5f02fcc2be4",
+        "sha256": "f87f0d6130486f482fb046aef0697193a37e978c84e547b84d059e501840c385"
+      },
+      {
+        "page": 218,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/218",
+        "revid": 10397914,
+        "timestamp": "2020-08-18T06:56:23Z",
+        "mw_sha1": "604f7bda885cab4e8cafc9c55876fb4383a190dc",
+        "sha256": "71e98a1aa79a10a0387b17100575200e37f8ded5bc48e04a0c6df28c193d1f19"
+      },
+      {
+        "page": 219,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/219",
+        "revid": 11728498,
+        "timestamp": "2021-09-26T14:41:23Z",
+        "mw_sha1": "9ab16f4bce188a4071997831cbfb0384378cf4a4",
+        "sha256": "31fd1035f82ed3a91a2ee344167fc83feb3eabcca8cabfbd7f4e7116d338895f"
+      },
+      {
+        "page": 220,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/220",
+        "revid": 10398225,
+        "timestamp": "2020-08-18T11:40:12Z",
+        "mw_sha1": "125306f251c7cdee714dbaaa7f8fe78a124eafe2",
+        "sha256": "001a165e30b3f4696cfe576f934f494539e96ead5cf933f9f42e9f9eefbe738a"
+      },
+      {
+        "page": 221,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/221",
+        "revid": 10398239,
+        "timestamp": "2020-08-18T11:49:02Z",
+        "mw_sha1": "a5830530df9a11e93f3db2f6c17a93a6205771a3",
+        "sha256": "31e157f8a6a106be1cc72389ecbe4c07e96a03b4c532a60e0fe2a843bf9fed45"
+      },
+      {
+        "page": 222,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/222",
+        "revid": 10399802,
+        "timestamp": "2020-08-19T12:43:04Z",
+        "mw_sha1": "79ddce446e1ecb04a002183d1dd0336f29e15158",
+        "sha256": "0b86f4b43c6cc714903a0e4cc95fa2d3ffed5c6e39a397163f2902b0e1439c11"
+      },
+      {
+        "page": 223,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/223",
+        "revid": 10482233,
+        "timestamp": "2020-09-30T17:08:12Z",
+        "mw_sha1": "d7f3bacb20978f2d1bfe05725abf85c38434dfb1",
+        "sha256": "9f52e92ff9e526c05470ca6da99a8880d37e98206b3ff7480fdd2a430ccd6802"
+      },
+      {
+        "page": 224,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/224",
+        "revid": 10482247,
+        "timestamp": "2020-09-30T17:12:25Z",
+        "mw_sha1": "c4d568312ac2506b701349304b30b3991599c206",
+        "sha256": "80319cded350cd9b96494c258d471fe3e9ff40b956f1981c8ae1f7f9f7b77cc2"
+      },
+      {
+        "page": 225,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/225",
+        "revid": 10482306,
+        "timestamp": "2020-09-30T17:50:53Z",
+        "mw_sha1": "f1a112722779f8908bd911cdd1226f6223430e86",
+        "sha256": "5e4d181df3d75ffc9b01da43db5a39ca9436af8b622b08d2b68c95059f6a7473"
+      },
+      {
+        "page": 226,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/226",
+        "revid": 11725750,
+        "timestamp": "2021-09-26T01:31:42Z",
+        "mw_sha1": "5bb64692ce7e142608cbae8d05768c45086343d4",
+        "sha256": "43fc706cf220e97601eaf12d7655c9fe8bc70051db23b1284b45bfc04fb2d952"
+      },
+      {
+        "page": 227,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/227",
+        "revid": 11725752,
+        "timestamp": "2021-09-26T01:36:19Z",
+        "mw_sha1": "2fede0044b895ac5f98e99be581f0399721d67bc",
+        "sha256": "cf5596e2991b9a15fb71131b45ad55aaf63ca9181ee807aec01397096a80446b"
+      },
+      {
+        "page": 228,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/228",
+        "revid": 11725757,
+        "timestamp": "2021-09-26T01:48:58Z",
+        "mw_sha1": "3dc592c4a577bf7f80231d6407da13b09c576453",
+        "sha256": "c14f1f1a9c03afb9a12888a8c874c191b578ac4d2f4c02c9e9f5a980339c3947"
+      },
+      {
+        "page": 229,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/229",
+        "revid": 11725759,
+        "timestamp": "2021-09-26T01:53:43Z",
+        "mw_sha1": "f7ea90b48b5d8db01585db6d599bae66dfb451b4",
+        "sha256": "051ec2ea106b9c09f4c663fd17181c340b710d6a2f2c475c96f8e0f983057f00"
+      },
+      {
+        "page": 230,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/230",
+        "revid": 11725773,
+        "timestamp": "2021-09-26T02:08:18Z",
+        "mw_sha1": "25902acc0f520a3eab8632a8c9c40400f8ad3951",
+        "sha256": "d26e938174d2f97847c355546e6541852b27b79cac991ce986874563ed9bb0ef"
+      },
+      {
+        "page": 231,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/231",
+        "revid": 11725777,
+        "timestamp": "2021-09-26T02:11:59Z",
+        "mw_sha1": "86bca5e101a3e30322aa9f9b57939056af8bd5fb",
+        "sha256": "b754ee557900acb833c78e9d9720cb7a1ad81acc14643e4376b0d5b88c124a34"
+      },
+      {
+        "page": 232,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/232",
+        "revid": 11725779,
+        "timestamp": "2021-09-26T02:16:59Z",
+        "mw_sha1": "04d22332c02892fdf7f444dc0b7e21b57e6c41f6",
+        "sha256": "188d107892356e072f548931d2f67d77c84d6fa241911d07018e5423bbe1e7c7"
+      },
+      {
+        "page": 233,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/233",
+        "revid": 11725783,
+        "timestamp": "2021-09-26T02:21:14Z",
+        "mw_sha1": "c9d20cea4b8bc8aff1e5ddb8dcb4b37a8cd130f4",
+        "sha256": "de9a83320bf578e95b8f2ea070d1e0433980840e5487e44d5e6db5e66e077d6f"
+      },
+      {
+        "page": 234,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/234",
+        "revid": 11725785,
+        "timestamp": "2021-09-26T02:25:35Z",
+        "mw_sha1": "8cd56b0bcfef5cda0c1d07f689a07106b9288e8c",
+        "sha256": "9c1015da6f3ef2082ddc9ea5e12bc798915b7620eb6a96d63735cac8946af71c"
+      },
+      {
+        "page": 235,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/235",
+        "revid": 11725808,
+        "timestamp": "2021-09-26T02:49:59Z",
+        "mw_sha1": "6145b7d0d54210b52e592c112f2e3a6371bc3f99",
+        "sha256": "5f43e1681c7661137aef2dc1b17c0e33d7659da10e88a3789396a499ab09ecd5"
+      },
+      {
+        "page": 236,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/236",
+        "revid": 11725816,
+        "timestamp": "2021-09-26T02:54:42Z",
+        "mw_sha1": "86a66bb97f24e9000bd74a6a02b56382dc45f1f5",
+        "sha256": "a3632c1e11657d5b5085055084324a1dedec9532af14c39e12b58d48a0027f39"
+      },
+      {
+        "page": 237,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/237",
+        "revid": 11725847,
+        "timestamp": "2021-09-26T03:51:44Z",
+        "mw_sha1": "512e0dac669fa8eb8fffde2a1bcbea6ecf1b4f53",
+        "sha256": "d2d47f14ee55e5b81c3a2c86b5288f17730b30ff8229a44fd28fe41492ae9386"
+      },
+      {
+        "page": 238,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/238",
+        "revid": 11725849,
+        "timestamp": "2021-09-26T03:56:47Z",
+        "mw_sha1": "5082fa9aa65c6a9a6eec84cff0509177f664e630",
+        "sha256": "a9613a471f458d2feec1d2a2ec374010032153607e43649a21f062e7c44e5e06"
+      },
+      {
+        "page": 239,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/239",
+        "revid": 11725857,
+        "timestamp": "2021-09-26T04:14:04Z",
+        "mw_sha1": "eb01ef1e1be262ce3238a1229b3a3c778fd51fc9",
+        "sha256": "4db14a99cc23fcbacf59d5a8ada7055153d5cd85e2d89aa01892484f2dff4d77"
+      },
+      {
+        "page": 240,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/240",
+        "revid": 11725871,
+        "timestamp": "2021-09-26T04:20:47Z",
+        "mw_sha1": "d82ae22a6252dff736bc3d713507493294150174",
+        "sha256": "94c04ce616ac59e9f24b43591bc28ce852e9921c8e10b9471b26d1355bad7e64"
+      },
+      {
+        "page": 241,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/241",
+        "revid": 11725882,
+        "timestamp": "2021-09-26T04:25:53Z",
+        "mw_sha1": "f2b2dfd23d730fcb4bb22fff7fc29b078eeb212e",
+        "sha256": "8de8bd216e932433c4d2c7f34c3b000791c3295daf7c255c18b543f4bc384a6f"
+      },
+      {
+        "page": 242,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/242",
+        "revid": 11725887,
+        "timestamp": "2021-09-26T04:30:33Z",
+        "mw_sha1": "ab93e407ac9f39a5c9bf36fd46673180069e74b3",
+        "sha256": "c9bf8281963dcc66dc48561b7d44ee68e39550ff29bc85004cbd8ad1527033a7"
+      },
+      {
+        "page": 243,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/243",
+        "revid": 11725890,
+        "timestamp": "2021-09-26T04:34:10Z",
+        "mw_sha1": "f0e0136967e3e00927568d8f83cf1cea0502756d",
+        "sha256": "af431b850a2a572315737d2b543a7027843df0ac8388b57cbb3e4a5f787230b9"
+      },
+      {
+        "page": 244,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/244",
+        "revid": 11725897,
+        "timestamp": "2021-09-26T04:41:22Z",
+        "mw_sha1": "6174d22a2d6f5999dd00b902d57437981d18a23c",
+        "sha256": "e9e5e504a5d5e0bf5cfc7ee18ac5a074bf308b66eb91e11f99bcc6bca5b5dafa"
+      },
+      {
+        "page": 245,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/245",
+        "revid": 11725899,
+        "timestamp": "2021-09-26T04:45:26Z",
+        "mw_sha1": "20dbb698c9f7dfc54d610c9971435de7b99305d0",
+        "sha256": "019f886546d3bbbac8e5ec8a1f184b334463d9b712e00f35b7c26f6d87a6513e"
+      },
+      {
+        "page": 246,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/246",
+        "revid": 11725928,
+        "timestamp": "2021-09-26T05:27:30Z",
+        "mw_sha1": "707a449b154e8bac31cbcd7871348c14e19ce30d",
+        "sha256": "9b1cba3d43c03c270f0b640e779566768a91a161f0bb3deb0feb95fe399e1778"
+      },
+      {
+        "page": 247,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/247",
+        "revid": 11725930,
+        "timestamp": "2021-09-26T05:29:08Z",
+        "mw_sha1": "eac6312697d6fc278639836c3ae8400d910a1a08",
+        "sha256": "f3bc614b5e169e620905f6bd9caa64a5d1f9748956b3e30893dde2d3511fa293"
+      },
+      {
+        "page": 248,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/248",
+        "revid": 11725933,
+        "timestamp": "2021-09-26T05:32:48Z",
+        "mw_sha1": "8ecf2edecf8f27c7836e1056a05d13693daa4af3",
+        "sha256": "ce666d132b2f51aedee7ca19e7a6817d5ea65e35fca3dfbc62c6ebd475f540ab"
+      },
+      {
+        "page": 249,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/249",
+        "revid": 11725936,
+        "timestamp": "2021-09-26T05:38:39Z",
+        "mw_sha1": "051d9e89e0e5480669e3d85142745adb3fcb0c3c",
+        "sha256": "3f361ae0259b8715341ef64d53b3e6a0042e2454b76c341a7386a421191c2abe"
+      },
+      {
+        "page": 250,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/250",
+        "revid": 11725937,
+        "timestamp": "2021-09-26T05:42:40Z",
+        "mw_sha1": "f46a0984c013a6fe995d818ebb22e253ef585c6c",
+        "sha256": "4e163407ab613fd8dca1472ef44ba73816c0781862ec79a972f15c2176d017c3"
+      },
+      {
+        "page": 251,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/251",
+        "revid": 11725940,
+        "timestamp": "2021-09-26T05:46:04Z",
+        "mw_sha1": "0d0c439e723b7a70b6e8f3ee86bbd98d9a1a1dc8",
+        "sha256": "45a51e6fb7d97e51784918b09d588c54727aba3d5e44005af1bc8753908f9468"
+      },
+      {
+        "page": 252,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/252",
+        "revid": 11725962,
+        "timestamp": "2021-09-26T05:58:24Z",
+        "mw_sha1": "36bd95c7c3e8374079855dc593d24a3df3b4fa97",
+        "sha256": "b76de349dcda581109d21e3a4b994fa35e7ad9cbd506380bb6b6931a63a979aa"
+      },
+      {
+        "page": 253,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/253",
+        "revid": 11726137,
+        "timestamp": "2021-09-26T06:30:40Z",
+        "mw_sha1": "32e8e460bbf5bb13fafeedafde8c0666e9f0593f",
+        "sha256": "94799901a379501117288448170f737864d91d6b5e87652dfe4febe240a79e77"
+      },
+      {
+        "page": 254,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/254",
+        "revid": 11726176,
+        "timestamp": "2021-09-26T06:39:26Z",
+        "mw_sha1": "3069aadd95dfc2e0771897beb147c0a699cda76c",
+        "sha256": "273e91c0abbb78950be37e461eab8929dec4c023bc1c3a899b0cad7ef629b21f"
+      },
+      {
+        "page": 255,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/255",
+        "revid": 11726210,
+        "timestamp": "2021-09-26T06:46:30Z",
+        "mw_sha1": "d41fb202a29c605bc96df5236edfa34c52366b6f",
+        "sha256": "75297ce3c0d16b3bb8a4016d40f3d9fa4c2f42d374806c6980260575c64539c1"
+      },
+      {
+        "page": 256,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/256",
+        "revid": 11726246,
+        "timestamp": "2021-09-26T06:54:26Z",
+        "mw_sha1": "59aec4d9f2ef8479738635ccb57d2165f25a8222",
+        "sha256": "82a3f22566cf2f23190fd04520991555db4b37afabb80a3bf7b954c41ff7f41a"
+      },
+      {
+        "page": 257,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/257",
+        "revid": 11726267,
+        "timestamp": "2021-09-26T06:59:15Z",
+        "mw_sha1": "388b959aed46ecf672b1ca75aae9ef761eb8b944",
+        "sha256": "55ef04feee10404440dcf1b873d7bffc01720d9493c762f78631653150ed3c31"
+      },
+      {
+        "page": 258,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/258",
+        "revid": 11726321,
+        "timestamp": "2021-09-26T07:10:57Z",
+        "mw_sha1": "6992242cb9f9762340fbed3141257d4b2ee39217",
+        "sha256": "4692ab66f04bb8f1f86ad3bbb6807a2da70544495b067586946a7df30013b039"
+      },
+      {
+        "page": 259,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/259",
+        "revid": 11727928,
+        "timestamp": "2021-09-26T12:18:58Z",
+        "mw_sha1": "233a013380fbe998c4091eb7f66ddeb624155f41",
+        "sha256": "668cc379c888117e6af8317471d94e161ba655dc5c94ab7aa359016ce9cca2ce"
+      },
+      {
+        "page": 260,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/260",
+        "revid": 11727946,
+        "timestamp": "2021-09-26T12:22:02Z",
+        "mw_sha1": "6cd824c3a421a64c5b7bfd36914989cc353d192e",
+        "sha256": "98ca501ac60e24d8df0405a3f3e205d9a7f99fbd6702878fbfc7e572f61ba446"
+      },
+      {
+        "page": 261,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/261",
+        "revid": 11727970,
+        "timestamp": "2021-09-26T12:26:15Z",
+        "mw_sha1": "01315a5620f61ce30d7ed7f5faa978e1c16f6fce",
+        "sha256": "7f1adec43e72515414e6ddde676990616af2731437ad8d97fe9878c3c19760be"
+      },
+      {
+        "page": 262,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/262",
+        "revid": 11727995,
+        "timestamp": "2021-09-26T12:30:24Z",
+        "mw_sha1": "d1cccf92f4838d7104c2928f8e43c72b163f5411",
+        "sha256": "1e80b7456ea6d576b18db23d39f15f28f4e660ec114a67cbf13b8e32e3966ada"
+      },
+      {
+        "page": 263,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/263",
+        "revid": 11728029,
+        "timestamp": "2021-09-26T12:37:30Z",
+        "mw_sha1": "1eb0693278e78e4921620066ff57ad4df1a21f12",
+        "sha256": "057130f1f6cd3e65f4586a92cc3737ffe4b4822af5950515c728b5ad4053c246"
+      },
+      {
+        "page": 264,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/264",
+        "revid": 11728046,
+        "timestamp": "2021-09-26T12:41:20Z",
+        "mw_sha1": "4a2070b84e7278fea53dbc71faade8c569c3037a",
+        "sha256": "a643ea675681986707a55f9a08b7ecb96a6d8e6411b829db694bd5718bb00aa7"
+      },
+      {
+        "page": 265,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/265",
+        "revid": 11728089,
+        "timestamp": "2021-09-26T12:48:35Z",
+        "mw_sha1": "aaf1268c5840616ef8db545841beab9ab54446fe",
+        "sha256": "2f2743863b35116ef587a1768f474698335cd59cd6dd7b478b8cff1630551563"
+      },
+      {
+        "page": 266,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/266",
+        "revid": 11728143,
+        "timestamp": "2021-09-26T12:59:15Z",
+        "mw_sha1": "73b19573380dc17b872444f8ad4e1f87c50b9954",
+        "sha256": "80a74b38258424b6ebd01cf3203b1c95bfae658f5b476a7e8d7c89b1dfa039d0"
+      },
+      {
+        "page": 267,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/267",
+        "revid": 11728183,
+        "timestamp": "2021-09-26T13:03:53Z",
+        "mw_sha1": "881da709664d70986731f11003e859aa5b6f2f6e",
+        "sha256": "4c6f92e641becfbf726abdb1e05f6f3dfc03ffc75d2f2a0cb4fc34e2f69eb52c"
+      },
+      {
+        "page": 268,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/268",
+        "revid": 11728203,
+        "timestamp": "2021-09-26T13:07:25Z",
+        "mw_sha1": "043609b33c382153f8cbf623a0c29f7b015e5884",
+        "sha256": "dc5e7ef9493f52a644a202e5c43a9b7d53b78f6a8c4f3c9e5c9271c8d79e2cbc"
+      },
+      {
+        "page": 269,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/269",
+        "revid": 11728219,
+        "timestamp": "2021-09-26T13:10:43Z",
+        "mw_sha1": "8a2f5c7aeb9566ab4a1d9efc69e4d896a80803b7",
+        "sha256": "3f2addf1380bacf749b6271f7448b2c50005c6747c8aa40a9362c5551babbb23"
+      },
+      {
+        "page": 270,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/270",
+        "revid": 11728264,
+        "timestamp": "2021-09-26T13:18:21Z",
+        "mw_sha1": "981f0eb050318e5eb945f12b4f6d5d0e6876d820",
+        "sha256": "0f4a225ebd5a73111d00a74063c2a757bd074848dc56f98dd004ed560fc0f1c5"
+      },
+      {
+        "page": 271,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/271",
+        "revid": 11728305,
+        "timestamp": "2021-09-26T13:24:45Z",
+        "mw_sha1": "10d36375c2d470584783bbd0db4b922b1d0a602d",
+        "sha256": "23fc9762b82d3476b24c14ba8e0b6537dc02aa2a80796bbc2cca01042b1ddcd7"
+      },
+      {
+        "page": 272,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/272",
+        "revid": 11728331,
+        "timestamp": "2021-09-26T13:29:44Z",
+        "mw_sha1": "e780684ff57ba8a3eaa6ac0fe86a86343a7db931",
+        "sha256": "08274a2f02188e7c6f5e698c3696f20d904399edb5e93aefd8df2e7f5bb233d6"
+      },
+      {
+        "page": 273,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/273",
+        "revid": 11728357,
+        "timestamp": "2021-09-26T13:36:03Z",
+        "mw_sha1": "64d42b9cb028f97c10b984b8dcddf21b26f5bdec",
+        "sha256": "303907efcc51298d3a7398db930a942f9fd50f2b18cc66c7dd3a9a3e3223d61b"
+      },
+      {
+        "page": 274,
+        "title": "Page:Bhagavad Gita - Annie Besant 4th edition.djvu/274",
+        "revid": 11728390,
+        "timestamp": "2021-09-26T13:53:07Z",
+        "mw_sha1": "058b2f59dd6871d4a20f592644e8238740e3109b",
+        "sha256": "c938a5989c0464b4a7a69a2ee1dd01e205c83625ae1b45650aeaa5e6de8102d3"
+      }
+    ]
+  },
+  "gretilWitness": {
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhagvg_u.htm",
+    "sha256": "dd38c34ea60e44338f5771b2b3969cc73884837b9f57b5ca5eeff933d047e40b",
+    "bytes": 101154,
+    "note": "Reference IAST verification witness only (not bundled into app runtime)."
+  }
+}

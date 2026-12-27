@@ -1,0 +1,33 @@
+{
+  "appTitle": "Anushasan",
+  "appSubtitle": "Gita for Discipline",
+  "notifications": {
+    "reveilleBody": "Order of the Day is waiting.",
+    "reportBody": "2100 hrs. Report to yourself."
+  },
+  "headings": {
+    "orderOfTheDay": "Order of the Day",
+    "carriedOut": "Carried out",
+    "decisionDrill": "Be one quickly",
+    "decidedOwnIt": "Decided, I own it",
+    "report": "Report",
+    "attributes": "10 Attributes",
+    "chapters": "18 Chapters",
+    "saved": "Saved",
+    "search": "Search",
+    "record": "Record",
+    "fairReview": "Fair Review",
+    "settings": "Settings",
+    "credits": "Credits"
+  },
+  "reportQuestions": {
+    "orderCarriedOut": "Order carried out?",
+    "studiedToday": "What did I study today?",
+    "wrongToday": "What did I do wrong today?"
+  },
+  "emptyStates": {
+    "oneLineTodo": "TODO: one_line",
+    "ordersTodo": "TODO: orders"
+  },
+  "reviewQuestions": []
+}

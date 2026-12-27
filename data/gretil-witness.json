@@ -1,0 +1,4902 @@
+[
+  {
+    "id": "1.1",
+    "chapter": 1,
+    "verse": 1,
+    "gretil_id": "1.1",
+    "iast": "dhṛtarāṣṭra uvāca dharmakṣetre kurukṣetre samavetā yuyutsavaḥ māmakāḥ pāṇḍavāś caiva kim akurvata sañjaya"
+  },
+  {
+    "id": "1.2",
+    "chapter": 1,
+    "verse": 2,
+    "gretil_id": "1.2",
+    "iast": "sañjaya uvāca dṛṣṭvā tu pāṇḍavānīkaṃ vyūḍhaṃ duryodhanas tadā ācāryam upasaṅgamya rājā vacanam abravīt"
+  },
+  {
+    "id": "1.3",
+    "chapter": 1,
+    "verse": 3,
+    "gretil_id": "1.3",
+    "iast": "paśyaitāṃ pāṇḍuputrāṇām ācārya mahatīṃ camūm vyūḍhāṃ drupadaputreṇa tava śiṣyeṇa dhīmatā"
+  },
+  {
+    "id": "1.4",
+    "chapter": 1,
+    "verse": 4,
+    "gretil_id": "1.4",
+    "iast": "atra śūrā maheṣvāsā bhīmārjunasamā yudhi yuyudhāno virāṭaśca drupadaś ca mahārathaḥ"
+  },
+  {
+    "id": "1.5",
+    "chapter": 1,
+    "verse": 5,
+    "gretil_id": "1.5",
+    "iast": "dhṛṣṭaketuś cekitānaḥ kāśirājaś ca vīryavān purujit kuntibhojaś ca śaibyaś ca narapuṅgavaḥ"
+  },
+  {
+    "id": "1.6",
+    "chapter": 1,
+    "verse": 6,
+    "gretil_id": "1.6",
+    "iast": "yudhāmanyuś ca vikrānta uttamaujāś ca vīryavān saubhadro draupadeyāś ca sarva eva mahārathāḥ"
+  },
+  {
+    "id": "1.7",
+    "chapter": 1,
+    "verse": 7,
+    "gretil_id": "1.7",
+    "iast": "asmākaṃ tu viśiṣṭā ye tān nibodha dvijottama nāyakā mama sainyasya saṃjñārthaṃ tān bravīmi te"
+  },
+  {
+    "id": "1.8",
+    "chapter": 1,
+    "verse": 8,
+    "gretil_id": "1.8",
+    "iast": "bhavān bhīṣmaś ca karṇaś ca kṛpaś ca samitiñjayaḥ aśvatthāmā vikarṇaś ca saumadattis tathaiva ca"
+  },
+  {
+    "id": "1.9",
+    "chapter": 1,
+    "verse": 9,
+    "gretil_id": "1.9",
+    "iast": "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ"
+  },
+  {
+    "id": "1.10",
+    "chapter": 1,
+    "verse": 10,
+    "gretil_id": "1.10",
+    "iast": "aparyāptaṃ tad asmākaṃ balaṃ bhīṣmābhirakṣitam paryāptaṃ tvidam eteṣāṃ balaṃ bhīmābhirakṣitam"
+  },
+  {
+    "id": "1.11",
+    "chapter": 1,
+    "verse": 11,
+    "gretil_id": "1.11",
+    "iast": "ayaneṣu ca sarveṣu yathābhāgam avasthitāḥ bhīṣmam evābhirakṣantu bhavantaḥ sarva eva hi"
+  },
+  {
+    "id": "1.12",
+    "chapter": 1,
+    "verse": 12,
+    "gretil_id": "1.12",
+    "iast": "tasya sañjanayan harṣaṃ kuruvṛddhaḥ pitāmahaḥ siṃhanādaṃ vinadyocchaiḥ śaṅkhaṃ dadhmau pratāpavān"
+  },
+  {
+    "id": "1.13",
+    "chapter": 1,
+    "verse": 13,
+    "gretil_id": "1.13",
+    "iast": "tataḥ śaṅkhāś ca bheryaś ca paṇavānakagomukhāḥ sahasaivābhyahanyanta sa śabdas tumulobhavat"
+  },
+  {
+    "id": "1.14",
+    "chapter": 1,
+    "verse": 14,
+    "gretil_id": "1.14",
+    "iast": "tataḥ śvetair hayair yukte mahati syandane sthitau mādhavaḥ pāṇḍavaś caiva divyau śaṅkhau pradaghmatuḥ"
+  },
+  {
+    "id": "1.15",
+    "chapter": 1,
+    "verse": 15,
+    "gretil_id": "1.15",
+    "iast": "pāñcajanyaṃ hṛṣīkeśo devadattaṃ dhanañjayaḥ pauṇḍraṃ dadhmau mahāśaṅkhaṃ bhīmakarmā vṛkodaraḥ"
+  },
+  {
+    "id": "1.16",
+    "chapter": 1,
+    "verse": 16,
+    "gretil_id": "1.16",
+    "iast": "anañtavijayaṃ rājā kuntīputro yudhiṣṭhiraḥ nakulaḥ sahadevaś ca sughoṣamaṇipuṣpakau"
+  },
+  {
+    "id": "1.17",
+    "chapter": 1,
+    "verse": 17,
+    "gretil_id": "1.17",
+    "iast": "kāśyaś ca parameṣvāsaḥ śikhaṇḍī ca mahārathaḥ dhṛṣṭadyumno virāṭaś ca sātyakiś cāparājitaḥ"
+  },
+  {
+    "id": "1.18",
+    "chapter": 1,
+    "verse": 18,
+    "gretil_id": "1.18",
+    "iast": "drupado draupadeyāś ca sarvaśaḥ pṛthivīpate saubhadraś ca mahābāhuḥ śaṅkhān dadhmuḥ pṛthakpṛthak"
+  },
+  {
+    "id": "1.19",
+    "chapter": 1,
+    "verse": 19,
+    "gretil_id": "1.19",
+    "iast": "sa ghoṣo dhārtarāṣṭrāṇāṃ hṛdayāni vyadārayat nabhaś ca pṛthivīṃ caiva tumulobhyanunādayan"
+  },
+  {
+    "id": "1.20",
+    "chapter": 1,
+    "verse": 20,
+    "gretil_id": "1.20",
+    "iast": "atha vyavasthitān dṛṣṭvā dhārtarāṣṭrānḥ kapidhvajaḥ pravṛtte śastrasaṃpāte dhanur udyamya pāṇḍavaḥ"
+  },
+  {
+    "id": "1.21",
+    "chapter": 1,
+    "verse": 21,
+    "gretil_id": "1.21",
+    "iast": "hṛṣīkeśaṃ tadā vākyam idam āha mahīpate senayor ubhayor madhye rathaṃ sthāpaya mecyuta"
+  },
+  {
+    "id": "1.22",
+    "chapter": 1,
+    "verse": 22,
+    "gretil_id": "1.22",
+    "iast": "yāvad etān nirikṣehaṃ yoddhukāmān avasthitān kair mayā saha yoddhavyam asmin raṇasamudyame"
+  },
+  {
+    "id": "1.23",
+    "chapter": 1,
+    "verse": 23,
+    "gretil_id": "1.23",
+    "iast": "yotsyamānān avekṣehaṃ ya etetra samāgatāḥ dhārtarāṣṭrasya durbuddher yuddhe priyacikīrṣavaḥ"
+  },
+  {
+    "id": "1.24",
+    "chapter": 1,
+    "verse": 24,
+    "gretil_id": "1.24",
+    "iast": "evam ukto hṛṣīkeśo guḍākeśena bhārata senayor ubhayor madhye sthāpayitvā rathottamam"
+  },
+  {
+    "id": "1.25",
+    "chapter": 1,
+    "verse": 25,
+    "gretil_id": "1.25",
+    "iast": "bhīṣmadroṇapramukhataḥ sarveṣāṃ ca mahīkṣitām uvāca pārtha paśyaitān samavetān kurūn iti"
+  },
+  {
+    "id": "1.26",
+    "chapter": 1,
+    "verse": 26,
+    "gretil_id": "1.26",
+    "iast": "tatrāpaśyat sthitān pārthaḥ pitṛn atha pitāmahān ācāryān mātulān bhrātṛn putrān pautrān sakhīṃs tathā"
+  },
+  {
+    "id": "1.27",
+    "chapter": 1,
+    "verse": 27,
+    "gretil_id": "1.27",
+    "iast": "śvaśurān suhṛdaś caiva senayor ubhayor api tān samīkṣya sa kaunteyaḥ sarvān bandhūn avasthitān"
+  },
+  {
+    "id": "1.28",
+    "chapter": 1,
+    "verse": 28,
+    "gretil_id": "1.28",
+    "iast": "kṛpayā parayāviṣṭo viṣīdann idamabravīt dṛṣṭvemaṃ svajanaṃ kṛṣṇa yuyutsuṃ samupasthitam"
+  },
+  {
+    "id": "1.29",
+    "chapter": 1,
+    "verse": 29,
+    "gretil_id": "1.29",
+    "iast": "sīdanti mama gātrāṇi mukhañ ca pariśuṣyati vepathuś ca śarīre me romaharṣaś ca jāyate"
+  },
+  {
+    "id": "1.30",
+    "chapter": 1,
+    "verse": 30,
+    "gretil_id": "1.30",
+    "iast": "gāṇḍīvaṃ straṃsate hastāt tvak caiva paridahyate na ca śaknomy avasthātuṃ bhramatīva ca me manaḥ"
+  },
+  {
+    "id": "1.31",
+    "chapter": 1,
+    "verse": 31,
+    "gretil_id": "1.31",
+    "iast": "nimittāni ca paśyāmi viparītāni keśava na ca śreyonupaśyāmi hatvā svajanam āhave"
+  },
+  {
+    "id": "1.32",
+    "chapter": 1,
+    "verse": 32,
+    "gretil_id": "1.32",
+    "iast": "na kāṅkṣe vijayaṃ kṛṣṇa na ca rājyaṃ sukhāni ca kiṃ no rājyena govinda kiṃ bhogair jīvitena vā"
+  },
+  {
+    "id": "1.33",
+    "chapter": 1,
+    "verse": 33,
+    "gretil_id": "1.33",
+    "iast": "yeṣām arthe kāṅkṣitaṃ no rājyaṃ bhogāḥ sukhāni ca ta imevasthitā yuddhe prāṇāṃs tyaktvā dhanāni ca"
+  },
+  {
+    "id": "1.34",
+    "chapter": 1,
+    "verse": 34,
+    "gretil_id": "1.34",
+    "iast": "ācāryāḥ pitaraḥ putrās tathaiva ca pitāmahāḥ mātulāḥ śvaśurāḥ pautrāḥ śyālāḥ sambandhinas tathā"
+  },
+  {
+    "id": "1.35",
+    "chapter": 1,
+    "verse": 35,
+    "gretil_id": "1.35",
+    "iast": "etān na hantum icchhāmi ghnatopi madhusūdana api trailokyarājyasya hetoḥ kiṃ nu mahīkṛte"
+  },
+  {
+    "id": "1.36",
+    "chapter": 1,
+    "verse": 36,
+    "gretil_id": "1.36",
+    "iast": "nihatya dhārtarāṣṭrān naḥ kā prītiḥ syājanārdana pāpam evāśrayed asmān hatvaitān ātatāyinaḥ"
+  },
+  {
+    "id": "1.37",
+    "chapter": 1,
+    "verse": 37,
+    "gretil_id": "1.37",
+    "iast": "tasmān nārhā vayaṃ hantuṃ dhārtarāṣṭrān svabāndhavān svajanaṃ hi kathaṃ hatvā sukhinaḥ syāma mādhava"
+  },
+  {
+    "id": "1.38",
+    "chapter": 1,
+    "verse": 38,
+    "gretil_id": "1.38",
+    "iast": "yadyapyete na paśyanti lobhopahatacetasaḥ kulakṣayakṛtaṃ doṣaṃ mitradrohe ca pātakam"
+  },
+  {
+    "id": "1.39",
+    "chapter": 1,
+    "verse": 39,
+    "gretil_id": "1.39",
+    "iast": "kathaṃ na jñeyam asmābhiḥ pāpād asmān nivartitum kulakṣayakṛtaṃ doṣaṃ prapaśyadbhir janārdana"
+  },
+  {
+    "id": "1.40",
+    "chapter": 1,
+    "verse": 40,
+    "gretil_id": "1.40",
+    "iast": "kulakṣaye praṇaśyanti kuladharmāḥ sanātanāḥ dharme naṣṭe kulaṃ kṛtsnam adharmobhibhavaty uta"
+  },
+  {
+    "id": "1.41",
+    "chapter": 1,
+    "verse": 41,
+    "gretil_id": "1.41",
+    "iast": "adharmābhibhavāt kṛṣṇa praduṣyanti kulastriyaḥ strīṣu duṣṭāsu vārṣṇeya jāyate varṇasaṅkaraḥ"
+  },
+  {
+    "id": "1.42",
+    "chapter": 1,
+    "verse": 42,
+    "gretil_id": "1.42",
+    "iast": "saṅkaro narakāyaiva kulaghnānāṃ kulasya ca patanti pitaro hy eṣāṃ luptapiṇḍodakakriyāḥ"
+  },
+  {
+    "id": "1.43",
+    "chapter": 1,
+    "verse": 43,
+    "gretil_id": "1.43",
+    "iast": "doṣair etaiḥ kulaghnānāṃ varṇasaṅkarakārakaiḥ utsādyante jātidharmāḥ kuladharmāś ca śāśvatāḥ"
+  },
+  {
+    "id": "1.44",
+    "chapter": 1,
+    "verse": 44,
+    "gretil_id": "1.44",
+    "iast": "utsannakuladharmāṇāṃ manuṣyāṇāṃ janārdana narake niyataṃ vāso bhavatīty anuśuśruma"
+  },
+  {
+    "id": "1.45",
+    "chapter": 1,
+    "verse": 45,
+    "gretil_id": "1.45",
+    "iast": "aho bata mahat pāpaṃ kartuṃ vyavasitā vayam yad rājyasukhalobhena hantuṃ svajanam udyatāḥ"
+  },
+  {
+    "id": "1.46",
+    "chapter": 1,
+    "verse": 46,
+    "gretil_id": "1.46",
+    "iast": "yadi mām apratīkāram aśastraṃ śastrapāṇayaḥ dhārtarāṣṭrā raṇe hanyus tan me kṣemataraṃ bhavet"
+  },
+  {
+    "id": "1.47",
+    "chapter": 1,
+    "verse": 47,
+    "gretil_id": "1.47",
+    "iast": "evam uktvārjunaḥ saṅkhye rathopastha upāviśat visṛjya saśaraṃ cāpaṃ śokasaṃvignamānasaḥ"
+  },
+  {
+    "id": "2.1",
+    "chapter": 2,
+    "verse": 1,
+    "gretil_id": "2.1",
+    "iast": "II. atha dvitīyodhyāyaḥ. (sāṅkhyayogaḥ) sañjaya uvāca taṃ tathā kṛpayāviṣṭam aśrupūrṇākulekṣaṇam viṣīdantam idaṃ vākyam uvāca madhusūdanaḥ"
+  },
+  {
+    "id": "2.2",
+    "chapter": 2,
+    "verse": 2,
+    "gretil_id": "2.2",
+    "iast": "śrībhagavān uvāca kutas tvā kaśmalam idaṃ viṣame samupasthitam anāryajuṣṭam asvargyam akīrtikaram arjuna"
+  },
+  {
+    "id": "2.3",
+    "chapter": 2,
+    "verse": 3,
+    "gretil_id": "2.3",
+    "iast": "klaibyaṃ mā sma gamaḥ pārtha naitat tvayy upapadyate kṣudraṃ hṛdayadaurbalyaṃ tyaktvottiṣṭha paraṃtapa"
+  },
+  {
+    "id": "2.4",
+    "chapter": 2,
+    "verse": 4,
+    "gretil_id": "2.4",
+    "iast": "arjuna uvāca kathaṃ bhīṣmam ahaṃ sāṅkhye droṇaṃ ca madhusūdana iṣubhiḥ pratiyotsyāmi pūjārhāv arisūdana"
+  },
+  {
+    "id": "2.5",
+    "chapter": 2,
+    "verse": 5,
+    "gretil_id": "2.5",
+    "iast": "gurūn ahatvā hi mahānubhāvān śreyo bhoktuṃ bhaikṣyam apīha loke hatvārthakāmāṃstu gurunihaiva bhuñjjīya bhogān rudhirapradigdhān"
+  },
+  {
+    "id": "2.6",
+    "chapter": 2,
+    "verse": 6,
+    "gretil_id": "2.6",
+    "iast": "na caitad vidmaḥ kataran no garīyo yad vā jayema yadi vā no jayeyuḥ yān eva hatvā na jijīviṣāmas tevasthitāḥ pramukhe dhārtarāṣṭrāḥ"
+  },
+  {
+    "id": "2.7",
+    "chapter": 2,
+    "verse": 7,
+    "gretil_id": "2.7",
+    "iast": "kārpaṇyadoṣopahatasvabhāvaḥ pṛcchāmi tvāṃ dharmasaṃmūḍhacetāḥ yac chreyaḥ syān niścitaṃ brūhi tan me śiṣyastehaṃ śādhi māṃ tvāṃ prapannam"
+  },
+  {
+    "id": "2.8",
+    "chapter": 2,
+    "verse": 8,
+    "gretil_id": "2.8",
+    "iast": "na hi prapaśyāmi mamāpanudyād yac chokam ucchoṣaṇam indriyāṇām avāpya bhūmāv asapatnam ṛddhaṃ rājyaṃ surāṇām api cādhipatyam"
+  },
+  {
+    "id": "2.9",
+    "chapter": 2,
+    "verse": 9,
+    "gretil_id": "2.9",
+    "iast": "sañjaya uvāca evam uktvā hṛṣīkeśaṃ guḍākeśaḥ paraṃtapaḥ na yotsya iti govindam uktvā tūṣṇīṃ babhūva ha"
+  },
+  {
+    "id": "2.10",
+    "chapter": 2,
+    "verse": 10,
+    "gretil_id": "2.10",
+    "iast": "tam uvāca hṛṣīkeśaḥ prahasann iva bhārata senayor ubhayor madhye viṣīdantam idaṃ vacaḥ"
+  },
+  {
+    "id": "2.11",
+    "chapter": 2,
+    "verse": 11,
+    "gretil_id": "2.11",
+    "iast": "śrībhagavān uvāca aśocyān anvaśocas tvaṃ prajñāvādāṃś ca bhāṣase gatāsūn agatāsūṃś ca nānuśocanti paṇḍitāḥ"
+  },
+  {
+    "id": "2.12",
+    "chapter": 2,
+    "verse": 12,
+    "gretil_id": "2.12",
+    "iast": "natv evāhaṃ jātu nāsaṃ na tvaṃ neme janādhipāḥ na caiva na bhaviṣyāmaḥ sarve vayam ataḥ param"
+  },
+  {
+    "id": "2.13",
+    "chapter": 2,
+    "verse": 13,
+    "gretil_id": "2.13",
+    "iast": "dehinosmin yathā dehe kaumāraṃ yauvanaṃ jarā tathā dehāntaraprāptir dhīras tatra na muhyati"
+  },
+  {
+    "id": "2.14",
+    "chapter": 2,
+    "verse": 14,
+    "gretil_id": "2.14",
+    "iast": "mātrāsparśās tu kaunteya śītoṣṇasukhaduḥkhadāḥ āgamāpāyinonityās tāṃs titikṣasva bhārata"
+  },
+  {
+    "id": "2.15",
+    "chapter": 2,
+    "verse": 15,
+    "gretil_id": "2.15",
+    "iast": "yaṃ hi na vyathayanty ete puruṣaṃ puruṣarṣabha samaduḥkhasukhaṃ dhīraṃ somṛtatvāya kalpate"
+  },
+  {
+    "id": "2.16",
+    "chapter": 2,
+    "verse": 16,
+    "gretil_id": "2.16",
+    "iast": "nāsato vidyate bhāvo nābhāvo vidyate sataḥ ubhayor api dṛṣṭo.antas tv anayos tattvadarśibhiḥ"
+  },
+  {
+    "id": "2.17",
+    "chapter": 2,
+    "verse": 17,
+    "gretil_id": "2.17",
+    "iast": "avināśi tu tad viddhi yena sarvam idaṃ tatam vināśam avyayasyāsya na kaścit kartum arhati"
+  },
+  {
+    "id": "2.18",
+    "chapter": 2,
+    "verse": 18,
+    "gretil_id": "2.18",
+    "iast": "antavanta ime dehā nityasyoktāḥ śarīriṇaḥ anāśinoprameyasya tasmād yudhyasva bhārata"
+  },
+  {
+    "id": "2.19",
+    "chapter": 2,
+    "verse": 19,
+    "gretil_id": "2.19",
+    "iast": "ya enaṃ vetti hantāraṃ yaś cainaṃ manyate hatam ubhau tau na vijānīto nāyaṃ hanti na hanyate"
+  },
+  {
+    "id": "2.20",
+    "chapter": 2,
+    "verse": 20,
+    "gretil_id": "2.20",
+    "iast": "na jāyate mriyate vā kadācin nāyaṃ bhūtvā bhavitā vā na bhūyaḥ ajo nityaḥ śāśvatoyaṃ purāṇo na hanyate hanyamāne śarīre"
+  },
+  {
+    "id": "2.21",
+    "chapter": 2,
+    "verse": 21,
+    "gretil_id": "2.21",
+    "iast": "vedāvināśinaṃ nityaṃ ya enam ajam avyayam kathaṃ sa puruṣaḥ pārtha kaṃ ghātayati hanti kam"
+  },
+  {
+    "id": "2.22",
+    "chapter": 2,
+    "verse": 22,
+    "gretil_id": "2.20 (misprinted, seq 22)",
+    "iast": "vāsāṃsi jīrṇāni yathā vihāya navāni gṛhṇāti naroparāṇi tathā śarīrāṇi vihāya jīrṇāni anyāni saṃyāti navāni dehī"
+  },
+  {
+    "id": "2.23",
+    "chapter": 2,
+    "verse": 23,
+    "gretil_id": "2.23",
+    "iast": "nainaṃ chindanti śastrāṇi nainaṃ dahati pāvakaḥ na cainaṃ kledayanty āpo na śoṣayati mārutaḥ"
+  },
+  {
+    "id": "2.24",
+    "chapter": 2,
+    "verse": 24,
+    "gretil_id": "2.24",
+    "iast": "acchedyoyam adāhyoyam akledyośoṣya eva ca nityaḥ sarvagataḥ sthāṇur acaloyaṃ sanātanaḥ"
+  },
+  {
+    "id": "2.25",
+    "chapter": 2,
+    "verse": 25,
+    "gretil_id": "2.25",
+    "iast": "avyaktoyam acintyoyam avikaryoyam ucyate tasmād evaṃ viditvainaṃ nānuśocitum arhasi"
+  },
+  {
+    "id": "2.26",
+    "chapter": 2,
+    "verse": 26,
+    "gretil_id": "2.26",
+    "iast": "atha cainaṃ nityajātaṃ nityaṃ vā manyase mṛtam tathāpi tvaṃ mahābāho naivaṃ śocitum arhasi"
+  },
+  {
+    "id": "2.27",
+    "chapter": 2,
+    "verse": 27,
+    "gretil_id": "2.27",
+    "iast": "jātasya hi dhruvo mṛtyur dhruvaṃ janma mṛtasya ca tasmād aparihāryerthe na tvaṃ śocitum arhasi"
+  },
+  {
+    "id": "2.28",
+    "chapter": 2,
+    "verse": 28,
+    "gretil_id": "2.28",
+    "iast": "avyaktādīni bhūtāni vyaktamadhyāni bhārata avyaktanidhanāny eva tatra kā paridevanā"
+  },
+  {
+    "id": "2.29",
+    "chapter": 2,
+    "verse": 29,
+    "gretil_id": "2.29",
+    "iast": "āścaryavat paśyati kaścid enam āścaryavad vadati tathaiva cānyaḥ āścaryavac cainam anyaḥ śṛṇoti śrutvāpy enaṃ veda na caiva kaścit"
+  },
+  {
+    "id": "2.30",
+    "chapter": 2,
+    "verse": 30,
+    "gretil_id": "2.30",
+    "iast": "dehī nityam avadhyoyaṃ dehe sarvasya bhārata tasmāt sarvāṇi bhūtāni na tvaṃ śocitum arhasi"
+  },
+  {
+    "id": "2.31",
+    "chapter": 2,
+    "verse": 31,
+    "gretil_id": "2.31",
+    "iast": "svadharmam api cāvekṣya na vikampitum arhasi dharmyād dhi yuddhāc chreyonyat kṣatriyasya na vidyate"
+  },
+  {
+    "id": "2.32",
+    "chapter": 2,
+    "verse": 32,
+    "gretil_id": "2.32",
+    "iast": "yadṛcchayā copapannaṃ svargadvāram apāvṛtam sukhinaḥ kṣatriyāḥ pārtha labhante yuddham īdṛśam"
+  },
+  {
+    "id": "2.33",
+    "chapter": 2,
+    "verse": 33,
+    "gretil_id": "2.33",
+    "iast": "atha cet tvam imaṃ dhārmyaṃ saṅgrāmaṃ na kariṣyasi tataḥ svadharmaṃ kīrtiṃ ca hitvā pāpam avāpsyasi"
+  },
+  {
+    "id": "2.34",
+    "chapter": 2,
+    "verse": 34,
+    "gretil_id": "2.34",
+    "iast": "akīrtiṃ cāpi bhūtāni kathayiṣyanti tevyayām saṃbhāvitasya cākīrtir maraṇād atiricyate"
+  },
+  {
+    "id": "2.35",
+    "chapter": 2,
+    "verse": 35,
+    "gretil_id": "2.35",
+    "iast": "bhayād raṇād uparataṃ maṃsyante tvāṃ mahārathāḥ yeṣāṃ ca tvaṃ bahumato bhūtvā yāsyasi lāghavam"
+  },
+  {
+    "id": "2.36",
+    "chapter": 2,
+    "verse": 36,
+    "gretil_id": "2.36",
+    "iast": "avācyavādāṃś ca bahūn vadiṣyanti tavāhitāḥ nindantas tava sāmarthyaṃ tato duḥkhataraṃ nu kim"
+  },
+  {
+    "id": "2.37",
+    "chapter": 2,
+    "verse": 37,
+    "gretil_id": "2.37",
+    "iast": "hato vā prāpsyasi svargaṃ jitvā vā bhokṣyase mahīm tasmād uttiṣṭha kaunteya yuddhāya kṛtaniścayaḥ"
+  },
+  {
+    "id": "2.38",
+    "chapter": 2,
+    "verse": 38,
+    "gretil_id": "2.38",
+    "iast": "sukhaduḥkhe same kṛtvā lābhālābhau jayājayau tato yuddhāya yujyasva naivaṃ pāpam avāpsyasi"
+  },
+  {
+    "id": "2.39",
+    "chapter": 2,
+    "verse": 39,
+    "gretil_id": "2.39",
+    "iast": "eṣā tebhihitā sāṅkhye buddhir yoge tv imāṃ śṛṇu buddhyā yukto yayā pārtha karmabandhaṃ prahāsyasi"
+  },
+  {
+    "id": "2.40",
+    "chapter": 2,
+    "verse": 40,
+    "gretil_id": "2.40",
+    "iast": "nehābhikramanāśosti pratyavāyo na vidyate svalpam apy asya dharmasya trāyate mahato bhayāt"
+  },
+  {
+    "id": "2.41",
+    "chapter": 2,
+    "verse": 41,
+    "gretil_id": "2.41",
+    "iast": "vyavasāyātmikā buddhir ekeha kurunandana bahuśākhā hy anantāś ca buddhayovyavasāyinām"
+  },
+  {
+    "id": "2.42",
+    "chapter": 2,
+    "verse": 42,
+    "gretil_id": "2.42",
+    "iast": "yām imāṃ puṣpitāṃ vācaṃ pravadanty avipaścitaḥ vedavādaratāḥ pārtha nānyad astīti vādinaḥ"
+  },
+  {
+    "id": "2.43",
+    "chapter": 2,
+    "verse": 43,
+    "gretil_id": "2.43",
+    "iast": "kāmātmānaḥ svargaparā janmakarmaphalapradām kriyāviśeṣabahulāṃ bhogaiśvaryagatiṃ prati"
+  },
+  {
+    "id": "2.44",
+    "chapter": 2,
+    "verse": 44,
+    "gretil_id": "2.44",
+    "iast": "bhogaiśvaryaprasaktānāṃ tayāpahṛtacetasām vyavasāyātmikā buddhiḥ samādhau na vidhīyate"
+  },
+  {
+    "id": "2.45",
+    "chapter": 2,
+    "verse": 45,
+    "gretil_id": "2.45",
+    "iast": "traiguṇyaviṣayā vedā nistraiguṇyo bhavārjuna nirdvandvo nityasatvastho niryogakṣema ātmavān"
+  },
+  {
+    "id": "2.46",
+    "chapter": 2,
+    "verse": 46,
+    "gretil_id": "2.46",
+    "iast": "yāvān artha udapāne sarvataḥ saṃplutodake tāvān sarveṣu vedeṣu brāhmaṇasya vijānataḥ"
+  },
+  {
+    "id": "2.47",
+    "chapter": 2,
+    "verse": 47,
+    "gretil_id": "2.47",
+    "iast": "karmaṇy evādhikāras te mā phaleṣu kadācana mā karmaphalahetur bhūr mā te saṅgostv akarmaṇi"
+  },
+  {
+    "id": "2.48",
+    "chapter": 2,
+    "verse": 48,
+    "gretil_id": "2.48",
+    "iast": "yogasthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya siddhyasiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate"
+  },
+  {
+    "id": "2.49",
+    "chapter": 2,
+    "verse": 49,
+    "gretil_id": "2.49",
+    "iast": "dūreṇa hy avaraṃ karma buddhiyogād dhanañjaya buddhau śaraṇam anviccha kṛpaṇāḥ phalahetavaḥ"
+  },
+  {
+    "id": "2.50",
+    "chapter": 2,
+    "verse": 50,
+    "gretil_id": "2.50",
+    "iast": "buddhiyukto jahātīha ubhe sukṛtaduṣkṛte tasmād yogāya yujyasva yogaḥ karmasu kauśalam"
+  },
+  {
+    "id": "2.51",
+    "chapter": 2,
+    "verse": 51,
+    "gretil_id": "2.51",
+    "iast": "karmajaṃ buddhiyuktā hi phalaṃ tyaktvā manīṣiṇaḥ janmabandhavinirmuktāḥ padaṃ gacchhanty anāmayam"
+  },
+  {
+    "id": "2.52",
+    "chapter": 2,
+    "verse": 52,
+    "gretil_id": "2.52",
+    "iast": "yadā te mohakalilaṃ buddhir vyatitariṣyati tadā gantāsi nirvedaṃ śrotavyasya śrutasya ca"
+  },
+  {
+    "id": "2.53",
+    "chapter": 2,
+    "verse": 53,
+    "gretil_id": "2.53",
+    "iast": "śrutivipratipannā te yadā sthāsyati niścalā samādhāv acalā buddhis tadā yogam avāpsyasi"
+  },
+  {
+    "id": "2.54",
+    "chapter": 2,
+    "verse": 54,
+    "gretil_id": "2.54",
+    "iast": "arjuna uvāca sthitaprajñasya kā bhāṣā samādhisthasya keśava sthitadhīḥ kiṃ prabhāṣeta kim āsīta vrajeta kim"
+  },
+  {
+    "id": "2.55",
+    "chapter": 2,
+    "verse": 55,
+    "gretil_id": "2.55",
+    "iast": "śrībhagavān uvāca prajahāti yadā kāmān sarvān pārtha manogatān ātmany evātmanā tuṣṭaḥ sthitaprajñas tadocyate"
+  },
+  {
+    "id": "2.56",
+    "chapter": 2,
+    "verse": 56,
+    "gretil_id": "2.56",
+    "iast": "duḥkheṣv anudvignamanāḥ sukheṣu vigataspṛhaḥ vītarāgabhayakrodhaḥ sthitadhīr munir ucyate"
+  },
+  {
+    "id": "2.57",
+    "chapter": 2,
+    "verse": 57,
+    "gretil_id": "2.57",
+    "iast": "yaḥ sarvatrānabhisnehas tattatprāpya śubhāśubham nābhinandati na dveṣṭi tasya prajñā pratiṣṭhitā"
+  },
+  {
+    "id": "2.58",
+    "chapter": 2,
+    "verse": 58,
+    "gretil_id": "2.58",
+    "iast": "yadā saṃharate cāyaṃ kūrmoṅgānīva sarvaśaḥ indriyāṇīndriyārthebhyas tasya prajñā pratiṣṭhitā"
+  },
+  {
+    "id": "2.59",
+    "chapter": 2,
+    "verse": 59,
+    "gretil_id": "2.59",
+    "iast": "viṣayā vinivartante nirāhārasya dehinaḥ rasavarjaṃ rasopy asya paraṃ dṛṣṭvā nivartate"
+  },
+  {
+    "id": "2.60",
+    "chapter": 2,
+    "verse": 60,
+    "gretil_id": "2.60",
+    "iast": "yatato hy api kaunteya puruṣasya vipaścitaḥ indriyāṇi pramāthīni haranti prasabhaṃ manaḥ"
+  },
+  {
+    "id": "2.61",
+    "chapter": 2,
+    "verse": 61,
+    "gretil_id": "2.61",
+    "iast": "tāni sarvāṇi saṃyamya yukta āsīta matparaḥ vaśe hi yasyendriyāṇi tasya prajñā pratiṣṭhitā"
+  },
+  {
+    "id": "2.62",
+    "chapter": 2,
+    "verse": 62,
+    "gretil_id": "2.62",
+    "iast": "dhyāyato viṣayān puṃsaḥ saṅgas teṣūpajāyate saṅgāt sañjāyate kāmaḥ kāmāt krodhobhijāyate"
+  },
+  {
+    "id": "2.63",
+    "chapter": 2,
+    "verse": 63,
+    "gretil_id": "2.63",
+    "iast": "krodhād bhavati saṃmohaḥ saṃmohāt smṛtivibhramaḥ smṛtibhraṃśād buddhināśo buddhināśāt praṇaśyati"
+  },
+  {
+    "id": "2.64",
+    "chapter": 2,
+    "verse": 64,
+    "gretil_id": "2.64",
+    "iast": "rāgadveṣavimuktais tu viṣayān indriyaiś caran ātmavaśyair vidheyātmā prasādam adhigacchati"
+  },
+  {
+    "id": "2.65",
+    "chapter": 2,
+    "verse": 65,
+    "gretil_id": "2.65",
+    "iast": "prasāde sarvaduḥkhānāṃ hānir asyopajāyate prasannacetaso hy āśu buddhiḥ paryavatiṣṭhate"
+  },
+  {
+    "id": "2.66",
+    "chapter": 2,
+    "verse": 66,
+    "gretil_id": "2.66",
+    "iast": "nāsti buddhir ayuktasya na cāyuktasya bhāvanā na cābhāvayataḥ śāntir aśāntasya kutaḥ sukham"
+  },
+  {
+    "id": "2.67",
+    "chapter": 2,
+    "verse": 67,
+    "gretil_id": "2.67",
+    "iast": "indriyāṇāṃ hi caratāṃ yan manonuvidhīyate tad asya harati prajñāṃ vāyur nāvam ivāmbhasi"
+  },
+  {
+    "id": "2.68",
+    "chapter": 2,
+    "verse": 68,
+    "gretil_id": "2.68",
+    "iast": "tasmād yasya mahābāho nigṛhītāni sarvaśaḥ indriyāṇīndriyārthebhyas tasya prajñā pratiṣṭhitā"
+  },
+  {
+    "id": "2.69",
+    "chapter": 2,
+    "verse": 69,
+    "gretil_id": "2.69",
+    "iast": "yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī yasyāṃ jāgrati bhūtāni sā niśā paśyato muneḥ"
+  },
+  {
+    "id": "2.70",
+    "chapter": 2,
+    "verse": 70,
+    "gretil_id": "2.70",
+    "iast": "āpūryamāṇam acalapratiṣṭhaṃ samudram āpaḥ praviśanti yadvat tadvat kāmā yaṃ praviśanti sarve sa śāntim āpnoti na kāmakāmī"
+  },
+  {
+    "id": "2.71",
+    "chapter": 2,
+    "verse": 71,
+    "gretil_id": "2.71",
+    "iast": "vihāya kāmān yaḥ sarvān pumāṃś carati niḥspṛhaḥ nirmamo nirahaṃkāraḥ sa śāntim adhigacchhati"
+  },
+  {
+    "id": "2.72",
+    "chapter": 2,
+    "verse": 72,
+    "gretil_id": "2.72",
+    "iast": "eṣā brāhmī sthitiḥ pārtha naināṃ prāpya vimuhyati sthitvāsyām antakālepi brahmanirvāṇam ṛcchati"
+  },
+  {
+    "id": "3.1",
+    "chapter": 3,
+    "verse": 1,
+    "gretil_id": "3.1",
+    "iast": "III. atha tṛtīyodhyāyaḥ. (karmayogaḥ) arjuna uvāca jyāyasī cet karmaṇas te matā buddhir janārdana tat kiṃ karmaṇi ghore māṃ niyojayasi keśava"
+  },
+  {
+    "id": "3.2",
+    "chapter": 3,
+    "verse": 2,
+    "gretil_id": "3.2",
+    "iast": "vyāmiśreṇeva vākyena buddhiṃ mohayasīva me tad ekaṃ vada niścitya yena śreyoham āpnuyām"
+  },
+  {
+    "id": "3.3",
+    "chapter": 3,
+    "verse": 3,
+    "gretil_id": "3.3",
+    "iast": "śrībhagavān uvāca lokesmin dvividhā niṣṭhā purā proktā mayānagha jñānayogena sāṅkhyānāṃ karmayogena yoginām"
+  },
+  {
+    "id": "3.4",
+    "chapter": 3,
+    "verse": 4,
+    "gretil_id": "3.4",
+    "iast": "na karmaṇām anārambhān naiṣkarmyaṃ puruṣośnute na ca saṃnyasanād eva siddhiṃ samadhigacchati"
+  },
+  {
+    "id": "3.5",
+    "chapter": 3,
+    "verse": 5,
+    "gretil_id": "3.5",
+    "iast": "na hi kaścit kṣaṇam api jātu tiṣṭhaty akarmakṛt kāryate hy avaśaḥ karma sarvaḥ prakṛtijair guṇaiḥ"
+  },
+  {
+    "id": "3.6",
+    "chapter": 3,
+    "verse": 6,
+    "gretil_id": "3.6",
+    "iast": "karmendriyāṇi saṃyamya ya āste manasā smaran indriyārthān vimūḍhātmā mithyācāraḥ sa ucyate"
+  },
+  {
+    "id": "3.7",
+    "chapter": 3,
+    "verse": 7,
+    "gretil_id": "3.7",
+    "iast": "yas tv indriyāṇi manasā niyamyārabhaterjuna karmaindriyaiḥ karmayogam asaktaḥ sa viśiṣyate"
+  },
+  {
+    "id": "3.8",
+    "chapter": 3,
+    "verse": 8,
+    "gretil_id": "3.8",
+    "iast": "niyataṃ kuru karma tvaṃ karma jyāyo hy akarmaṇaḥ śarīrayātrāpi ca te na prasidhyed akarmaṇaḥ"
+  },
+  {
+    "id": "3.9",
+    "chapter": 3,
+    "verse": 9,
+    "gretil_id": "3.9",
+    "iast": "yajñārthāt karmaṇonyatra lokoyaṃ karmabandhanaḥ tadarthaṃ karma kaunteya muktasaṅgaḥ samācara"
+  },
+  {
+    "id": "3.10",
+    "chapter": 3,
+    "verse": 10,
+    "gretil_id": "3.10",
+    "iast": "sahayajñāḥ prajāḥ sṛṣṭvā purovāca prajāpatiḥ anena prasaviṣyadhvam eṣa vostv iṣṭakāmadhuk"
+  },
+  {
+    "id": "3.11",
+    "chapter": 3,
+    "verse": 11,
+    "gretil_id": "3.11",
+    "iast": "devān bhāvayatānena te devā bhāvayantu vaḥ parasparaṃ bhāvayantaḥ śreyaḥ param avāpsyatha"
+  },
+  {
+    "id": "3.12",
+    "chapter": 3,
+    "verse": 12,
+    "gretil_id": "3.12",
+    "iast": "iṣṭān bhogān hi vo devā dāsyante yajñabhāvitāḥ tair dattān apradāyaibhyo yo bhuṅkte stena eva saḥ"
+  },
+  {
+    "id": "3.13",
+    "chapter": 3,
+    "verse": 13,
+    "gretil_id": "3.13",
+    "iast": "yajñaśiṣṭāśinaḥ santo mucyante sarvakilbiṣaiḥ bhuñjate te tv aghaṃ pāpā ye pacanty ātmakāraṇāt"
+  },
+  {
+    "id": "3.14",
+    "chapter": 3,
+    "verse": 14,
+    "gretil_id": "3.14",
+    "iast": "annād bhavanti bhūtāni parjanyād annasaṃbhavaḥ yajñād bhavati parjanyo yajñaḥ karmasamudbhavaḥ"
+  },
+  {
+    "id": "3.15",
+    "chapter": 3,
+    "verse": 15,
+    "gretil_id": "3.15",
+    "iast": "karma brahmodbhavaṃ viddhi brahmākṣarasamudbhavam tasmāt sarvagataṃ brahma nityaṃ yajñe pratiṣṭhitam"
+  },
+  {
+    "id": "3.16",
+    "chapter": 3,
+    "verse": 16,
+    "gretil_id": "3.16",
+    "iast": "evaṃ pravartitaṃ cakraṃ nānuvartayatīha yaḥ aghāyur indriyārāmo moghaṃ pārtha sa jīvati"
+  },
+  {
+    "id": "3.17",
+    "chapter": 3,
+    "verse": 17,
+    "gretil_id": "3.17",
+    "iast": "yas tv ātmaratir eva syād ātmatṛptaś ca mānavaḥ ātmany eva ca saṃtuṣṭas tasya kāryaṃ na vidyate"
+  },
+  {
+    "id": "3.18",
+    "chapter": 3,
+    "verse": 18,
+    "gretil_id": "3.18",
+    "iast": "naiva tasya kṛtenārtho nākṛteneha kaścana na cāsya sarvabhūteṣu kaścid arthavyapāśrayaḥ"
+  },
+  {
+    "id": "3.19",
+    "chapter": 3,
+    "verse": 19,
+    "gretil_id": "3.19",
+    "iast": "tasmād asaktaḥ satataṃ kāryaṃ karma samācara asakto hy ācaran karma param āpnoti pūruṣaḥ"
+  },
+  {
+    "id": "3.20",
+    "chapter": 3,
+    "verse": 20,
+    "gretil_id": "3.20",
+    "iast": "karmaṇaiva hi saṃsiddhim āsthitā janakādayaḥ lokasaṃgraham evāpi saṃpaśyan kartum arhasi"
+  },
+  {
+    "id": "3.21",
+    "chapter": 3,
+    "verse": 21,
+    "gretil_id": "3.21",
+    "iast": "yadyad ācarati śreṣṭhas tattad evetaro janaḥ sa yat pramāṇaṃ kurute lokas tad anuvartate"
+  },
+  {
+    "id": "3.22",
+    "chapter": 3,
+    "verse": 22,
+    "gretil_id": "3.22",
+    "iast": "na me pārthāsti kartavyaṃ triṣu lokeṣu kiṃcana nānavāptam avāptavyaṃ varta eva ca karmaṇi"
+  },
+  {
+    "id": "3.23",
+    "chapter": 3,
+    "verse": 23,
+    "gretil_id": "3.23",
+    "iast": "yadi hy ahaṃ na varteyaṃ jātu karmaṇy atandritaḥ mama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ"
+  },
+  {
+    "id": "3.24",
+    "chapter": 3,
+    "verse": 24,
+    "gretil_id": "3.24",
+    "iast": "utsīdeyur ime lokā na kuryāṃ karma ced aham saṃkarasya ca kartā syām upahanyām imāḥ prajāḥ"
+  },
+  {
+    "id": "3.25",
+    "chapter": 3,
+    "verse": 25,
+    "gretil_id": "3.25",
+    "iast": "saktāḥ karmaṇy avidvāṃso yathā kurvanti bhārata kuryād vidvāṃs tathāsaktaś cikīrṣur lokasaṃgraham"
+  },
+  {
+    "id": "3.26",
+    "chapter": 3,
+    "verse": 26,
+    "gretil_id": "3.26",
+    "iast": "na buddhibhedaṃ janayed ajñānāṃ karmasaṃginām joṣayet sarvakarmāṇi vidvān yuktaḥ samācaran"
+  },
+  {
+    "id": "3.27",
+    "chapter": 3,
+    "verse": 27,
+    "gretil_id": "3.27",
+    "iast": "prakṛteḥ kriyamāṇāni guṇaiḥ karmāṇi sarvaśaḥ ahaṃkāravimūḍhātmā kartāham iti manyate"
+  },
+  {
+    "id": "3.28",
+    "chapter": 3,
+    "verse": 28,
+    "gretil_id": "3.28",
+    "iast": "tattvavit tu mahābāho guṇakarmavibhāgayoḥ guṇā guṇeṣu vartanta iti matvā na sajjate"
+  },
+  {
+    "id": "3.29",
+    "chapter": 3,
+    "verse": 29,
+    "gretil_id": "3.29",
+    "iast": "prakṛter guṇasaṃmūḍhāḥ sajjante guṇakarmasu tān akṛtsnavido mandān kṛtsnavin na vicālayet"
+  },
+  {
+    "id": "3.30",
+    "chapter": 3,
+    "verse": 30,
+    "gretil_id": "3.30",
+    "iast": "mayi sarvāṇi karmāṇi saṃnyasyādhyātmacetasā nirāśīr nirmamo bhūtvā yudhyasva vigatajvaraḥ"
+  },
+  {
+    "id": "3.31",
+    "chapter": 3,
+    "verse": 31,
+    "gretil_id": "3.31",
+    "iast": "ye me matam idaṃ nityam anutiṣṭhanti mānavāḥ śraddhāvantonasūyanto mucyante tepi karmabhiḥ"
+  },
+  {
+    "id": "3.32",
+    "chapter": 3,
+    "verse": 32,
+    "gretil_id": "3.32",
+    "iast": "ye tv etad abhyasūyanto nānutiṣṭhanti me matam sarvajñānavimūḍhāṃs tān viddhi naṣṭān acetasaḥ"
+  },
+  {
+    "id": "3.33",
+    "chapter": 3,
+    "verse": 33,
+    "gretil_id": "3.33",
+    "iast": "sadṛśaṃ ceṣṭate svasyāḥ prakṛter jñānavān api prakṛtiṃ yānti bhūtāni nigrahaḥ kiṃ kariṣyati"
+  },
+  {
+    "id": "3.34",
+    "chapter": 3,
+    "verse": 34,
+    "gretil_id": "3.34",
+    "iast": "indriyasyendriyasyārthe rāgadveṣau vyavasthitau tayor na vaśam āgacchhet tau hy asya paripanthinau"
+  },
+  {
+    "id": "3.35",
+    "chapter": 3,
+    "verse": 35,
+    "gretil_id": "3.35",
+    "iast": "śreyān svadharmo viguṇaḥ paradharmāt svanuṣṭhitāt svadharme nidhanaṃ śreyaḥ paradharmo bhayāvahaḥ"
+  },
+  {
+    "id": "3.36",
+    "chapter": 3,
+    "verse": 36,
+    "gretil_id": "3.36",
+    "iast": "arjuna uvāca atha kena prayuktoyaṃ pāpaṃ carati pūruṣaḥ anicchann api vārṣṇeya balād iva niyojitaḥ"
+  },
+  {
+    "id": "3.37",
+    "chapter": 3,
+    "verse": 37,
+    "gretil_id": "3.37",
+    "iast": "śrībhagavān uvāca kāma eṣa krodha eṣa rajoguṇasamudbhavaḥ mahāśano mahāpāpmā viddhy enam iha vairiṇam"
+  },
+  {
+    "id": "3.38",
+    "chapter": 3,
+    "verse": 38,
+    "gretil_id": "3.38",
+    "iast": "dhūmenāvriyate vanhir yathādarśo malena ca yatholbenāvṛto garbhas tathā tenedam āvṛtam"
+  },
+  {
+    "id": "3.39",
+    "chapter": 3,
+    "verse": 39,
+    "gretil_id": "3.39",
+    "iast": "āvṛtaṃ jñānam etena jñānino nityavairiṇā kāmarupeṇa kaunteya duṣpūreṇānalena ca"
+  },
+  {
+    "id": "3.40",
+    "chapter": 3,
+    "verse": 40,
+    "gretil_id": "3.40",
+    "iast": "indriyāṇi mano buddhir asyādhiṣṭhānam ucyate etair vimohayaty eṣa jñānam āvṛtya dehinam"
+  },
+  {
+    "id": "3.41",
+    "chapter": 3,
+    "verse": 41,
+    "gretil_id": "3.41",
+    "iast": "tasmāt tvam indriyāṇy ādau niyamya bharatarṣabha pāpmānaṃ prajahi hy enaṃ jñānavijñānanāśanam"
+  },
+  {
+    "id": "3.42",
+    "chapter": 3,
+    "verse": 42,
+    "gretil_id": "3.42",
+    "iast": "indriyāṇi parāṇy āhur indriyebhyaḥ paraṃ manaḥ manasas tu parā buddhir yo buddheḥ paratas tu saḥ"
+  },
+  {
+    "id": "3.43",
+    "chapter": 3,
+    "verse": 43,
+    "gretil_id": "3.43",
+    "iast": "evaṃ buddheḥ paraṃ buddhvā saṃstabhyātmānam ātmanā jahi śatruṃ mahābāho kāmarūpaṃ durāsadam"
+  },
+  {
+    "id": "4.1",
+    "chapter": 4,
+    "verse": 1,
+    "gretil_id": "4.1",
+    "iast": "IV. atha caturthodhyāyaḥ. (jñānakarmasaṃnyāsayogaḥ) śrībhagavān uvāca imaṃ vivasvate yogaṃ proktavān aham avyayam vivasvān manave prāha manur ikṣvākavebravīt"
+  },
+  {
+    "id": "4.2",
+    "chapter": 4,
+    "verse": 2,
+    "gretil_id": "4.2",
+    "iast": "evaṃ paramparāprāptam imaṃ rājarṣayo viduḥ sa kāleneha mahatā yogo naṣṭaḥ paraṃtapa"
+  },
+  {
+    "id": "4.3",
+    "chapter": 4,
+    "verse": 3,
+    "gretil_id": "4.3",
+    "iast": "sa evāyaṃ mayā tedya yogaḥ proktaḥ purātanaḥ bhaktosi me sakhā ceti rahasyaṃ hy etad uttamam"
+  },
+  {
+    "id": "4.4",
+    "chapter": 4,
+    "verse": 4,
+    "gretil_id": "4.4",
+    "iast": "arjuna uvāca aparaṃ bhavato janma paraṃ janma vivasvataḥ katham etad vijānīyāṃ tvam ādau proktavān iti"
+  },
+  {
+    "id": "4.5",
+    "chapter": 4,
+    "verse": 5,
+    "gretil_id": "4.5",
+    "iast": "śrībhagavānuvāca bahūni me vyatītāni janmāni tava cārjuna tāny ahaṃ veda sarvāṇi na tvaṃ vettha paraṃtapa"
+  },
+  {
+    "id": "4.6",
+    "chapter": 4,
+    "verse": 6,
+    "gretil_id": "4.6",
+    "iast": "ajopi sann avyayātmā bhūtānām īśvaropi san prakṛtiṃ svām adhiṣṭhāya saṃbhavāmy ātmamāyayā"
+  },
+  {
+    "id": "4.7",
+    "chapter": 4,
+    "verse": 7,
+    "gretil_id": "4.7",
+    "iast": "yadā yadā hi dharmasya glānir bhavati bhārata abhyutthānam adharmasya tadātmānaṃ sṛjāmy aham"
+  },
+  {
+    "id": "4.8",
+    "chapter": 4,
+    "verse": 8,
+    "gretil_id": "4.8",
+    "iast": "paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām dharmasaṃsthāpanārthāya saṃbhavāmi yuge yuge"
+  },
+  {
+    "id": "4.9",
+    "chapter": 4,
+    "verse": 9,
+    "gretil_id": "4.9",
+    "iast": "janma karma ca me divyam evaṃ yo vetti tattvataḥ tyaktvā dehaṃ punarjanma naiti mām eti sorjuna"
+  },
+  {
+    "id": "4.10",
+    "chapter": 4,
+    "verse": 10,
+    "gretil_id": "4.10",
+    "iast": "vītarāgabhayakrodhā manmayā mām upāśritāḥ bahavo jñānatapasā pūtā madbhāvam āgatāḥ"
+  },
+  {
+    "id": "4.11",
+    "chapter": 4,
+    "verse": 11,
+    "gretil_id": "4.11",
+    "iast": "ye yathā māṃ prapadyante tāṃs tathaiva bhajāmy aham mama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ"
+  },
+  {
+    "id": "4.12",
+    "chapter": 4,
+    "verse": 12,
+    "gretil_id": "4.12",
+    "iast": "kāṃkṣantaḥ karmaṇāṃ siddhiṃ yajanta iha devatāḥ kṣipraṃ hi mānuṣe loke siddhir bhavati karmajā"
+  },
+  {
+    "id": "4.13",
+    "chapter": 4,
+    "verse": 13,
+    "gretil_id": "4.13",
+    "iast": "cāturvarṇyaṃ mayā sṛṣṭaṃ guṇakarmavibhāgaśaḥ tasya kartāram api māṃ viddhy akartāram avyayam"
+  },
+  {
+    "id": "4.14",
+    "chapter": 4,
+    "verse": 14,
+    "gretil_id": "4.14",
+    "iast": "na māṃ karmāṇi limpanti na me karmaphale spṛhā iti māṃ yobhijānāti karmabhir na sa badhyate"
+  },
+  {
+    "id": "4.15",
+    "chapter": 4,
+    "verse": 15,
+    "gretil_id": "4.15",
+    "iast": "evaṃ jñātvā kṛtaṃ karma pūrvair api mumukṣubhiḥ kuru karmaiva tasmāt tvaṃ pūrvaiḥ pūrvataraṃ kṛtam"
+  },
+  {
+    "id": "4.16",
+    "chapter": 4,
+    "verse": 16,
+    "gretil_id": "4.16",
+    "iast": "kiṃ karma kimakarmeti kavayopy atra mohitāḥ tat te karma pravakṣyāmi yaj jñātvā mokṣyaseśubhāt"
+  },
+  {
+    "id": "4.17",
+    "chapter": 4,
+    "verse": 17,
+    "gretil_id": "4.17",
+    "iast": "karmaṇo hy api boddhavyaṃ boddhavyaṃ ca vikarmaṇaḥ akarmaṇaś ca boddhavyaṃ gahanā karmaṇo gatiḥ"
+  },
+  {
+    "id": "4.18",
+    "chapter": 4,
+    "verse": 18,
+    "gretil_id": "4.18",
+    "iast": "karmaṇy akarma yaḥ paśyed akarmaṇi ca karma yaḥ sa buddhimān manuṣyeṣu sa yuktaḥ kṛtsnakarmakṛt"
+  },
+  {
+    "id": "4.19",
+    "chapter": 4,
+    "verse": 19,
+    "gretil_id": "4.19",
+    "iast": "yasya sarve samārambhāḥ kāmasaṃkalpavarjitāḥ jñānāgnidagdhakarmāṇaṃ tam āhuḥ paṇḍitaṃ budhāḥ"
+  },
+  {
+    "id": "4.20",
+    "chapter": 4,
+    "verse": 20,
+    "gretil_id": "4.20",
+    "iast": "tyaktvā karmaphalāsaṅgaṃ nityatṛpto nirāśrayaḥ karmaṇy abhipravṛttopi naiva kiṃcit karoti saḥ"
+  },
+  {
+    "id": "4.21",
+    "chapter": 4,
+    "verse": 21,
+    "gretil_id": "4.21",
+    "iast": "nirāśīr yatacittātmā tyaktasarvaparigrahaḥ śārīraṃ kevalaṃ karma kurvan nāpnoti kilbiṣam"
+  },
+  {
+    "id": "4.22",
+    "chapter": 4,
+    "verse": 22,
+    "gretil_id": "4.22",
+    "iast": "yadṛcchālābhasaṃtuṣṭo dvandvātīto vimatsaraḥ samaḥ siddhāv asiddhau ca kṛtvāpi na nibadhyate"
+  },
+  {
+    "id": "4.23",
+    "chapter": 4,
+    "verse": 23,
+    "gretil_id": "4.23",
+    "iast": "gatasaṅgasya muktasya jñānāvasthitacetasaḥ yajñāyācarataḥ karma samagraṃ pravilīyate"
+  },
+  {
+    "id": "4.24",
+    "chapter": 4,
+    "verse": 24,
+    "gretil_id": "4.24",
+    "iast": "brahmārpaṇaṃ brahma havir brahmāgnau brahmaṇā hutam brahmaiva tena gantavyaṃ brahmakarmasamādhinā"
+  },
+  {
+    "id": "4.25",
+    "chapter": 4,
+    "verse": 25,
+    "gretil_id": "4.25",
+    "iast": "daivam evāpare yajñaṃ yoginaḥ paryupāsate brahmāgnāv apare yajñaṃ yajñenaivopajuvhati"
+  },
+  {
+    "id": "4.26",
+    "chapter": 4,
+    "verse": 26,
+    "gretil_id": "4.26",
+    "iast": "śrotrādīnīndriyāṇy anye saṃyamāgniṣu juvhati śabdādīn viṣayān anya indriyāgniṣu juvhati"
+  },
+  {
+    "id": "4.27",
+    "chapter": 4,
+    "verse": 27,
+    "gretil_id": "4.27",
+    "iast": "sarvāṇīndriyakarmāṇi prāṇakarmāṇi cāpare ātmasaṃyamayogāgnau juvhati jñānadīpite"
+  },
+  {
+    "id": "4.28",
+    "chapter": 4,
+    "verse": 28,
+    "gretil_id": "4.28",
+    "iast": "dravyayajñās tapoyajñā yogayajñās tathāpare svādhyāyajñānayajñāś ca yatayaḥ saṃśitavratāḥ"
+  },
+  {
+    "id": "4.29",
+    "chapter": 4,
+    "verse": 29,
+    "gretil_id": "4.29",
+    "iast": "apāne juvhati prāṇaṃ prāṇepānaṃ tathāpare prāṇāpānagatī ruddhvā prāṇāyāmaparāyaṇāḥ"
+  },
+  {
+    "id": "4.30",
+    "chapter": 4,
+    "verse": 30,
+    "gretil_id": "4.30",
+    "iast": "apare niyatāhārāḥ prāṇān prāṇeṣu juvhati sarvepy ete yajñavido yajñakṣapitakalmaṣāḥ"
+  },
+  {
+    "id": "4.31",
+    "chapter": 4,
+    "verse": 31,
+    "gretil_id": "4.31",
+    "iast": "yajñaśiṣṭāmṛtabhujo yānti brahma sanātanam nāyaṃ lokosty ayajñasya kutonyaḥ kurusattama"
+  },
+  {
+    "id": "4.32",
+    "chapter": 4,
+    "verse": 32,
+    "gretil_id": "4.32",
+    "iast": "evaṃ bahuvidhā yajñā vitatā brahmaṇo mukhe karmajān viddhi tān sarvān evaṃ jñātvā vimokṣyase"
+  },
+  {
+    "id": "4.33",
+    "chapter": 4,
+    "verse": 33,
+    "gretil_id": "4.33",
+    "iast": "śreyān dravyamayād yajñāj jñānayajñaḥ paraṃtapa sarvaṃ karmākhilaṃ pārtha jñāne parisamāpyate"
+  },
+  {
+    "id": "4.34",
+    "chapter": 4,
+    "verse": 34,
+    "gretil_id": "4.34",
+    "iast": "tad viddhi praṇipātena paripraśnena sevayā upadekṣyanti te jñānaṃ jñāninas tattvadarśinaḥ"
+  },
+  {
+    "id": "4.35",
+    "chapter": 4,
+    "verse": 35,
+    "gretil_id": "4.35",
+    "iast": "yaj jñātvā na punar moham evaṃ yāsyasi pāṇḍava yena bhūtāny aśeṣeṇa drakṣyasy ātmany atho mayi"
+  },
+  {
+    "id": "4.36",
+    "chapter": 4,
+    "verse": 36,
+    "gretil_id": "4.36",
+    "iast": "api ced asi pāpebhyaḥ sarvebhyaḥ pāpakṛttamaḥ sarvaṃ jñānaplavenaiva vṛjinaṃ saṃtariṣyasi"
+  },
+  {
+    "id": "4.37",
+    "chapter": 4,
+    "verse": 37,
+    "gretil_id": "4.37",
+    "iast": "yathaidhāṃsi samiddhognir bhasmasāt kuruterjuna jñānāgniḥ sarvakarmāṇi bhasmasāt kurute tathā"
+  },
+  {
+    "id": "4.38",
+    "chapter": 4,
+    "verse": 38,
+    "gretil_id": "4.38",
+    "iast": "na hi jñānena sadṛśaṃ pavitram iha vidyate tat svayaṃ yogasaṃsiddhaḥ kālenātmani vindati"
+  },
+  {
+    "id": "4.39",
+    "chapter": 4,
+    "verse": 39,
+    "gretil_id": "4.39",
+    "iast": "śraddhāvāṃl labhate jñānaṃ tatparaḥ saṃyatendriyaḥ jñānaṃ labdhvā parāṃ śāntim acireṇādhigacchati"
+  },
+  {
+    "id": "4.40",
+    "chapter": 4,
+    "verse": 40,
+    "gretil_id": "4.40",
+    "iast": "ajñaś cāśraddadhānaś ca saṃśayātmā vinaśyati nāyaṃ lokosti na paro na sukhaṃ saṃśayātmanaḥ"
+  },
+  {
+    "id": "4.41",
+    "chapter": 4,
+    "verse": 41,
+    "gretil_id": "4.41",
+    "iast": "yogasaṃnyastakarmāṇaṃ jñānasaṃchinnasaṃśayam ātmavantaṃ na karmāṇi nibadhnanti dhanaṃjaya"
+  },
+  {
+    "id": "4.42",
+    "chapter": 4,
+    "verse": 42,
+    "gretil_id": "4.42",
+    "iast": "tasmād ajñānasañbhūtaṃ hṛtsthaṃ jñānāsinātmanaḥ chittvainaṃ saṃśayaṃ yogam ātiṣṭhottiṣṭha bhārata"
+  },
+  {
+    "id": "5.1",
+    "chapter": 5,
+    "verse": 1,
+    "gretil_id": "5.1",
+    "iast": "V. atha pañcamodhyāyaḥ. (saṃnyāsayogaḥ) arjuna uvāca saṃnyāsaṃ karmaṇāṃ kṛṣṇa punar yogaṃ ca śaṃsasi yac chreya etayor ekaṃ tan me brūhi suniścitam"
+  },
+  {
+    "id": "5.2",
+    "chapter": 5,
+    "verse": 2,
+    "gretil_id": "5.2",
+    "iast": "śrībhagavān uvāca saṃnyāsaḥ karmayogaś ca niḥśreyasakarāv ubhau tayos tu karmasaṃnyāsāt karmayogo viśiṣyate"
+  },
+  {
+    "id": "5.3",
+    "chapter": 5,
+    "verse": 3,
+    "gretil_id": "5.3",
+    "iast": "jñeyaḥ sa nityasaṃnyāsī yo na dveṣṭi na kāṅkṣati nirdvandvo hi mahābāho sukhaṃ bandhāt pramucyate"
+  },
+  {
+    "id": "5.4",
+    "chapter": 5,
+    "verse": 4,
+    "gretil_id": "5.4",
+    "iast": "sāṃkhyayogau pṛthag bālāḥ pravadanti na paṇḍitāḥ ekam apy āsthitaḥ samyag ubhayor vindate phalam"
+  },
+  {
+    "id": "5.5",
+    "chapter": 5,
+    "verse": 5,
+    "gretil_id": "5.5",
+    "iast": "yat sāṃkhyaiḥ prāpyate sthānaṃ tad yogair api gamyate ekaṃ sāṃkhyaṃ ca yogaṃ ca yaḥ paśyati sa paśyati"
+  },
+  {
+    "id": "5.6",
+    "chapter": 5,
+    "verse": 6,
+    "gretil_id": "5.6",
+    "iast": "saṃnyāsas tu mahābāho duḥkham āptum ayogataḥ yogayukto munir brahma nacireṇādhigacchati"
+  },
+  {
+    "id": "5.7",
+    "chapter": 5,
+    "verse": 7,
+    "gretil_id": "5.7",
+    "iast": "yogayukto viśuddhātmā vijitātmā jitendriyaḥ sarvabhūtātmabhūtātmā kurvann api na lipyate"
+  },
+  {
+    "id": "5.8",
+    "chapter": 5,
+    "verse": 8,
+    "gretil_id": "5.8",
+    "iast": "naiva kiṃcit karomīti yukto manyeta tattvavit paśyañ śṛṇvan spṛśañ jighrann aśnan gacchan svapañ śvasan"
+  },
+  {
+    "id": "5.9",
+    "chapter": 5,
+    "verse": 9,
+    "gretil_id": "5.9",
+    "iast": "pralapan visṛjan gṛhṇann unmiṣan nimiṣann api indriyāṇīndriyārtheṣu vartanta iti dhārayan"
+  },
+  {
+    "id": "5.10",
+    "chapter": 5,
+    "verse": 10,
+    "gretil_id": "5.10",
+    "iast": "brahmaṇy ādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ lipyate na sa pāpena padmapatram ivāmbhasā"
+  },
+  {
+    "id": "5.11",
+    "chapter": 5,
+    "verse": 11,
+    "gretil_id": "5.11",
+    "iast": "kāyena manasā buddhyā kevalair indriyair api yoginaḥ karma kurvanti saṅgaṃ tyaktvātmaśuddhaye"
+  },
+  {
+    "id": "5.12",
+    "chapter": 5,
+    "verse": 12,
+    "gretil_id": "5.12",
+    "iast": "yuktaḥ karmaphalaṃ tyaktvā śāntim āpnoti naiṣṭhikīm ayuktaḥ kāmakāreṇa phale sakto nibadhyate"
+  },
+  {
+    "id": "5.13",
+    "chapter": 5,
+    "verse": 13,
+    "gretil_id": "5.13",
+    "iast": "sarvakarmāṇi manasā saṃnyasyāste sukhaṃ vaśī navadvāre pure dehī naiva kurvan na kārayan"
+  },
+  {
+    "id": "5.14",
+    "chapter": 5,
+    "verse": 14,
+    "gretil_id": "5.14",
+    "iast": "na kartṛtvaṃ na karmāṇi lokasya sṛjati prabhuḥ na karmaphalasaṃyogaṃ svabhāvas tu pravartate"
+  },
+  {
+    "id": "5.15",
+    "chapter": 5,
+    "verse": 15,
+    "gretil_id": "5.15",
+    "iast": "nādatte kasyacit pāpaṃ na caiva sukṛtaṃ vibhuḥ ajñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ"
+  },
+  {
+    "id": "5.16",
+    "chapter": 5,
+    "verse": 16,
+    "gretil_id": "5.16",
+    "iast": "jñānena tu tad ajñānaṃ yeṣāṃ nāśitam ātmanaḥ teṣām ādityavaj jñānaṃ prakāśayati tat param"
+  },
+  {
+    "id": "5.17",
+    "chapter": 5,
+    "verse": 17,
+    "gretil_id": "5.17",
+    "iast": "tadbuddhayas tadātmānas tanniṣṭhās tatparāyaṇāḥ gacchanty apunarāvṛttiṃ jñānanirdhūtakalmaṣāḥ"
+  },
+  {
+    "id": "5.18",
+    "chapter": 5,
+    "verse": 18,
+    "gretil_id": "5.18",
+    "iast": "vidyāvinayasaṃpanne brāhmaṇe gavi hastini śuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ"
+  },
+  {
+    "id": "5.19",
+    "chapter": 5,
+    "verse": 19,
+    "gretil_id": "5.19",
+    "iast": "ihaiva tair jitaḥ sargo yeṣāṃ sāmye sthitaṃ manaḥ nirdoṣaṃ hi samaṃ brahma tasmād brahmaṇi te sthitāḥ"
+  },
+  {
+    "id": "5.20",
+    "chapter": 5,
+    "verse": 20,
+    "gretil_id": "5.20",
+    "iast": "na prahṛṣyet priyaṃ prāpya nodvijet prāpya cāpriyam sthirabuddhir asaṃmūḍho brahmavid brahmaṇi sthitaḥ"
+  },
+  {
+    "id": "5.21",
+    "chapter": 5,
+    "verse": 21,
+    "gretil_id": "5.21",
+    "iast": "bāhyasparśeṣv asaktātmā vindaty ātmani yat sukham sa brahmayogayuktātmā sukham akṣayam aśnute"
+  },
+  {
+    "id": "5.22",
+    "chapter": 5,
+    "verse": 22,
+    "gretil_id": "5.22",
+    "iast": "ye hi saṃsparśajā bhogā duḥkhayonaya eva te ādyantavantaḥ kaunteya na teṣu ramate budhaḥ"
+  },
+  {
+    "id": "5.23",
+    "chapter": 5,
+    "verse": 23,
+    "gretil_id": "5.23",
+    "iast": "śaknotīhaiva yaḥ soḍhuṃ prāk śarīravimokṣaṇāt kāmakrodhodbhavaṃ vegaṃ sa yuktaḥ sa sukhī naraḥ"
+  },
+  {
+    "id": "5.24",
+    "chapter": 5,
+    "verse": 24,
+    "gretil_id": "5.24",
+    "iast": "yontaḥsukhontarārāmas tathāntarjyotir eva yaḥ sa yogī brahmanirvāṇaṃ brahmabhūtodhigacchati"
+  },
+  {
+    "id": "5.25",
+    "chapter": 5,
+    "verse": 25,
+    "gretil_id": "5.25",
+    "iast": "labhante brahmanirvāṇam ṛṣayaḥ kṣīṇakalmaṣāḥ chinnadvaidhā yatātmānaḥ sarvabhūtahite ratāḥ"
+  },
+  {
+    "id": "5.26",
+    "chapter": 5,
+    "verse": 26,
+    "gretil_id": "5.26",
+    "iast": "kāmakrodhaviyuktānāṃ yatīnāṃ yatacetasām abhito brahmanirvāṇaṃ vartate viditātmanām"
+  },
+  {
+    "id": "5.27",
+    "chapter": 5,
+    "verse": 27,
+    "gretil_id": "5.27",
+    "iast": "sparśān kṛtvā bahir bāhyāṃś cakṣuś caivāntare bhruvoḥ prāṇāpānau samau kṛtvā nāsābhyantaracāriṇau"
+  },
+  {
+    "id": "5.28",
+    "chapter": 5,
+    "verse": 28,
+    "gretil_id": "5.28",
+    "iast": "yatendriyamanobuddhirmunir mokṣaparāyaṇaḥ vigatecchābhayakrodho yaḥ sadā mukta eva saḥ"
+  },
+  {
+    "id": "5.29",
+    "chapter": 5,
+    "verse": 29,
+    "gretil_id": "5.29",
+    "iast": "bhoktāraṃ yajñatapasāṃ sarvalokamaheśvaram suhṛdaṃ sarvabhūtānāṃ jñātvā māṃ śāntim ṛcchati"
+  },
+  {
+    "id": "6.1",
+    "chapter": 6,
+    "verse": 1,
+    "gretil_id": "6.1",
+    "iast": "VI. atha ṣaṣṭhodhyāyaḥ. (ātmasaṃyamayogaḥ) śrībhagavān uvāca anāśritaḥ karmaphalaṃ kāryaṃ karma karoti yaḥ sa saṃnyāsī ca yogī ca na niragnir na cākriyaḥ"
+  },
+  {
+    "id": "6.2",
+    "chapter": 6,
+    "verse": 2,
+    "gretil_id": "6.2",
+    "iast": "yaṃ saṃnyāsam iti prāhur yogaṃ taṃ viddhi pāṇḍava na hy asaṃnyastasaṃkalpo yogī bhavati kaścana"
+  },
+  {
+    "id": "6.3",
+    "chapter": 6,
+    "verse": 3,
+    "gretil_id": "6.3",
+    "iast": "ārurukṣor muner yogaṃ karma kāraṇam ucyate yogārūḍhasya tasyaiva śamaḥ kāraṇam ucyate"
+  },
+  {
+    "id": "6.4",
+    "chapter": 6,
+    "verse": 4,
+    "gretil_id": "6.4",
+    "iast": "yadā hi nendriyārtheṣu na karmasv anuṣajjate sarvasaṃkalpasaṃnyāsī yogārūḍhas tadocyate"
+  },
+  {
+    "id": "6.5",
+    "chapter": 6,
+    "verse": 5,
+    "gretil_id": "6.5",
+    "iast": "uddhared ātmanātmānaṃ nātmānam avasādayet ātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ"
+  },
+  {
+    "id": "6.6",
+    "chapter": 6,
+    "verse": 6,
+    "gretil_id": "6.6",
+    "iast": "bandhur ātmātmanas tasya yenātmaivātmanā jitaḥ anātmanas tu śatrutve vartetātmaiva śatruvat"
+  },
+  {
+    "id": "6.7",
+    "chapter": 6,
+    "verse": 7,
+    "gretil_id": "6.7",
+    "iast": "jitātmanaḥ praśāntasya paramātmā samāhitaḥ śītoṣṇasukhaduḥkheṣu tathā mānāpamānayoḥ"
+  },
+  {
+    "id": "6.8",
+    "chapter": 6,
+    "verse": 8,
+    "gretil_id": "6.8",
+    "iast": "jñānavijñānatṛptātmā kūṭastho vijitendriyaḥ yukta ity ucyate yogī samaloṣṭāśmakāñcanaḥ"
+  },
+  {
+    "id": "6.9",
+    "chapter": 6,
+    "verse": 9,
+    "gretil_id": "6.9",
+    "iast": "suhṛnmitrāryudāsīnamadhyasthadveṣyabandhuṣu sādhuṣv api ca pāpeṣu samabuddhir viśiṣyate"
+  },
+  {
+    "id": "6.10",
+    "chapter": 6,
+    "verse": 10,
+    "gretil_id": "6.10",
+    "iast": "yogī yuñjīta satatam ātmānaṃ rahasi sthitaḥ ekākī yatacittātmā nirāśīr aparigrahaḥ"
+  },
+  {
+    "id": "6.11",
+    "chapter": 6,
+    "verse": 11,
+    "gretil_id": "6.11",
+    "iast": "śucau deśe pratiṣṭhāpya sthiram āsanam ātmanaḥ nātyucchritaṃ nātinīcaṃ cailājinakuśottaram"
+  },
+  {
+    "id": "6.12",
+    "chapter": 6,
+    "verse": 12,
+    "gretil_id": "6.12",
+    "iast": "tatraikāgraṃ manaḥ kṛtvā yatacittendriyakriyaḥ upaviśyāsane yuñjyād yogam ātmaviśuddhaye"
+  },
+  {
+    "id": "6.13",
+    "chapter": 6,
+    "verse": 13,
+    "gretil_id": "6.13",
+    "iast": "samaṃ kāyaśirogrīvaṃ dhārayann acalaṃ sthiraḥ saṃprekṣya nāsikāgraṃ svaṃ diśaś cānavalokayan"
+  },
+  {
+    "id": "6.14",
+    "chapter": 6,
+    "verse": 14,
+    "gretil_id": "6.14",
+    "iast": "praśāntātmā vigatabhīr brahmacārivrate sthitaḥ manaḥ saṃyamya maccitto yukta āsīta matparaḥ"
+  },
+  {
+    "id": "6.15",
+    "chapter": 6,
+    "verse": 15,
+    "gretil_id": "6.15",
+    "iast": "yuñjann evaṃ sadātmānaṃ yogī niyatamānasaḥ śāntiṃ nirvāṇaparamāṃ matsaṃsthām adhigacchati"
+  },
+  {
+    "id": "6.16",
+    "chapter": 6,
+    "verse": 16,
+    "gretil_id": "6.16",
+    "iast": "nātyaśnatas tu yogosti na caikāntam anaśnataḥ na cātisvapnaśīlasya jāgrato naiva cārjuna"
+  },
+  {
+    "id": "6.17",
+    "chapter": 6,
+    "verse": 17,
+    "gretil_id": "6.17",
+    "iast": "yuktāhāravihārasya yuktaceṣṭasya karmasu yuktasvapnāvabodhasya yogo bhavati duḥkhahā"
+  },
+  {
+    "id": "6.18",
+    "chapter": 6,
+    "verse": 18,
+    "gretil_id": "6.18",
+    "iast": "yadā viniyataṃ cittam ātmany evāvatiṣṭhate niḥspṛhaḥ sarvakāmebhyo yukta ity ucyate tadā"
+  },
+  {
+    "id": "6.19",
+    "chapter": 6,
+    "verse": 19,
+    "gretil_id": "6.19",
+    "iast": "yathā dīpo nivātastho neṅgate sopamā smṛtā yogino yatacittasya yuñjato yogam ātmanaḥ"
+  },
+  {
+    "id": "6.20",
+    "chapter": 6,
+    "verse": 20,
+    "gretil_id": "6.20",
+    "iast": "yatroparamate cittaṃ niruddhaṃ yogasevayā yatra caivātmanātmānaṃ paśyann ātmani tuṣyati"
+  },
+  {
+    "id": "6.21",
+    "chapter": 6,
+    "verse": 21,
+    "gretil_id": "6.21",
+    "iast": "sukham ātyantikaṃ yat tad buddhigrāhyam atīndriyam vetti yatra na caivāyaṃ sthitaś calati tattvataḥ"
+  },
+  {
+    "id": "6.22",
+    "chapter": 6,
+    "verse": 22,
+    "gretil_id": "6.22",
+    "iast": "yaṃ labdhvā cāparaṃ lābhaṃ manyate nādhikaṃ tataḥ yasmin sthito na duḥkhena guruṇāpi vicālyate"
+  },
+  {
+    "id": "6.23",
+    "chapter": 6,
+    "verse": 23,
+    "gretil_id": "6.23",
+    "iast": "taṃ vidyādḥ duḥkhasaṃyogaviyogaṃ yogasaṃjñitam sa niścayena yoktavyo yogonirviṇṇacetasā"
+  },
+  {
+    "id": "6.24",
+    "chapter": 6,
+    "verse": 24,
+    "gretil_id": "6.24",
+    "iast": "saṅkalpaprabhavān kāmāṃs tyaktvā sarvān aśeṣataḥ manasaivendriyagrāmaṃ viniyamya samantataḥ"
+  },
+  {
+    "id": "6.25",
+    "chapter": 6,
+    "verse": 25,
+    "gretil_id": "6.25",
+    "iast": "śanaiḥ śanair uparamed buddhyā dhṛtigṛhītayā ātmasaṃsthaṃ manaḥ kṛtvā na kiṃcid api cintayet"
+  },
+  {
+    "id": "6.26",
+    "chapter": 6,
+    "verse": 26,
+    "gretil_id": "6.26",
+    "iast": "yato yato niścarati manaś cañcalam asthiram tatas tato niyamyaitad ātmany eva vaśaṃ nayet"
+  },
+  {
+    "id": "6.27",
+    "chapter": 6,
+    "verse": 27,
+    "gretil_id": "6.27",
+    "iast": "praśāntamanasaṃ hy enaṃ yoginaṃ sukham uttamam upaiti śāntarajasaṃ brahmabhūtam akalmaṣam"
+  },
+  {
+    "id": "6.28",
+    "chapter": 6,
+    "verse": 28,
+    "gretil_id": "6.28",
+    "iast": "yuñjann evaṃ sadātmānaṃ yogī vigatakalmaṣaḥ sukhena brahmasaṃsparśam atyantaṃ sukham aśnute"
+  },
+  {
+    "id": "6.29",
+    "chapter": 6,
+    "verse": 29,
+    "gretil_id": "6.29",
+    "iast": "sarvabhūtastham ātmānaṃ sarvabhūtāni cātmani īkṣate yogayuktātmā sarvatra samadarśanaḥ"
+  },
+  {
+    "id": "6.30",
+    "chapter": 6,
+    "verse": 30,
+    "gretil_id": "6.30",
+    "iast": "yo māṃ paśyati sarvatra sarvaṃ ca mayi paśyati tasyāhaṃ na praṇaśyāmi sa ca me na praṇaśyati"
+  },
+  {
+    "id": "6.31",
+    "chapter": 6,
+    "verse": 31,
+    "gretil_id": "6.31",
+    "iast": "sarvabhūtasthitaṃ yo māṃ bhajaty ekatvam āsthitaḥ sarvathā vartamānopi sa yogī mayi vartate"
+  },
+  {
+    "id": "6.32",
+    "chapter": 6,
+    "verse": 32,
+    "gretil_id": "6.32",
+    "iast": "ātmaupamyena sarvatra samaṃ paśyati yorjuna sukhaṃ vā yadi vā duḥkhaṃ sa yogī paramo mataḥ"
+  },
+  {
+    "id": "6.33",
+    "chapter": 6,
+    "verse": 33,
+    "gretil_id": "6.33",
+    "iast": "arjuna uvāca yoyaṃ yogas tvayā proktaḥ sāmyena madhusūdana etasyāhaṃ na paśyāmi cañcalatvāt sthitiṃ sthirām"
+  },
+  {
+    "id": "6.34",
+    "chapter": 6,
+    "verse": 34,
+    "gretil_id": "6.34",
+    "iast": "cañcalaṃ hi manaḥ kṛṣṇa pramāthi balavad dṛḍham tasyāhaṃ nigrahaṃ manye vāyor iva suduṣkaram"
+  },
+  {
+    "id": "6.35",
+    "chapter": 6,
+    "verse": 35,
+    "gretil_id": "6.35",
+    "iast": "śrībhagavān uvāca asañśayaṃ mahābāho mano durnigrahaṃ calam abhyāsena tu kaunteya vairāgyeṇa ca gṛhyate"
+  },
+  {
+    "id": "6.36",
+    "chapter": 6,
+    "verse": 36,
+    "gretil_id": "6.36",
+    "iast": "asaṃyatātmanā yogo duṣprāpa iti me matiḥ vaśyātmanā tu yatatā śakyovāptum upāyataḥ"
+  },
+  {
+    "id": "6.37",
+    "chapter": 6,
+    "verse": 37,
+    "gretil_id": "6.37",
+    "iast": "arjuna uvāca ayatiḥ śraddhayopeto yogāc calitamānasaḥ aprāpya yogasaṃsiddhiṃ kāṃ gatiṃ kṛṣṇa gacchati"
+  },
+  {
+    "id": "6.38",
+    "chapter": 6,
+    "verse": 38,
+    "gretil_id": "6.38",
+    "iast": "kacchin nobhayavibhraṣṭaś chinnābhram iva naśyati apratiṣṭho mahābāho vimūḍho brahmaṇaḥ pathi"
+  },
+  {
+    "id": "6.39",
+    "chapter": 6,
+    "verse": 39,
+    "gretil_id": "6.39",
+    "iast": "etan me saṃśayaṃ kṛṣṇa chettum arhasy aśeṣataḥ tvadanyaḥ saṃśayasyāsya chettā na hy upapadyate"
+  },
+  {
+    "id": "6.40",
+    "chapter": 6,
+    "verse": 40,
+    "gretil_id": "6.40",
+    "iast": "śrībhagavān uvāca pārtha naiveha nāmutra vināśas tasya vidyate na hi kalyāṇakṛt kaścid durgatiṃ tāta gacchati"
+  },
+  {
+    "id": "6.41",
+    "chapter": 6,
+    "verse": 41,
+    "gretil_id": "6.41",
+    "iast": "prāpya puṇyakṛtāṃ lokān uṣitvā śāśvatīḥ samāḥ śucīnāṃ śrīmatāṃ gehe yogabhraṣṭobhijāyate"
+  },
+  {
+    "id": "6.42",
+    "chapter": 6,
+    "verse": 42,
+    "gretil_id": "6.42",
+    "iast": "athavā yoginām eva kule bhavati dhīmatām etad dhi durlabhataraṃ loke janma yad īdṛśam"
+  },
+  {
+    "id": "6.43",
+    "chapter": 6,
+    "verse": 43,
+    "gretil_id": "6.43",
+    "iast": "tatra taṃ buddhisaṃyogaṃ labhate paurvadehikam yatate ca tato bhūyaḥ saṃsiddhau kurunandana"
+  },
+  {
+    "id": "6.44",
+    "chapter": 6,
+    "verse": 44,
+    "gretil_id": "6.44",
+    "iast": "pūrvābhyāsena tenaiva hriyate hy avaśopi saḥ jijñāsur api yogasya śabdabrahmātivartate"
+  },
+  {
+    "id": "6.45",
+    "chapter": 6,
+    "verse": 45,
+    "gretil_id": "6.45",
+    "iast": "prayatnād yatamānas tu yogī saṃśuddhakilbiṣaḥ anekajanmasaṃsiddhas tato yāti parāṃ gatim"
+  },
+  {
+    "id": "6.46",
+    "chapter": 6,
+    "verse": 46,
+    "gretil_id": "6.46",
+    "iast": "tapasvibhyodhiko yogī jñānibhyopi matodhikaḥ karmibhyaś cādhiko yogī tasmād yogī bhavārjuna"
+  },
+  {
+    "id": "6.47",
+    "chapter": 6,
+    "verse": 47,
+    "gretil_id": "6.47",
+    "iast": "yoginām api sarveṣāṃ madgatenāntarātmanā śraddhāvān bhajate yo māṃ sa me yuktatamo mataḥ"
+  },
+  {
+    "id": "7.1",
+    "chapter": 7,
+    "verse": 1,
+    "gretil_id": "7.1",
+    "iast": "VII. atha saptamodhyāyaḥ. (jñānavijñānayogaḥ) śrībhagavān uvāca mayy āsaktamanāḥ pārtha yogaṃ yuñjan madāśrayaḥ asaṃśayaṃ samagraṃ māṃ yathā jñāsyasi tac chṛṇu"
+  },
+  {
+    "id": "7.2",
+    "chapter": 7,
+    "verse": 2,
+    "gretil_id": "7.2",
+    "iast": "jñānaṃ tehaṃ savijñānam idaṃ vakṣyāmy aśeṣataḥ yaj jñātvā neha bhūyo.anyaj jñātavyam avaśiṣyate"
+  },
+  {
+    "id": "7.3",
+    "chapter": 7,
+    "verse": 3,
+    "gretil_id": "7.3",
+    "iast": "manuṣyāṇāṃ sahasreṣu kaścid yatati siddhaye yatatām api siddhānāṃ kaścin māṃ vetti tattvataḥ"
+  },
+  {
+    "id": "7.4",
+    "chapter": 7,
+    "verse": 4,
+    "gretil_id": "7.4",
+    "iast": "bhūmir āponalo vāyuḥ khaṃ mano buddhir eva ca ahaṃkāra itīyaṃ me bhinnā prakṛtir aṣṭadhā"
+  },
+  {
+    "id": "7.5",
+    "chapter": 7,
+    "verse": 5,
+    "gretil_id": "7.5",
+    "iast": "apareyam itas tvanyāṃ prakṛtiṃ viddhi me parām jīvabhūtāṃ mahābāho yayedaṃ dhāryate jagat"
+  },
+  {
+    "id": "7.6",
+    "chapter": 7,
+    "verse": 6,
+    "gretil_id": "7.6",
+    "iast": "etadyonīni bhūtāni sarvāṇīty upadhāraya ahaṃ kṛtsnasya jagataḥ prabhavaḥ pralayas tathā"
+  },
+  {
+    "id": "7.7",
+    "chapter": 7,
+    "verse": 7,
+    "gretil_id": "7.7",
+    "iast": "mattaḥ parataraṃ nānyat kiṃcid asti dhanaṃjaya mayi sarvam idaṃ protaṃ sūtre maṇigaṇā iva"
+  },
+  {
+    "id": "7.8",
+    "chapter": 7,
+    "verse": 8,
+    "gretil_id": "7.8",
+    "iast": "raso.aham apsu kaunteya prabhāsmi śaśisūryayoḥ praṇavaḥ sarvavedeṣu śabdaḥ khe pauruṣaṃ nṛṣu"
+  },
+  {
+    "id": "7.9",
+    "chapter": 7,
+    "verse": 9,
+    "gretil_id": "7.9",
+    "iast": "puṇyo gandhaḥ pṛthivyāṃ ca tejaś cāsmi vibhāvasau jīvanaṃ sarvabhūteṣu tapaś cāsmi tapasviṣu"
+  },
+  {
+    "id": "7.10",
+    "chapter": 7,
+    "verse": 10,
+    "gretil_id": "7.10",
+    "iast": "bījaṃ māṃ sarvabhūtānāṃ viddhi pārtha sanātanam buddhir buddhimatām asmi tejas tejasvinām aham"
+  },
+  {
+    "id": "7.11",
+    "chapter": 7,
+    "verse": 11,
+    "gretil_id": "7.11",
+    "iast": "balaṃ balavatāṃ cāhaṃ kāmarāgavivarjitam dharmāviruddho bhūteṣu kāmo.asmi bharatarṣabha"
+  },
+  {
+    "id": "7.12",
+    "chapter": 7,
+    "verse": 12,
+    "gretil_id": "7.12",
+    "iast": "ye caiva sātvikā bhāvā rājasās tāmasāś ca ye matta eveti tān viddhi na tv ahaṃ teṣu te mayi"
+  },
+  {
+    "id": "7.13",
+    "chapter": 7,
+    "verse": 13,
+    "gretil_id": "7.13",
+    "iast": "tribhir guṇamayair bhāvair ebhiḥ sarvam idaṃ jagat mohitaṃ nābhijānāti mām ebhyaḥ param avyayam"
+  },
+  {
+    "id": "7.14",
+    "chapter": 7,
+    "verse": 14,
+    "gretil_id": "7.14",
+    "iast": "daivī hy eṣā guṇamayī mama māyā duratyayā mām eva ye prapadyante māyām etāṃ taranti te"
+  },
+  {
+    "id": "7.15",
+    "chapter": 7,
+    "verse": 15,
+    "gretil_id": "7.15",
+    "iast": "na māṃ duṣkṛtino mūḍhāḥ prapadyante narādhamāḥ māyayāpahṛtajñānā āsuraṃ bhāvam āśritāḥ"
+  },
+  {
+    "id": "7.16",
+    "chapter": 7,
+    "verse": 16,
+    "gretil_id": "7.16",
+    "iast": "caturvidhā bhajante māṃ janāḥ sukṛtinorjuna ārto jijñāsur arthārthī jñānī ca bharatarṣabha"
+  },
+  {
+    "id": "7.17",
+    "chapter": 7,
+    "verse": 17,
+    "gretil_id": "7.17",
+    "iast": "teṣāṃ jñānī nityayukta ekabhaktir viśiṣyate priyo hi jñāninotyartham ahaṃ sa ca mama priyaḥ"
+  },
+  {
+    "id": "7.18",
+    "chapter": 7,
+    "verse": 18,
+    "gretil_id": "7.18",
+    "iast": "udārāḥ sarva evaite jñānī tv ātmaiva me matam āsthitaḥ sa hi yuktātmā mām evānuttamāṃ gatim"
+  },
+  {
+    "id": "7.19",
+    "chapter": 7,
+    "verse": 19,
+    "gretil_id": "7.19",
+    "iast": "bahūnāṃ janmanām ante jñānavān māṃ prapadyate vāsudevaḥ sarvam iti sa mahātmā sudurlabhaḥ"
+  },
+  {
+    "id": "7.20",
+    "chapter": 7,
+    "verse": 20,
+    "gretil_id": "7.20",
+    "iast": "kāmais tais tair hṛtajñānāḥ prapadyantenyadevatāḥ taṃ taṃ niyamam āsthāya prakṛtyā niyatāḥ svayā"
+  },
+  {
+    "id": "7.21",
+    "chapter": 7,
+    "verse": 21,
+    "gretil_id": "7.21",
+    "iast": "yo yo yāṃ yāṃ tanuṃ bhaktaḥ śraddhayārcitum icchati tasya tasyācalāṃ śraddhāṃ tām eva vidadhāmy aham"
+  },
+  {
+    "id": "7.22",
+    "chapter": 7,
+    "verse": 22,
+    "gretil_id": "7.22",
+    "iast": "sa tayā śraddhayā yuktas tasyārādhanam īhate labhate ca tataḥ kāmān mayaivaḥ vihitān hi tān"
+  },
+  {
+    "id": "7.23",
+    "chapter": 7,
+    "verse": 23,
+    "gretil_id": "7.23",
+    "iast": "antavat tu phalaṃ teṣāṃ tad bhavaty alpamedhasām devān devayajo yānti madbhaktā yānti mām api"
+  },
+  {
+    "id": "7.24",
+    "chapter": 7,
+    "verse": 24,
+    "gretil_id": "7.24",
+    "iast": "avyaktaṃ vyaktim āpannaṃ manyante mām abuddhayaḥ paraṃ bhāvam ajānanto mamāvyayam anuttamam"
+  },
+  {
+    "id": "7.25",
+    "chapter": 7,
+    "verse": 25,
+    "gretil_id": "7.25",
+    "iast": "nāhaṃ prakāśaḥ sarvasya yogamāyāsamāvṛtaḥ mūḍhoyaṃ nābhijānāti loko mām ajam avyayam"
+  },
+  {
+    "id": "7.26",
+    "chapter": 7,
+    "verse": 26,
+    "gretil_id": "7.26",
+    "iast": "vedāhaṃ samatītāni vartamānāni cārjuna bhaviṣyāṇi ca bhūtāni māṃ tu veda na kaścana"
+  },
+  {
+    "id": "7.27",
+    "chapter": 7,
+    "verse": 27,
+    "gretil_id": "7.27",
+    "iast": "icchādveṣasamutthena dvandvamohena bhārata sarvabhūtāni saṃmohaṃ sarge yānti paraṃtapa"
+  },
+  {
+    "id": "7.28",
+    "chapter": 7,
+    "verse": 28,
+    "gretil_id": "7.28",
+    "iast": "yeṣāṃ tv antagataṃ pāpaṃ janānāṃ puṇyakarmaṇām te dvandvamohanirmuktā bhajante māṃ dṛḍhavratāḥ"
+  },
+  {
+    "id": "7.29",
+    "chapter": 7,
+    "verse": 29,
+    "gretil_id": "7.29",
+    "iast": "jarāmaraṇamokṣāya mām āśritya yatanti ye te brahma tad viduḥ kṛtsnam adhyātmaṃ karma cākhilam"
+  },
+  {
+    "id": "7.30",
+    "chapter": 7,
+    "verse": 30,
+    "gretil_id": "7.30",
+    "iast": "sādhibhūtādhidaivaṃ māṃ sādhiyajñaṃ ca ye viduḥ prayāṇakālepi ca māṃ te vidur yuktacetasaḥ"
+  },
+  {
+    "id": "8.1",
+    "chapter": 8,
+    "verse": 1,
+    "gretil_id": "8.1",
+    "iast": "VIII. atha aṣṭamodhyāyaḥ. (akṣarabrahmayogaḥ) arjuna uvāca kiṃ tad brahma kim adhyātmaṃ kiṃ karma puruṣottama adhibhūtaṃ ca kiṃ proktam adhidaivaṃ kim ucyate"
+  },
+  {
+    "id": "8.2",
+    "chapter": 8,
+    "verse": 2,
+    "gretil_id": "8.2",
+    "iast": "adhiyajñaḥ kathaṃ kotra dehesmin madhusūdana prayāṇakāle ca kathaṃ jñeyosi niyatātmabhiḥ"
+  },
+  {
+    "id": "8.3",
+    "chapter": 8,
+    "verse": 3,
+    "gretil_id": "8.3",
+    "iast": "śrībhagavān uvāca akṣaraṃ brahma paramaṃ svabhāvodhyātmam ucyate bhūtabhāvodbhavakaro visargaḥ karmasaṃjñitaḥ"
+  },
+  {
+    "id": "8.4",
+    "chapter": 8,
+    "verse": 4,
+    "gretil_id": "8.4",
+    "iast": "adhibhūtaṃ kṣaro bhāvaḥ puruṣaś cādhidaivatam adhiyajñoham evātra dehe dehabhṛtāṃ vara"
+  },
+  {
+    "id": "8.5",
+    "chapter": 8,
+    "verse": 5,
+    "gretil_id": "8.5",
+    "iast": "antakāle ca mām eva smaran muktvā kalevaram yaḥ prayāti sa madbhāvaṃ yāti nāsty atra saṃśayaḥ"
+  },
+  {
+    "id": "8.6",
+    "chapter": 8,
+    "verse": 6,
+    "gretil_id": "8.6",
+    "iast": "yaṃ yaṃ vāpi smaran bhāvaṃ tyajaty ante kalevaram taṃ tam evaiti kaunteya sadā tadbhāvabhāvitaḥ"
+  },
+  {
+    "id": "8.7",
+    "chapter": 8,
+    "verse": 7,
+    "gretil_id": "8.7",
+    "iast": "tasmāt sarveṣu kāleṣu mām anusmara yudhya ca mayy arpitamanobuddhir mām evaiṣyasy asaṃśayaḥ"
+  },
+  {
+    "id": "8.8",
+    "chapter": 8,
+    "verse": 8,
+    "gretil_id": "8.8",
+    "iast": "abhyāsayogayuktena cetasā nānyagāminā paramaṃ puruṣaṃ divyaṃ yāti pārthānucintayan"
+  },
+  {
+    "id": "8.9",
+    "chapter": 8,
+    "verse": 9,
+    "gretil_id": "8.9",
+    "iast": "kaviṃ purāṇam anuśāsitāraṃ aṇor aṇīyāṃsam anusmared yaḥ sarvasya dhātāram acintyarūpaṃ ādityavarṇaṃ tamasaḥ parastāt"
+  },
+  {
+    "id": "8.10",
+    "chapter": 8,
+    "verse": 10,
+    "gretil_id": "8.10",
+    "iast": "prayāṇakāle manasācalena bhaktyā yukto yogabalena caiva bhruvor madhye prāṇam āveśya samyak sa taṃ paraṃ puruṣam upaiti divyam"
+  },
+  {
+    "id": "8.11",
+    "chapter": 8,
+    "verse": 11,
+    "gretil_id": "8.11",
+    "iast": "yad akṣaraṃ vedavido vadanti viśanti yad yatayo vītarāgāḥ yad icchanto brahmacaryaṃ caranti tat te padaṃ saṃgraheṇa pravakṣye"
+  },
+  {
+    "id": "8.12",
+    "chapter": 8,
+    "verse": 12,
+    "gretil_id": "8.12",
+    "iast": "sarvadvārāṇi saṃyamya mano hṛdi nirudhya ca mūrdhny ādhāyātmanaḥ prāṇam āsthito yogadhāraṇām"
+  },
+  {
+    "id": "8.13",
+    "chapter": 8,
+    "verse": 13,
+    "gretil_id": "8.13",
+    "iast": "om ity ekākṣaraṃ brahma vyāharan mām anusmaran yaḥ prayāti tyajan dehaṃ sa yāti paramāṃ gatim"
+  },
+  {
+    "id": "8.14",
+    "chapter": 8,
+    "verse": 14,
+    "gretil_id": "8.14",
+    "iast": "ananyacetāḥ satataṃ yo māṃ smarati nityaśaḥ tasyāhaṃ sulabhaḥ pārtha nityayuktasya yoginaḥ"
+  },
+  {
+    "id": "8.15",
+    "chapter": 8,
+    "verse": 15,
+    "gretil_id": "8.15",
+    "iast": "mām upetya punarjanma duḥkhālayam aśāśvatam nāpnuvanti mahātmānaḥ saṃsiddhiṃ paramāṃ gatāḥ"
+  },
+  {
+    "id": "8.16",
+    "chapter": 8,
+    "verse": 16,
+    "gretil_id": "8.16",
+    "iast": "ā brahmabhuvanāl lokāḥ punarāvartinorjuna mām upetya tu kaunteya punarjanma na vidyate"
+  },
+  {
+    "id": "8.17",
+    "chapter": 8,
+    "verse": 17,
+    "gretil_id": "8.17",
+    "iast": "sahasrayugaparyantam ahar yad brahmaṇo viduḥ rātriṃ yugasahasrāntāṃ te.ahorātravido janāḥ"
+  },
+  {
+    "id": "8.18",
+    "chapter": 8,
+    "verse": 18,
+    "gretil_id": "8.18",
+    "iast": "avyaktād vyaktayaḥ sarvāḥ prabhavanty aharāgame rātryāgame pralīyante tatraivāvyaktasaṃjñake"
+  },
+  {
+    "id": "8.19",
+    "chapter": 8,
+    "verse": 19,
+    "gretil_id": "8.19",
+    "iast": "bhūtagrāmaḥ sa evāyaṃ bhūtvā bhūtvā pralīyate rātryāgamevaśaḥ pārtha prabhavaty aharāgame"
+  },
+  {
+    "id": "8.20",
+    "chapter": 8,
+    "verse": 20,
+    "gretil_id": "8.20",
+    "iast": "paras tasmāt tu bhāvonyovyaktovyaktāt sanātanaḥ yaḥ sa sarveṣu bhūteṣu naśyatsu na vinaśyati"
+  },
+  {
+    "id": "8.21",
+    "chapter": 8,
+    "verse": 21,
+    "gretil_id": "8.21",
+    "iast": "avyaktokṣara ity uktas tam āhuḥ paramāṃ gatim yaṃ prāpya na nivartante tad dhāma paramaṃ mama"
+  },
+  {
+    "id": "8.22",
+    "chapter": 8,
+    "verse": 22,
+    "gretil_id": "8.22",
+    "iast": "puruṣaḥ sa paraḥ pārtha bhaktyā labhyas tv ananyayā yasyāntaḥsthāni bhūtāni yena sarvam idaṃ tatam"
+  },
+  {
+    "id": "8.23",
+    "chapter": 8,
+    "verse": 23,
+    "gretil_id": "8.23",
+    "iast": "yatra kāle tv anāvṛttim āvṛttiṃ caiva yoginaḥ prayātā yānti taṃ kālaṃ vakṣyāmi bharatarṣabha"
+  },
+  {
+    "id": "8.24",
+    "chapter": 8,
+    "verse": 24,
+    "gretil_id": "8.24",
+    "iast": "agnir jotir ahaḥ śuklaḥ ṣaṇmāsā uttarāyaṇam tatra prayātā gacchanti brahma brahmavido janāḥ"
+  },
+  {
+    "id": "8.25",
+    "chapter": 8,
+    "verse": 25,
+    "gretil_id": "8.25",
+    "iast": "dhūmo rātris tathā kṛṣṇaḥ ṣaṇmāsā dakṣiṇāyanam tatra cāndramasaṃ jyotir yogī prāpya nivartate"
+  },
+  {
+    "id": "8.26",
+    "chapter": 8,
+    "verse": 26,
+    "gretil_id": "8.26",
+    "iast": "śuklakṛṣṇe gatī hy ete jagataḥ śāśvate mate ekayā yāty anāvṛttim anyayāvartate punaḥ"
+  },
+  {
+    "id": "8.27",
+    "chapter": 8,
+    "verse": 27,
+    "gretil_id": "8.27",
+    "iast": "naite sṛtī pārtha jānan yogī muhyati kaścana tasmāt sarveṣu kāleṣu yogayukto bhavārjuna"
+  },
+  {
+    "id": "8.28",
+    "chapter": 8,
+    "verse": 28,
+    "gretil_id": "8.28",
+    "iast": "vedeṣu yajñeṣu tapaḥsu caiva dāneṣu yat puṇyaphalaṃ pradiṣṭam atyeti tat sarvam idaṃ viditvā yogī paraṃ sthānam upaiti cādyam"
+  },
+  {
+    "id": "9.1",
+    "chapter": 9,
+    "verse": 1,
+    "gretil_id": "9.1",
+    "iast": "IX. atha navamodhyāyaḥ. (rājavidyārājaguhyayogaḥ) śrībhagavān uvāca idaṃ tu te guhyatamaṃ pravakṣyāmy anasūyave jñānaṃ vijñānasahitaṃ yaj jñātvā mokṣyaseśubhāt"
+  },
+  {
+    "id": "9.2",
+    "chapter": 9,
+    "verse": 2,
+    "gretil_id": "9.2",
+    "iast": "rājavidyā rājaguhyaṃ pavitram idam uttamam pratyakṣāvagamaṃ dharmyaṃ susukhaṃ kartum avyayam"
+  },
+  {
+    "id": "9.3",
+    "chapter": 9,
+    "verse": 3,
+    "gretil_id": "9.3",
+    "iast": "aśraddadhānāḥ puruṣā dharmasyāsya paraṃtapa aprāpya māṃ nivartante mṛtyusaṃsāravartmani"
+  },
+  {
+    "id": "9.4",
+    "chapter": 9,
+    "verse": 4,
+    "gretil_id": "9.4",
+    "iast": "mayā tatam idaṃ sarvaṃ jagad avyaktamūrtinā matsthāni sarvabhūtāni na cāhaṃ teṣv avasthitaḥ"
+  },
+  {
+    "id": "9.5",
+    "chapter": 9,
+    "verse": 5,
+    "gretil_id": "9.5",
+    "iast": "na ca matsthāni bhūtāni paśya me yogam aiśvaram bhūtabhṛn na ca bhūtastho mamātmā bhūtabhāvanaḥ"
+  },
+  {
+    "id": "9.6",
+    "chapter": 9,
+    "verse": 6,
+    "gretil_id": "9.6",
+    "iast": "yathākāśasthito nityaṃ vāyuḥ sarvatrago mahān tathā sarvāṇi bhūtāni matsthānīty upadhāraya"
+  },
+  {
+    "id": "9.7",
+    "chapter": 9,
+    "verse": 7,
+    "gretil_id": "9.7",
+    "iast": "sarvabhūtāni kaunteya prakṛtiṃ yānti māmikām kalpakṣaye punas tāni kalpādau visṛjāmy aham"
+  },
+  {
+    "id": "9.8",
+    "chapter": 9,
+    "verse": 8,
+    "gretil_id": "9.8",
+    "iast": "prakṛtiṃ svām avaṣṭabhya visṛjāmi punaḥ punaḥ bhūtagrāmam imaṃ kṛtsnam avaśaṃ prakṛter vaśāt"
+  },
+  {
+    "id": "9.9",
+    "chapter": 9,
+    "verse": 9,
+    "gretil_id": "9.9",
+    "iast": "na ca māṃ tāni karmāṇi nibadhnanti dhanaṃjaya udāsīnavad āsīnam asaktaṃ teṣu karmasu"
+  },
+  {
+    "id": "9.10",
+    "chapter": 9,
+    "verse": 10,
+    "gretil_id": "9.10",
+    "iast": "mayādhyakṣeṇa prakṛtiḥ sūyate sacarācaram hetunānena kaunteya jagad viparivartate"
+  },
+  {
+    "id": "9.11",
+    "chapter": 9,
+    "verse": 11,
+    "gretil_id": "9.11",
+    "iast": "avajānanti māṃ mūḍhā mānuṣīṃ tanum āśritam paraṃ bhāvam ajānanto mama bhūtamaheśvaram"
+  },
+  {
+    "id": "9.12",
+    "chapter": 9,
+    "verse": 12,
+    "gretil_id": "9.12",
+    "iast": "moghāśā moghakarmāṇo moghajñānā vicetasaḥ rākṣasīm āsurīṃ caiva prakṛtiṃ mohinīṃ śritāḥ"
+  },
+  {
+    "id": "9.13",
+    "chapter": 9,
+    "verse": 13,
+    "gretil_id": "9.13",
+    "iast": "mahātmānas tu māṃ pārtha daivīṃ prakṛtim āśritāḥ bhajanty ananyamanaso jñātvā bhūtādim avyayam"
+  },
+  {
+    "id": "9.14",
+    "chapter": 9,
+    "verse": 14,
+    "gretil_id": "9.14",
+    "iast": "satataṃ kīrtayanto māṃ yatantaś ca dṛḍhavratāḥ namasyantaś ca māṃ bhaktyā nityayuktā upāsate"
+  },
+  {
+    "id": "9.15",
+    "chapter": 9,
+    "verse": 15,
+    "gretil_id": "9.15",
+    "iast": "jñānayajñena cāpy anye yajanto mām upāsate ekatvena pṛthaktvena bahudhā viśvatomukham"
+  },
+  {
+    "id": "9.16",
+    "chapter": 9,
+    "verse": 16,
+    "gretil_id": "9.16",
+    "iast": "ahaṃ kratur ahaṃ yajñaḥ svadhāham aham auṣadham mantro.aham aham evājyam aham agnir ahaṃ hutam"
+  },
+  {
+    "id": "9.17",
+    "chapter": 9,
+    "verse": 17,
+    "gretil_id": "9.17",
+    "iast": "pitāham asya jagato mātā dhātā pitāmahaḥ vedyaṃ pavitram oṃkāra ṛk sāma yajur eva ca"
+  },
+  {
+    "id": "9.18",
+    "chapter": 9,
+    "verse": 18,
+    "gretil_id": "9.18",
+    "iast": "gatir bhartā prabhuḥ sākṣī nivāsaḥ śaraṇaṃ suhṛt prabhavaḥ pralayaḥ sthānaṃ nidhānaṃ bījam avyam"
+  },
+  {
+    "id": "9.19",
+    "chapter": 9,
+    "verse": 19,
+    "gretil_id": "9.19",
+    "iast": "tapāmy aham ahaṃ varṣaṃ nigṛṇhāmy utsṛjāmi ca amṛtaṃ caiva mṛtyuś ca sad asac cāham arjuna"
+  },
+  {
+    "id": "9.20",
+    "chapter": 9,
+    "verse": 20,
+    "gretil_id": "9.20",
+    "iast": "traividyā māṃ somapāḥ pūtapāpā yajñair iṣṭvā svargatiṃ prārthayante te puṇyam āsādya surendralokaṃ aśnanti divyān divi devabhogān"
+  },
+  {
+    "id": "9.21",
+    "chapter": 9,
+    "verse": 21,
+    "gretil_id": "9.21",
+    "iast": "te taṃ bhuktvā svargalokaṃ viśālaṃ kṣīṇe puṇye martyalokaṃ viśanti evaṃ trayīdharmam anuprapannā gatāgataṃ kāmakāmā labhante"
+  },
+  {
+    "id": "9.22",
+    "chapter": 9,
+    "verse": 22,
+    "gretil_id": "9.22",
+    "iast": "ananyāś cintayanto māṃ ye janāḥ paryupāsate teṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmy aham"
+  },
+  {
+    "id": "9.23",
+    "chapter": 9,
+    "verse": 23,
+    "gretil_id": "9.23",
+    "iast": "yepy anyadevatābhaktā yajante śraddhayānvitāḥ tepi mām eva kaunteya yajanty avidhipūrvakam"
+  },
+  {
+    "id": "9.24",
+    "chapter": 9,
+    "verse": 24,
+    "gretil_id": "9.24",
+    "iast": "ahaṃ hi sarvayajñānāṃ bhoktā ca prabhur eva ca na tu mām abhijānanti tattvenātaś cyavanti te"
+  },
+  {
+    "id": "9.25",
+    "chapter": 9,
+    "verse": 25,
+    "gretil_id": "9.25",
+    "iast": "yānti devavratā devān pitṛn yānti pitṛvratāḥ bhūtāni yānti bhūtejyā yānti madyājinopi mām"
+  },
+  {
+    "id": "9.26",
+    "chapter": 9,
+    "verse": 26,
+    "gretil_id": "9.26",
+    "iast": "patraṃ puṣpaṃ phalaṃ toyaṃ yo me bhaktyā prayacchati tad ahaṃ bhaktyupahṛtam aśnāmi prayatātmanaḥ"
+  },
+  {
+    "id": "9.27",
+    "chapter": 9,
+    "verse": 27,
+    "gretil_id": "9.27",
+    "iast": "yat karoṣi yad aśnāsi yaj juhoṣi dadāsi yat yat tapasyasi kaunteya tat kuruṣva madarpaṇam"
+  },
+  {
+    "id": "9.28",
+    "chapter": 9,
+    "verse": 28,
+    "gretil_id": "9.28",
+    "iast": "śubhāśubhaphalair evaṃ mokṣyase karmabandhanaiḥ saṃnyāsayogayuktātmā vimukto mām upaiṣyasi"
+  },
+  {
+    "id": "9.29",
+    "chapter": 9,
+    "verse": 29,
+    "gretil_id": "9.29",
+    "iast": "samohaṃ sarvabhūteṣu na me dveṣyosti na priyaḥ ye bhajanti tu māṃ bhaktyā mayi te teṣu cāpy aham"
+  },
+  {
+    "id": "9.30",
+    "chapter": 9,
+    "verse": 30,
+    "gretil_id": "9.30",
+    "iast": "api cet sudurācāro bhajate mām ananyabhāk sādhur eva sa mantavyaḥ samyag vyavasito hi saḥ"
+  },
+  {
+    "id": "9.31",
+    "chapter": 9,
+    "verse": 31,
+    "gretil_id": "9.31",
+    "iast": "kṣipraṃ bhavati dharmātmā śaśvacchāntiṃ nigacchhati kaunteya pratijānīhi na me bhaktaḥ praṇaśyati"
+  },
+  {
+    "id": "9.32",
+    "chapter": 9,
+    "verse": 32,
+    "gretil_id": "9.32",
+    "iast": "māṃ hi pārtha vyapāśritya yepi syuḥ pāpayonayaḥ striyo vaiśyās tathā śūdrās tepi yānti parāṃ gatim"
+  },
+  {
+    "id": "9.33",
+    "chapter": 9,
+    "verse": 33,
+    "gretil_id": "9.33",
+    "iast": "kiṃ punar brāhmaṇāḥ puṇyā bhaktā rājarṣayas tathā anityam asukhaṃ lokam imaṃ prāpya bhajasva mām"
+  },
+  {
+    "id": "9.34",
+    "chapter": 9,
+    "verse": 34,
+    "gretil_id": "9.34",
+    "iast": "manmanā bhava madbhakto madyājī māṃ namaskuru mām evaiṣyasi yuktvaivam ātmānaṃ matparāyaṇaḥ"
+  },
+  {
+    "id": "10.1",
+    "chapter": 10,
+    "verse": 1,
+    "gretil_id": "10.1",
+    "iast": "X. atha daśamodhyāyaḥ. (vibhūtiyogaḥ) śrībhagavānuvāca bhūya eva mahābāho śṛṇu me paramaṃ vacaḥ yat tehaṃ prīyamāṇāya vakṣyāmi hitakāmyayā"
+  },
+  {
+    "id": "10.2",
+    "chapter": 10,
+    "verse": 2,
+    "gretil_id": "10.2",
+    "iast": "na me viduḥ suragaṇāḥ prabhavaṃ na maharṣayaḥ aham ādir hi devānāṃ maharṣīṇāṃ ca sarvaśaḥ"
+  },
+  {
+    "id": "10.3",
+    "chapter": 10,
+    "verse": 3,
+    "gretil_id": "10.3",
+    "iast": "yo mām ajam anādiṃ ca vetti lokamaheśvaram asaṃmūḍhaḥ sa martyeṣu sarvapāpaiḥ pramucyate"
+  },
+  {
+    "id": "10.4",
+    "chapter": 10,
+    "verse": 4,
+    "gretil_id": "10.4",
+    "iast": "buddhir jñānam asaṃmohaḥ kṣamā satyaṃ damaḥ śamaḥ sukhaṃ duḥkhaṃ bhavobhāvo bhayaṃ cābhayam eva ca"
+  },
+  {
+    "id": "10.5",
+    "chapter": 10,
+    "verse": 5,
+    "gretil_id": "10.5",
+    "iast": "ahiṃsā samatā tuṣṭis tapo dānaṃ yaśoyaśaḥ bhavanti bhāvā bhūtānāṃ matta eva pṛthagvidhāḥ"
+  },
+  {
+    "id": "10.6",
+    "chapter": 10,
+    "verse": 6,
+    "gretil_id": "10.6",
+    "iast": "maharṣayaḥ sapta pūrve catvāro manavas tathā madbhāvā mānasā jātā yeṣāṃ loka imāḥ prajāḥ"
+  },
+  {
+    "id": "10.7",
+    "chapter": 10,
+    "verse": 7,
+    "gretil_id": "10.7",
+    "iast": "etāṃ vibhūtiṃ yogaṃ ca mama yo vetti tattvataḥ sovikampena yogena yujyate nātra saṃśayaḥ"
+  },
+  {
+    "id": "10.8",
+    "chapter": 10,
+    "verse": 8,
+    "gretil_id": "10.8",
+    "iast": "ahaṃ sarvasya prabhavo mattaḥ sarvaṃ pravartate iti matvā bhajante māṃ budhā bhāvasamanvitāḥ"
+  },
+  {
+    "id": "10.9",
+    "chapter": 10,
+    "verse": 9,
+    "gretil_id": "10.9",
+    "iast": "maccittā madgataprāṇā bodhayantaḥ parasparam kathayantaś ca māṃ nityaṃ tuṣyanti ca ramanti ca"
+  },
+  {
+    "id": "10.10",
+    "chapter": 10,
+    "verse": 10,
+    "gretil_id": "10.10",
+    "iast": "teṣāṃ satatayuktānāṃ bhajatāṃ prītipūrvakam dadāmi buddhiyogaṃ taṃ yena mām upayānti te"
+  },
+  {
+    "id": "10.11",
+    "chapter": 10,
+    "verse": 11,
+    "gretil_id": "10.11",
+    "iast": "teṣām evānukampārtham aham ajñānajaṃ tamaḥ nāśayāmy ātmabhāvastho jñānadīpena bhāsvatā"
+  },
+  {
+    "id": "10.12",
+    "chapter": 10,
+    "verse": 12,
+    "gretil_id": "10.12",
+    "iast": "arjuna uvāca paraṃ brahma paraṃ dhāma pavitraṃ paramaṃ bhavān puruṣaṃ śāśvataṃ divyam ādidevam ajaṃ vibhum"
+  },
+  {
+    "id": "10.13",
+    "chapter": 10,
+    "verse": 13,
+    "gretil_id": "10.13",
+    "iast": "āhus tvām ṛṣayaḥ sarve devarṣir nāradas tathā asito devalo vyāsaḥ svayaṃ caiva bravīṣi me"
+  },
+  {
+    "id": "10.14",
+    "chapter": 10,
+    "verse": 14,
+    "gretil_id": "10.14",
+    "iast": "sarvam etad ṛtaṃ manye yan māṃ vadasi keśava na hi te bhagavan vyaktiṃ vidur devā na dānavāḥ"
+  },
+  {
+    "id": "10.15",
+    "chapter": 10,
+    "verse": 15,
+    "gretil_id": "10.15",
+    "iast": "svayam evātmanātmānaṃ vettha tvaṃ puruṣottama bhūtabhāvana bhūteśa devadeva jagatpate"
+  },
+  {
+    "id": "10.16",
+    "chapter": 10,
+    "verse": 16,
+    "gretil_id": "10.16",
+    "iast": "vaktum arhasy aśeṣeṇa divyā hy ātmavibhūtayaḥ yābhir vibhūtibhir lokān imāṃs tvaṃ vyāpya tiṣṭhasi"
+  },
+  {
+    "id": "10.17",
+    "chapter": 10,
+    "verse": 17,
+    "gretil_id": "10.17",
+    "iast": "kathaṃ vidyām ahaṃ yogiṃs tvāṃ sadā paricintayan keṣu keṣu ca bhāveṣu cintyosi bhagavan mayā"
+  },
+  {
+    "id": "10.18",
+    "chapter": 10,
+    "verse": 18,
+    "gretil_id": "10.18",
+    "iast": "vistareṇātmano yogaṃ vibhūtiṃ ca janārdana bhūyaḥ kathaya tṛptir hi śṛṇvato nāsti memṛtam"
+  },
+  {
+    "id": "10.19",
+    "chapter": 10,
+    "verse": 19,
+    "gretil_id": "10.19",
+    "iast": "śrībhagavān uvāca hanta te kathayiṣyāmi divyā hy ātmavibhūtayaḥ prādhānyataḥ kuruśreṣṭha nāsty anto vistarasya me"
+  },
+  {
+    "id": "10.20",
+    "chapter": 10,
+    "verse": 20,
+    "gretil_id": "10.20",
+    "iast": "aham ātmā guḍākeśa sarvabhūtāśayasthitaḥ aham ādiś ca madhyaṃ ca bhūtānām anta eva ca"
+  },
+  {
+    "id": "10.21",
+    "chapter": 10,
+    "verse": 21,
+    "gretil_id": "10.21",
+    "iast": "ādityānām ahaṃ viṣṇur jyotiṣāṃ ravir aṃśumān marīcir marutām asmi nakṣatrāṇām ahaṃ śaśī"
+  },
+  {
+    "id": "10.22",
+    "chapter": 10,
+    "verse": 22,
+    "gretil_id": "10.22",
+    "iast": "vedānāṃ sāmavedosmi devānām asmi vāsavaḥ indriyāṇāṃ manaś cāsmi bhūtānām asmi cetanā"
+  },
+  {
+    "id": "10.23",
+    "chapter": 10,
+    "verse": 23,
+    "gretil_id": "10.23",
+    "iast": "rudrāṇāṃ śaṃkaraś cāsmi vitteśo yakṣarakṣasām vasūnāṃ pāvakaś cāsmi meruḥ śikhariṇām aham"
+  },
+  {
+    "id": "10.24",
+    "chapter": 10,
+    "verse": 24,
+    "gretil_id": "10.24",
+    "iast": "purodhasāṃ ca mukhyaṃ māṃ viddhi pārtha bṛhaspatim senānīnām ahaṃ skandaḥ sarasām asmi sāgaraḥ"
+  },
+  {
+    "id": "10.25",
+    "chapter": 10,
+    "verse": 25,
+    "gretil_id": "10.25",
+    "iast": "maharṣīṇāṃ bhṛgur ahaṃ girām asmy ekam akṣaram yajñānāṃ japayajñosmi sthāvarāṇāṃ himālayaḥ"
+  },
+  {
+    "id": "10.26",
+    "chapter": 10,
+    "verse": 26,
+    "gretil_id": "10.26",
+    "iast": "aśvatthaḥ sarvavṛkṣāṇāṃ devarṣīṇāṃ ca nāradaḥ gandharvāṇāṃ citrarathaḥ siddhānāṃ kapilo muniḥ"
+  },
+  {
+    "id": "10.27",
+    "chapter": 10,
+    "verse": 27,
+    "gretil_id": "10.27",
+    "iast": "uccaiḥśravasam aśvānāṃ viddhi mām amṛtodbhavam airāvataṃ gajendrāṇāṃ narāṇāṃ ca narādhipam"
+  },
+  {
+    "id": "10.28",
+    "chapter": 10,
+    "verse": 28,
+    "gretil_id": "10.28",
+    "iast": "āyudhānām ahaṃ vajraṃ dhenūnām asmi kāmadhuk prajanaś cāsmi kandarpaḥ sarpāṇām asmi vāsukiḥ"
+  },
+  {
+    "id": "10.29",
+    "chapter": 10,
+    "verse": 29,
+    "gretil_id": "10.29",
+    "iast": "anantaś cāsmi nāgānāṃ varuṇo yādasām aham pitṛṇām aryamā cāsmi yamaḥ saṃyamatām aham"
+  },
+  {
+    "id": "10.30",
+    "chapter": 10,
+    "verse": 30,
+    "gretil_id": "10.30",
+    "iast": "pralhādaś cāsmi daityānāṃ kālaḥ kalayatām aham mṛgāṇāṃ ca mṛgendrohaṃ vainateyaś ca pakṣiṇām"
+  },
+  {
+    "id": "10.31",
+    "chapter": 10,
+    "verse": 31,
+    "gretil_id": "10.31",
+    "iast": "pavanaḥ pavatām asmi rāmaḥ śastrabhṛtām aham jhaṣāṇāṃ makaraś cāsmi strotasām asmi jāhnavī"
+  },
+  {
+    "id": "10.32",
+    "chapter": 10,
+    "verse": 32,
+    "gretil_id": "10.32",
+    "iast": "sargāṇām ādir antaś ca madhyaṃ caivāham arjuna adhyātmavidyā vidyānāṃ vādaḥ pravadatām aham"
+  },
+  {
+    "id": "10.33",
+    "chapter": 10,
+    "verse": 33,
+    "gretil_id": "10.33",
+    "iast": "akṣarāṇām akārosmi dvandvaḥ sāmāsikasya ca aham evākṣayaḥ kālo dhātāhaṃ viśvatomukhaḥ"
+  },
+  {
+    "id": "10.34",
+    "chapter": 10,
+    "verse": 34,
+    "gretil_id": "10.34",
+    "iast": "mṛtyuḥ sarvaharaś cāham udbhavaś ca bhaviṣyatām kīrtiḥ śrīr vāk ca nārīṇāṃ smṛtir medhā dhṛtiḥ kṣamā"
+  },
+  {
+    "id": "10.35",
+    "chapter": 10,
+    "verse": 35,
+    "gretil_id": "10.35",
+    "iast": "bṛhatsāma tathā sāmnāṃ gāyatrī chandasām aham māsānāṃ mārgaśīrṣoham ṛtūnāṃ kusumākaraḥ"
+  },
+  {
+    "id": "10.36",
+    "chapter": 10,
+    "verse": 36,
+    "gretil_id": "10.36",
+    "iast": "dyutaṃ chalayatām asmi tejas tejasvinām aham jayosmi vyavasāyosmi sattvaṃ sattvavatām aham"
+  },
+  {
+    "id": "10.37",
+    "chapter": 10,
+    "verse": 37,
+    "gretil_id": "10.37",
+    "iast": "vṛṣṇīnāṃ vāsudevosmi pāṇḍavānāṃ dhanaṃjayaḥ munīnām apy ahaṃ vyāsaḥ kavīnām uśanā kaviḥ"
+  },
+  {
+    "id": "10.38",
+    "chapter": 10,
+    "verse": 38,
+    "gretil_id": "10.38",
+    "iast": "daṇḍo damayatām asmi nītir asmi jigīṣatām maunaṃ caivāsmi guhyānāṃ jñānaṃ jñānavatām aham"
+  },
+  {
+    "id": "10.39",
+    "chapter": 10,
+    "verse": 39,
+    "gretil_id": "10.39",
+    "iast": "yac cāpi sarvabhūtānāṃ bījaṃ tad aham arjuna na tad asti vinā yat syān mayā bhūtaṃ carācaram"
+  },
+  {
+    "id": "10.40",
+    "chapter": 10,
+    "verse": 40,
+    "gretil_id": "10.40",
+    "iast": "nāntosti mama divyānāṃ vibhūtīnāṃ paraṃtapa eṣa tūddeśataḥ prokto vibhūter vistaro mayā"
+  },
+  {
+    "id": "10.41",
+    "chapter": 10,
+    "verse": 41,
+    "gretil_id": "10.41",
+    "iast": "yad yad vibhūtimat sattvaṃ śrīmad ūrjitam eva vā tat tad evāvagaccha tvaṃ mama tejoṃśasaṃbhavam"
+  },
+  {
+    "id": "10.42",
+    "chapter": 10,
+    "verse": 42,
+    "gretil_id": "10.42",
+    "iast": "athavā bahunaitena kiṃ jñātena tavārjuna viṣṭabhyāham idaṃ kṛtsnam ekāṃśena sthito jagat"
+  },
+  {
+    "id": "11.1",
+    "chapter": 11,
+    "verse": 1,
+    "gretil_id": "11.1",
+    "iast": "XI. athaikādaśodhyāyaḥ. (viśvarūpadarśanayogaḥ) arjuna uvāca madanugrahāya paramaṃ guhyam adhyātmasaṃjñitam yat tvayoktaṃ vacas tena mohoyaṃ vigato mama"
+  },
+  {
+    "id": "11.2",
+    "chapter": 11,
+    "verse": 2,
+    "gretil_id": "11.2",
+    "iast": "bhavāpyayau hi bhūtānāṃ śrutau vistaraśo mayā tvattaḥ kamalapatrākṣa māhātmyam api cāvyayam"
+  },
+  {
+    "id": "11.3",
+    "chapter": 11,
+    "verse": 3,
+    "gretil_id": "11.3",
+    "iast": "evam etad yathāttha tvam ātmānaṃ parameśvara draṣṭum icchāmi te rūpam aiśvaraṃ puruṣottama"
+  },
+  {
+    "id": "11.4",
+    "chapter": 11,
+    "verse": 4,
+    "gretil_id": "11.4",
+    "iast": "manyase yadi tac chakyaṃ mayā draṣṭum iti prabho yogeśvara tato me tvaṃ darśayātmānam avyayam"
+  },
+  {
+    "id": "11.5",
+    "chapter": 11,
+    "verse": 5,
+    "gretil_id": "11.5",
+    "iast": "śrībhagavān uvāca paśya me pārtha rūpāṇi śataśotha sahastraśaḥ nānāvidhāni divyāni nānāvarṇākṛtīni ca"
+  },
+  {
+    "id": "11.6",
+    "chapter": 11,
+    "verse": 6,
+    "gretil_id": "11.6",
+    "iast": "paśyādityān vasūn rudrān aśvinau marutas tathā bahūny adṛṣṭapūrvāṇi paśyāścaryāṇi bhārata"
+  },
+  {
+    "id": "11.7",
+    "chapter": 11,
+    "verse": 7,
+    "gretil_id": "11.7",
+    "iast": "ihaikasthaṃ jagat kṛtsnaṃ paśyādya sacarācaram mama dehe guḍākeśa yac cānyad draṣṭum icchasi"
+  },
+  {
+    "id": "11.8",
+    "chapter": 11,
+    "verse": 8,
+    "gretil_id": "11.8",
+    "iast": "na tu māṃ śakyase draṣṭum anenaiva svacakṣuṣā divyaṃ dadāmi te cakṣuḥ paśya me yogam aiśvaram"
+  },
+  {
+    "id": "11.9",
+    "chapter": 11,
+    "verse": 9,
+    "gretil_id": "11.9",
+    "iast": "sañjaya uvāca evam uktvā tato rājan mahāyogeśvaro hariḥ darśayām āsa pārthāya paramaṃ rūpam aiśvaram"
+  },
+  {
+    "id": "11.10",
+    "chapter": 11,
+    "verse": 10,
+    "gretil_id": "11.10",
+    "iast": "anekavaktranayanam anekādbhutadarśanam anekadivyābharaṇaṃ divyānekodyatāyudham"
+  },
+  {
+    "id": "11.11",
+    "chapter": 11,
+    "verse": 11,
+    "gretil_id": "11.11",
+    "iast": "divyamālyāmbaradharaṃ divyagandhānulepanam sarvāścaryamayaṃ devam anantaṃ viśvatomukham"
+  },
+  {
+    "id": "11.12",
+    "chapter": 11,
+    "verse": 12,
+    "gretil_id": "11.12",
+    "iast": "divi sūryasahastrasya bhaved yugapad utthitā yadi bhāḥ sadṛśī sā syād bhāsas tasya mahātmanaḥ"
+  },
+  {
+    "id": "11.13",
+    "chapter": 11,
+    "verse": 13,
+    "gretil_id": "11.13",
+    "iast": "tatraikasthaṃ jagat kṛtsnaṃ pravibhaktam anekadhā apaśyad devadevasya śarīre pāṇḍavas tadā"
+  },
+  {
+    "id": "11.14",
+    "chapter": 11,
+    "verse": 14,
+    "gretil_id": "11.14",
+    "iast": "tataḥ sa vismayāviṣṭo hṛṣṭaromā dhanaṃjayaḥ praṇamya śirasā devaṃ kṛtāñjalir abhāṣata"
+  },
+  {
+    "id": "11.15",
+    "chapter": 11,
+    "verse": 15,
+    "gretil_id": "11.15",
+    "iast": "arjuna uvāca paśyāmi devāṃs tava deva dehe sarvāṃs tathā bhūtaviśeṣasaṃghān brahmāṇam īśaṃ kamalāsanasthaṃ ṛṣīṃś ca sarvān uragāṃś ca divyān"
+  },
+  {
+    "id": "11.16",
+    "chapter": 11,
+    "verse": 16,
+    "gretil_id": "11.16",
+    "iast": "anekabāhūdaravaktranetraṃ paśyāmi tvāṃ sarvatonantarūpam nāntaṃ na madhyaṃ na punas tavādiṃ paśyāmi viśveśvara viśvarūpa"
+  },
+  {
+    "id": "11.17",
+    "chapter": 11,
+    "verse": 17,
+    "gretil_id": "11.17",
+    "iast": "kirīṭinaṃ gadinaṃ cakriṇaṃ ca tejorāśiṃ sarvato dīptimantam paśyāmi tvāṃ durnirīkṣyaṃ samantād dīptānalārkadyutim aprameyam"
+  },
+  {
+    "id": "11.18",
+    "chapter": 11,
+    "verse": 18,
+    "gretil_id": "11.18",
+    "iast": "tvam akṣaraṃ paramaṃ veditavyaṃ tvam asya viśvasya paraṃ nidhānam tvam avyayaḥ śāśvatadharmagoptā sanātanas tvaṃ puruṣo mato me"
+  },
+  {
+    "id": "11.19",
+    "chapter": 11,
+    "verse": 19,
+    "gretil_id": "11.19",
+    "iast": "anādimadhyāntam anantavīryam anantabāhuṃ śaśisūryanetram paśyāmi tvāṃ dīptahutāśavaktraṃ svatejasā viśvam idaṃ tapantam"
+  },
+  {
+    "id": "11.20",
+    "chapter": 11,
+    "verse": 20,
+    "gretil_id": "11.20",
+    "iast": "dyāvāpṛthivyor idam antaraṃ hi vyāptaṃ tvayaikena diśaś ca sarvāḥ dṛṣṭvādbhutaṃ rupam ugraṃ tavedaṃ lokatrayaṃ pravyathitaṃ mahātman"
+  },
+  {
+    "id": "11.21",
+    "chapter": 11,
+    "verse": 21,
+    "gretil_id": "11.21",
+    "iast": "amī hi tvāṃ surasaṃghā viśanti kecid bhītāḥ prāñjalayo gṛṇanti svastīty uktvā maharṣisiddhasaṃghāḥ stuvanti tvāṃ stutibhiḥ puṣkalābhiḥ"
+  },
+  {
+    "id": "11.22",
+    "chapter": 11,
+    "verse": 22,
+    "gretil_id": "11.22",
+    "iast": "rudrādityā vasavo ye ca sādhyā viśveśvinau marutaś coṣmapāś ca gandharvayakṣāsurasiddhasaṃghā vīkṣante tvāṃ vismitāś caiva sarve"
+  },
+  {
+    "id": "11.23",
+    "chapter": 11,
+    "verse": 23,
+    "gretil_id": "11.23",
+    "iast": "rūpaṃ mahat te bahuvaktranetraṃ mahābāho bahubāhūrupādam bahūdaraṃ bahudañṣṭrākarālaṃ dṛṣṭvā lokāḥ pravyathitās tathāham"
+  },
+  {
+    "id": "11.24",
+    "chapter": 11,
+    "verse": 24,
+    "gretil_id": "11.24",
+    "iast": "nabhaḥspṛśaṃ dīptam anekavarṇaṃ vyāttānanaṃ dīptaviśālanetram dṛṣṭvā hi tvāṃ pravyathitāntarātmā dhṛtiṃ na vindāmi śamaṃ ca viṣṇo"
+  },
+  {
+    "id": "11.25",
+    "chapter": 11,
+    "verse": 25,
+    "gretil_id": "11.25",
+    "iast": "daṃṣṭrākarālāni ca te mukhāni dṛṣṭvaiva kālānalasaṃnibhāni diśo na jāne na labhe ca śarma prasīda deveśa jagannivāsa"
+  },
+  {
+    "id": "11.26",
+    "chapter": 11,
+    "verse": 26,
+    "gretil_id": "11.26",
+    "iast": "amī ca tvāṃ dhṛtarāṣṭrasya putrāḥ sarve sahaivāvanipālasaṃghaiḥ bhīṣmo droṇaḥ sūtaputras tathāsau sahāsmadīyair api yodhamukhyaiḥ"
+  },
+  {
+    "id": "11.27",
+    "chapter": 11,
+    "verse": 27,
+    "gretil_id": "11.27",
+    "iast": "vaktrāṇi te tvaramāṇā viśanti daṃṣṭrākarālāni bhayānakāni kecid vilagnā daśanāntareṣu saṃdṛśyante cūrṇitair uttamāṅgaiḥ"
+  },
+  {
+    "id": "11.28",
+    "chapter": 11,
+    "verse": 28,
+    "gretil_id": "11.28",
+    "iast": "yathā nadīnāṃ bahavombuvegāḥ samudram evābhimukhā dravanti tathā tavāmī naralokavīrā viśanti vaktrāṇy abhivijvalanti"
+  },
+  {
+    "id": "11.29",
+    "chapter": 11,
+    "verse": 29,
+    "gretil_id": "11.29",
+    "iast": "yathā pradīptaṃ jvalanaṃ pataṅgā viśanti nāśāya samṛddhavegāḥ tathaiva nāśāya viśanti lokās tavāpi vaktrāṇi samṛddhavegāḥ"
+  },
+  {
+    "id": "11.30",
+    "chapter": 11,
+    "verse": 30,
+    "gretil_id": "11.30",
+    "iast": "lelihyase grasamānaḥ samantāl lokān samagrān vadanair jvaladbhiḥ tejobhir āpūrya jagat samagraṃ bhāsas tavogrāḥ pratapanti viṣṇo"
+  },
+  {
+    "id": "11.31",
+    "chapter": 11,
+    "verse": 31,
+    "gretil_id": "11.31",
+    "iast": "ākhyāhi me ko bhavān ugrarūpo namostu te devavara prasīda vijñātum icchāmi bhavantam ādyaṃ na hi prajānāmi tava pravṛttim"
+  },
+  {
+    "id": "11.32",
+    "chapter": 11,
+    "verse": 32,
+    "gretil_id": "11.32",
+    "iast": "śrībhagavān uvāca kālosmi lokakṣayakṛt pravṛddho lokān samāhartum iha pravṛttaḥ ṛtepi tvāṃ na bhaviṣyanti sarve yevasthitāḥ pratyanīkeṣu yodhāḥ"
+  },
+  {
+    "id": "11.33",
+    "chapter": 11,
+    "verse": 33,
+    "gretil_id": "11.33",
+    "iast": "tasmāt tvam uttiṣṭha yaśo labhasva jitvā śatrūn bhuṅkṣva rājyaṃ samṛddham mayaivaite nihatāḥ pūrvam eva nimittamātraṃ bhava savyasācin"
+  },
+  {
+    "id": "11.34",
+    "chapter": 11,
+    "verse": 34,
+    "gretil_id": "11.34",
+    "iast": "droṇaṃ ca bhīṣmaṃ ca jayadrathaṃ ca karṇaṃ tathānyān api yodhavīrān mayā hatāṃs tvaṃ jahi mā vyathiṣṭhā yudhyasva jetāsi raṇe sapatnān"
+  },
+  {
+    "id": "11.35",
+    "chapter": 11,
+    "verse": 35,
+    "gretil_id": "11.35",
+    "iast": "sañjaya uvāca etac chrutvā vacanaṃ keśavasya kṛtāñjalir vepamānaḥ kirīṭī namaskṛtvā bhūya evāha kṛṣṇaṃ sagadgadaṃ bhītabhītaḥ praṇamya"
+  },
+  {
+    "id": "11.36",
+    "chapter": 11,
+    "verse": 36,
+    "gretil_id": "11.36",
+    "iast": "arjuna uvāca sthāne hṛṣīkeśa tava prakīrtyā jagat prahṛṣyaty anurajyate ca rakṣāṃsi bhītāni diśo dravanti sarve namasyanti ca siddhasaṃghāḥ"
+  },
+  {
+    "id": "11.37",
+    "chapter": 11,
+    "verse": 37,
+    "gretil_id": "11.37",
+    "iast": "kasmāc ca te na nameran mahātman garīyase brahmaṇopy ādikartre ananta deveśa jagannivāsa tvam akṣaraṃ sad asat tatparaṃ yat"
+  },
+  {
+    "id": "11.38",
+    "chapter": 11,
+    "verse": 38,
+    "gretil_id": "11.38",
+    "iast": "tvam ādidevaḥ puruṣaḥ purāṇas tvam asya viśvasya paraṃ nidhānam vettāsi vedyaṃ ca paraṃ ca dhāma tvayā tataṃ viśvam anantarūpa"
+  },
+  {
+    "id": "11.39",
+    "chapter": 11,
+    "verse": 39,
+    "gretil_id": "11.39",
+    "iast": "vāyur yamognir varuṇaḥ śaśāṅkaḥ prajāpatis tvaṃ prapitāmahaś ca namo namas testu sahastrakṛtvaḥ punaś ca bhūyopi namo namas te"
+  },
+  {
+    "id": "11.40",
+    "chapter": 11,
+    "verse": 40,
+    "gretil_id": "11.40",
+    "iast": "namaḥ purastād atha pṛṣṭhatas te namostu te sarvata eva sarva anantavīryāmitavikramas tvaṃ sarvaṃ samāpnoṣi tatosi sarvaḥ"
+  },
+  {
+    "id": "11.41",
+    "chapter": 11,
+    "verse": 41,
+    "gretil_id": "11.41",
+    "iast": "sakheti matvā prasabhaṃ yad uktaṃ he kṛṣṇa he yādava he sakheti ajānatā mahimānaṃ tavedaṃ mayā pramādāt praṇayena vāpi"
+  },
+  {
+    "id": "11.42",
+    "chapter": 11,
+    "verse": 42,
+    "gretil_id": "11.42",
+    "iast": "yac cāvahāsārtham asatkṛtosi vihāraśayyāsanabhojaneṣu ekothavāpy acyuta tatsamakṣaṃ tat kṣāmaye tvām aham aprameyam"
+  },
+  {
+    "id": "11.43",
+    "chapter": 11,
+    "verse": 43,
+    "gretil_id": "11.43",
+    "iast": "pitāsi lokasya carācarasya tvam asya pūjyaś ca gurur garīyān na tvatsamosty abhyadhikaḥ kutonyo lokatrayepy apratimaprabhāva"
+  },
+  {
+    "id": "11.44",
+    "chapter": 11,
+    "verse": 44,
+    "gretil_id": "11.44",
+    "iast": "tasmāt praṇamya praṇidhāya kāyaṃ prasādaye tvām aham īśam īḍyam piteva putrasya sakheva sakhyuḥ priyaḥ priyāyārhasi deva soḍhum"
+  },
+  {
+    "id": "11.45",
+    "chapter": 11,
+    "verse": 45,
+    "gretil_id": "11.45",
+    "iast": "adṛṣṭapūrvaṃ hṛṣitosmi dṛṣṭvā bhayena ca pravyathitaṃ mano me tad eva me darśaya deva rūpaṃ prasīda deveśa jagannivāsa"
+  },
+  {
+    "id": "11.46",
+    "chapter": 11,
+    "verse": 46,
+    "gretil_id": "11.46",
+    "iast": "kirīṭinaṃ gadinaṃ cakrahastaṃ icchāmi tvāṃ draṣṭum ahaṃ tathaiva tenaiva rūpeṇa caturbhujena sahastrabāho bhava viśvamūrte"
+  },
+  {
+    "id": "11.47",
+    "chapter": 11,
+    "verse": 47,
+    "gretil_id": "11.47",
+    "iast": "śrībhagavān uvāca mayā prasannena tavārjunedaṃ rūpaṃ paraṃ darśitam ātmayogāt tejomayaṃ viśvam anantam ādyaṃ yan me tvadanyena na dṛṣṭapūrvam"
+  },
+  {
+    "id": "11.48",
+    "chapter": 11,
+    "verse": 48,
+    "gretil_id": "11.48",
+    "iast": "na veda yajñādhyayanair na dānaiḥ na ca kriyābhir na tapobhir ugraiḥ evaṃrūpaḥ śakya ahaṃ nṛloke draṣṭuṃ tvadanyena kurupravīra"
+  },
+  {
+    "id": "11.49",
+    "chapter": 11,
+    "verse": 49,
+    "gretil_id": "11.49",
+    "iast": "mā te vyathā mā ca vimūḍhabhāvo dṛṣṭvā rūpaṃ ghoram īdṛṅ mamedam vyapetabhīḥ prītamanāḥ punas tvaṃ tad eva me rūpam idaṃ prapaśya"
+  },
+  {
+    "id": "11.50",
+    "chapter": 11,
+    "verse": 50,
+    "gretil_id": "11.50",
+    "iast": "sañjaya uvāca ity arjunaṃ vāsudevas tathoktvā svakaṃ rūpaṃ darśayām āsa bhūyaḥ āśvāsayām āsa ca bhītam enaṃ bhūtvā punaḥ saumyavapur mahātmā"
+  },
+  {
+    "id": "11.51",
+    "chapter": 11,
+    "verse": 51,
+    "gretil_id": "11.51",
+    "iast": "arjuna uvāca dṛṣṭvedaṃ mānuṣaṃ rūpaṃ tava saumyaṃ janārdana idānīm asmi saṃvṛttaḥ sacetāḥ prakṛtiṃ gataḥ"
+  },
+  {
+    "id": "11.52",
+    "chapter": 11,
+    "verse": 52,
+    "gretil_id": "11.52",
+    "iast": "śrībhagavān uvāca sudurdarśam idaṃ rūpaṃ dṛṣṭvān asi yan mama devā apy asya rūpasya nityaṃ darśanakāṅkṣiṇaḥ"
+  },
+  {
+    "id": "11.53",
+    "chapter": 11,
+    "verse": 53,
+    "gretil_id": "11.53",
+    "iast": "nāhaṃ vedair na tapasā na dānena na cejyayā śakya evaṃvidho draṣṭuṃ dṛṣṭavān asi māṃ yathā"
+  },
+  {
+    "id": "11.54",
+    "chapter": 11,
+    "verse": 54,
+    "gretil_id": "11.54",
+    "iast": "bhaktyā tv ananyayā śakya aham evaṃvidhorjuna jñātuṃ draṣṭuṃ ca tattvena praveṣṭuṃ ca paraṃtapa"
+  },
+  {
+    "id": "11.55",
+    "chapter": 11,
+    "verse": 55,
+    "gretil_id": "11.55",
+    "iast": "matkarmakṛn matparamo madbhaktaḥ saṅgavarjitaḥ nirvairaḥ sarvabhūteṣu yaḥ sa mām eti pāṇḍava"
+  },
+  {
+    "id": "12.1",
+    "chapter": 12,
+    "verse": 1,
+    "gretil_id": "12.1",
+    "iast": "XII. atha dvādaśodhyāyaḥ. (bhaktiyogaḥ) arjuna uvāca evaṃ satatayuktā ye bhaktās tvāṃ paryupāsate ye cāpy akṣaram avyaktaṃ teṣāṃ ke yogavittamāḥ"
+  },
+  {
+    "id": "12.2",
+    "chapter": 12,
+    "verse": 2,
+    "gretil_id": "12.2",
+    "iast": "śrībhagavān uvāca mayy āveśya mano ye māṃ nityayuktā upāsate śraddhayā parayopetāḥ te me yuktatamā matāḥ"
+  },
+  {
+    "id": "12.3",
+    "chapter": 12,
+    "verse": 3,
+    "gretil_id": "12.3",
+    "iast": "ye tv akṣaram anirdeśyaṃ avyaktaṃ paryupāsate sarvatragam acintyaṃ ca kūṭasthaṃ acalaṃ dhruvam"
+  },
+  {
+    "id": "12.4",
+    "chapter": 12,
+    "verse": 4,
+    "gretil_id": "12.4",
+    "iast": "saṃniyamyendriyagrāmaṃ sarvatra samabuddhayāḥ te prāpnuvanti mām eva sarvabhūtahite ratāḥ"
+  },
+  {
+    "id": "12.5",
+    "chapter": 12,
+    "verse": 5,
+    "gretil_id": "12.5",
+    "iast": "kleśodhikataras teṣāṃ avyaktāsaktacetasām avyaktā hi gatir duḥkhaṃ dehavadbhir avāpyate"
+  },
+  {
+    "id": "12.6",
+    "chapter": 12,
+    "verse": 6,
+    "gretil_id": "12.6",
+    "iast": "ye tu sarvāṇi karmāṇi mayi saṃnyasya matparaḥ ananyenaiva yogena māṃ dhyāyanta upāsate"
+  },
+  {
+    "id": "12.7",
+    "chapter": 12,
+    "verse": 7,
+    "gretil_id": "12.7",
+    "iast": "teṣāṃ ahaṃ samuddhartā mṛtyusaṃsārasāgarāt bhavāmi na cirāt pārtha mayy āveśitacetasām"
+  },
+  {
+    "id": "12.8",
+    "chapter": 12,
+    "verse": 8,
+    "gretil_id": "12.8",
+    "iast": "mayy eva mana ādhatsva mayi buddhiṃ niveśaya nivasiṣyasi mayy eva ata ūrdhvaṃ na saṃśayaḥ"
+  },
+  {
+    "id": "12.9",
+    "chapter": 12,
+    "verse": 9,
+    "gretil_id": "12.9",
+    "iast": "atha cittaṃ samādhātuṃ na śaknoṣi mayi sthiram abhyāsayogena tato mām ichāptuṃ dhanaṃjaya"
+  },
+  {
+    "id": "12.10",
+    "chapter": 12,
+    "verse": 10,
+    "gretil_id": "12.10",
+    "iast": "abhyāsepy asamarthosi matkarmaparamo bhava madartham api karmāṇi kurvan siddhim avāpsyasi"
+  },
+  {
+    "id": "12.11",
+    "chapter": 12,
+    "verse": 11,
+    "gretil_id": "12.11",
+    "iast": "athaitad apy aśaktosi kartuṃ madyogam āśritaḥ sarvakarmaphalatyāgaṃ tataḥ kuru yatātmavān"
+  },
+  {
+    "id": "12.12",
+    "chapter": 12,
+    "verse": 12,
+    "gretil_id": "12.12",
+    "iast": "śreyo hi jñānam abhyāsāj jñānād dhyānaṃ viśiṣyate dhyānāt karmaphalatyāgas tyāgāc chāntir anantaram"
+  },
+  {
+    "id": "12.13",
+    "chapter": 12,
+    "verse": 13,
+    "gretil_id": "12.13",
+    "iast": "adveṣṭā sarvabhūtānāṃ maitraḥ karuṇa eva ca nirmamo nirahaṃkāraḥ samaduḥkhasukhaḥ kṣamī"
+  },
+  {
+    "id": "12.14",
+    "chapter": 12,
+    "verse": 14,
+    "gretil_id": "12.14",
+    "iast": "saṃtuṣṭaḥ satataṃ yogī yatātmā dṛḍhaniścayaḥ mayy arpitamanobuddhir yo madbhaktaḥ sa me priyaḥ"
+  },
+  {
+    "id": "12.15",
+    "chapter": 12,
+    "verse": 15,
+    "gretil_id": "12.15",
+    "iast": "yasmān nodvijate loko lokān nodvijate ca yaḥ harṣāmarṣabhayodvegair mukto yaḥ sa ca me priyaḥ"
+  },
+  {
+    "id": "12.16",
+    "chapter": 12,
+    "verse": 16,
+    "gretil_id": "12.16",
+    "iast": "anapekṣaḥ śucir dakṣa udāsīno gatavyathaḥ sarvārambhaparityāgī yo madbhaktaḥ sa me priyaḥ"
+  },
+  {
+    "id": "12.17",
+    "chapter": 12,
+    "verse": 17,
+    "gretil_id": "12.17",
+    "iast": "yo na hṛṣyati na dveṣṭi na śocati na kāṅkṣati śubhāśubhaparityāgī bhaktimān yaḥ sa me priyaḥ"
+  },
+  {
+    "id": "12.18",
+    "chapter": 12,
+    "verse": 18,
+    "gretil_id": "12.18",
+    "iast": "samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ śītoṣṇasukhaduḥkheṣu samaḥ saṅgavivarjitaḥ"
+  },
+  {
+    "id": "12.19",
+    "chapter": 12,
+    "verse": 19,
+    "gretil_id": "12.19",
+    "iast": "tulyanindāstutir maunī saṃtuṣṭo yena kenacit aniketaḥ sthiramatir bhaktimān me priyo naraḥ"
+  },
+  {
+    "id": "12.20",
+    "chapter": 12,
+    "verse": 20,
+    "gretil_id": "12.20",
+    "iast": "ye tu dharmyāmṛtam idaṃ yathoktaṃ paryupāsate śraddadhānā matparamā bhaktās tetīva me priyāḥ"
+  },
+  {
+    "id": "13.1",
+    "chapter": 13,
+    "verse": 1,
+    "gretil_id": "13.2",
+    "iast": "śrībhagavān uvāca idaṃ śarīraṃ kaunteya kṣetram ity abhidhīyate etad yo vetti taṃ prāhuḥ kṣetrajña iti tadvidaḥ"
+  },
+  {
+    "id": "13.2",
+    "chapter": 13,
+    "verse": 2,
+    "gretil_id": "13.3",
+    "iast": "kṣetrajñaṃ cāpi māṃ viddhi sarvakṣetreṣu bhārata kṣetrakṣetrajñayor jñānaṃ yat taj jñānaṃ mataṃ mama"
+  },
+  {
+    "id": "13.3",
+    "chapter": 13,
+    "verse": 3,
+    "gretil_id": "13.4",
+    "iast": "tat kṣetraṃ yac ca yādṛk ca yadvikāri yataś ca yat sa ca yo yatprabhāvaś ca tat samāsena me śṛṇu"
+  },
+  {
+    "id": "13.4",
+    "chapter": 13,
+    "verse": 4,
+    "gretil_id": "13.5",
+    "iast": "ṛṣibhir bahudhā gītaṃ chandobhir vividhaiḥ pṛthak brahmasūtrapadaiś caiva hetumadbhir viniścitaiḥ"
+  },
+  {
+    "id": "13.5",
+    "chapter": 13,
+    "verse": 5,
+    "gretil_id": "13.6",
+    "iast": "mahābhūtāny ahaṃkāro buddhir avyaktam eva ca indriyāṇi daśaikaṃ ca pañca cendriyagocarāḥ"
+  },
+  {
+    "id": "13.6",
+    "chapter": 13,
+    "verse": 6,
+    "gretil_id": "13.7",
+    "iast": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṃghātaś cetanā dhṛtiḥ etat kṣetraṃ samāsena savikāram udāhṛtam"
+  },
+  {
+    "id": "13.7",
+    "chapter": 13,
+    "verse": 7,
+    "gretil_id": "13.8",
+    "iast": "amānitvam adambhitvam ahiṃsā kṣāntir ārjavam ācāryopāsanaṃ śaucaṃ sthairyam ātmavinigrahaḥ"
+  },
+  {
+    "id": "13.8",
+    "chapter": 13,
+    "verse": 8,
+    "gretil_id": "13.9",
+    "iast": "indriyārtheṣu vairāgyam anahaṃkāra eva ca janmamṛtyujarāvyādhiduḥkhadoṣānudarśanam"
+  },
+  {
+    "id": "13.9",
+    "chapter": 13,
+    "verse": 9,
+    "gretil_id": "13.10",
+    "iast": "asaktir anabhiṣvaṅgaḥ putradāragṛhādiṣu nityaṃ ca samacittatvam iṣṭāniṣṭopapattiṣu"
+  },
+  {
+    "id": "13.10",
+    "chapter": 13,
+    "verse": 10,
+    "gretil_id": "13.11",
+    "iast": "mayi cānanyayogena bhaktir avyabhicāriṇī viviktadeśasevitvam aratir janasaṃsadi"
+  },
+  {
+    "id": "13.11",
+    "chapter": 13,
+    "verse": 11,
+    "gretil_id": "13.12",
+    "iast": "adhyātmajñānanityatvaṃ tattvajñānārthadarśanam etaj jñānam iti proktam ajñānaṃ yad atonyathā"
+  },
+  {
+    "id": "13.12",
+    "chapter": 13,
+    "verse": 12,
+    "gretil_id": "13.13",
+    "iast": "jñeyaṃ yat tat pravakṣyāmi yaj jñātvāmṛtam aśnute anādimat paraṃ brahma na sat tan nāsad ucyate"
+  },
+  {
+    "id": "13.13",
+    "chapter": 13,
+    "verse": 13,
+    "gretil_id": "13.14",
+    "iast": "sarvataḥ pāṇipādaṃ tat sarvatokṣiśiromukham sarvataḥ śrutimal loke sarvam āvṛtya tiṣṭhati"
+  },
+  {
+    "id": "13.14",
+    "chapter": 13,
+    "verse": 14,
+    "gretil_id": "13.15",
+    "iast": "sarvendriyaguṇābhāsaṃ sarvendriyavivarjitam asaktaṃ sarvabhṛc caiva nirguṇaṃ guṇabhoktṛ ca"
+  },
+  {
+    "id": "13.15",
+    "chapter": 13,
+    "verse": 15,
+    "gretil_id": "13.16",
+    "iast": "bahir antaś ca bhūtānām acaraṃ caram eva ca sūkṣmatvāt tad avijñeyaṃ dūrasthaṃ cāntike ca tat"
+  },
+  {
+    "id": "13.16",
+    "chapter": 13,
+    "verse": 16,
+    "gretil_id": "13.17",
+    "iast": "avibhaktaṃ ca bhūteṣu vibhaktam iva ca sthitam bhūtabhartṛ ca taj jñeyaṃ grasiṣṇu prabhaviṣṇu ca"
+  },
+  {
+    "id": "13.17",
+    "chapter": 13,
+    "verse": 17,
+    "gretil_id": "13.18",
+    "iast": "jyotiṣām api taj jyotis tamasaḥ param ucyate jñānaṃ jñeyaṃ jñānagamyaṃ hṛdi sarvasya viṣṭhitam"
+  },
+  {
+    "id": "13.18",
+    "chapter": 13,
+    "verse": 18,
+    "gretil_id": "13.19",
+    "iast": "iti kṣetraṃ tathā jñānaṃ jñeyaṃ coktaṃ sanāsataḥ madbhakta etad vijñāya madbhāvāyopapadyate"
+  },
+  {
+    "id": "13.19",
+    "chapter": 13,
+    "verse": 19,
+    "gretil_id": "13.20",
+    "iast": "prakṛtiṃ puruṣaṃ caiva viddhy anādi ubhāv api vikārāñś ca guṇāṃś caiva viddhi prakṛtisaṃbhavān"
+  },
+  {
+    "id": "13.20",
+    "chapter": 13,
+    "verse": 20,
+    "gretil_id": "13.21",
+    "iast": "kārya kāraṇa kartṛtve hetuḥ prakṛtir ucyate puruṣaḥ sukhaduḥkhānāṃ bhoktṛtve hetur ucyate"
+  },
+  {
+    "id": "13.21",
+    "chapter": 13,
+    "verse": 21,
+    "gretil_id": "13.22",
+    "iast": "puruṣaḥ prakṛtistho hi bhuṅkte prakṛtijān guṇān kāraṇaṃ guṇasaṅgosya sadasadyonijanmasu"
+  },
+  {
+    "id": "13.22",
+    "chapter": 13,
+    "verse": 22,
+    "gretil_id": "13.23",
+    "iast": "upadraṣṭānumantā ca bhartā bhoktā maheśvaraḥ paramātmeti cāpyukto dehesmin puruṣaḥ paraḥ"
+  },
+  {
+    "id": "13.23",
+    "chapter": 13,
+    "verse": 23,
+    "gretil_id": "13.24",
+    "iast": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥ saha sarvathā vartamānopi na sa bhūyobhijāyate"
+  },
+  {
+    "id": "13.24",
+    "chapter": 13,
+    "verse": 24,
+    "gretil_id": "13.25",
+    "iast": "dhyānenātmani paśyanti kecid ātmānam ātmanā anye sāṃkhyena yogena karmayogena cāpare"
+  },
+  {
+    "id": "13.25",
+    "chapter": 13,
+    "verse": 25,
+    "gretil_id": "13.26",
+    "iast": "anye tv evam ajānantaḥ śrutvānyebhya upāsate tepi cātitaranty eva mṛtyuṃ śrutiparāyaṇāḥ"
+  },
+  {
+    "id": "13.26",
+    "chapter": 13,
+    "verse": 26,
+    "gretil_id": "13.27",
+    "iast": "yāvat saṃjāyate kiṃcit sattvaṃ sthāvarajaṅgamam kṣetrakṣetrajñasaṃyogāt tad viddhi bharatarṣabha"
+  },
+  {
+    "id": "13.27",
+    "chapter": 13,
+    "verse": 27,
+    "gretil_id": "13.28",
+    "iast": "samaṃ sarveṣu bhūteṣu tiṣṭhantaṃ parameśvaram vinaśyatsv avinaśyantaṃ yaḥ paśyati sa paśyati"
+  },
+  {
+    "id": "13.28",
+    "chapter": 13,
+    "verse": 28,
+    "gretil_id": "13.29",
+    "iast": "samaṃ paśyan hi sarvatra samavasthitam īśvaram na hinasty ātmanātmānaṃ tato yāti parāṃ gatim"
+  },
+  {
+    "id": "13.29",
+    "chapter": 13,
+    "verse": 29,
+    "gretil_id": "13.30",
+    "iast": "prakṛtyaiva ca karmāṇi kriyamāṇāni sarvaśaḥ yaḥ paśyati tathātmānam akartāraṃ sa paśyati"
+  },
+  {
+    "id": "13.30",
+    "chapter": 13,
+    "verse": 30,
+    "gretil_id": "13.31",
+    "iast": "yadā bhūtapṛthagbhāvam ekastham anupaśyati tata eva ca vistāraṃ brahma saṃpadyate tadā"
+  },
+  {
+    "id": "13.31",
+    "chapter": 13,
+    "verse": 31,
+    "gretil_id": "13.32",
+    "iast": "anāditvān nirguṇatvāt paramātmāyam avyayaḥ śarīrasthopi kaunteya na karoti na lipyate"
+  },
+  {
+    "id": "13.32",
+    "chapter": 13,
+    "verse": 32,
+    "gretil_id": "13.33",
+    "iast": "yathā sarvagataṃ saukṣmyād ākāśaṃ nopalipyate sarvatrāvasthito dehe tathātmā nopalipyate"
+  },
+  {
+    "id": "13.33",
+    "chapter": 13,
+    "verse": 33,
+    "gretil_id": "13.34",
+    "iast": "yathā prakāśayaty ekaḥ kṛtsnaṃ lokam imaṃ raviḥ kṣetraṃ kṣetrī tathā kṛtsnaṃ prakāśayati bhārata"
+  },
+  {
+    "id": "13.34",
+    "chapter": 13,
+    "verse": 34,
+    "gretil_id": "13.35",
+    "iast": "kṣetrakṣetrajñayor evam antaraṃ jñānacakṣuṣā bhūtaprakṛtimokṣaṃ ca ye vidur yānti te param"
+  },
+  {
+    "id": "14.1",
+    "chapter": 14,
+    "verse": 1,
+    "gretil_id": "14.1",
+    "iast": "XIV. atha caturdaśodhyāyaḥ. (guṇatrayavibhāgayogaḥ) śrībhagavān uvāca paraṃ bhūyaḥ pravakṣyāmi jñānānāṃ jñānam uttamam yaj jñātvā munayaḥ sarve parāṃ siddhim ito gatāḥ"
+  },
+  {
+    "id": "14.2",
+    "chapter": 14,
+    "verse": 2,
+    "gretil_id": "14.2",
+    "iast": "idaṃ jñānam upāśritya mama sādharmyam āgatāḥ sargepi nopajāyante pralaye na vyathanti ca"
+  },
+  {
+    "id": "14.3",
+    "chapter": 14,
+    "verse": 3,
+    "gretil_id": "14.3",
+    "iast": "mama yonir mahad brahma tasmin garbhaṃ dadhāmy aham saṃbhavaḥ sarvabhūtānāṃ tato bhavati bhārata"
+  },
+  {
+    "id": "14.4",
+    "chapter": 14,
+    "verse": 4,
+    "gretil_id": "14.4",
+    "iast": "sarvayoniṣu kaunteya mūrtayaḥ saṃbhavanti yāḥ tāsāṃ brahma mahad yonir ahaṃ bījapradaḥ pitā"
+  },
+  {
+    "id": "14.5",
+    "chapter": 14,
+    "verse": 5,
+    "gretil_id": "14.5",
+    "iast": "sattvaṃ rajas tama iti guṇāḥ prakṛtisambhavāḥ nibadhnanti mahābāho dehe dehinam avyayam"
+  },
+  {
+    "id": "14.6",
+    "chapter": 14,
+    "verse": 6,
+    "gretil_id": "14.6",
+    "iast": "tatra sattvaṃ nirmalatvāt prakāśakam anāmayam sukhasaṅgena badhnāti jñānasaṅgena cānagha"
+  },
+  {
+    "id": "14.7",
+    "chapter": 14,
+    "verse": 7,
+    "gretil_id": "14.7",
+    "iast": "rajo rāgātmakaṃ viddhi tṛṣṇāsaṅgasamudbhavam tan nibadhnāti kaunteya karmasaṅgena dehinam"
+  },
+  {
+    "id": "14.8",
+    "chapter": 14,
+    "verse": 8,
+    "gretil_id": "14.8",
+    "iast": "tamas tv ajñānajaṃ viddhi mohanaṃ sarvadehinām pramādālasyanidrābhis tan nibadhnāti bhārata"
+  },
+  {
+    "id": "14.9",
+    "chapter": 14,
+    "verse": 9,
+    "gretil_id": "14.9",
+    "iast": "sattvaṃ sukhe saṃjayati rajaḥ karmaṇi bhārata jñānam āvṛtya tu tamaḥ pramāde saṃjayaty uta"
+  },
+  {
+    "id": "14.10",
+    "chapter": 14,
+    "verse": 10,
+    "gretil_id": "14.10",
+    "iast": "rajas tamaś cābhibhūya sattvaṃ bhavati bhārata rajaḥ sattvaṃ tamaś caiva tamaḥ sattvaṃ rajas tathā"
+  },
+  {
+    "id": "14.11",
+    "chapter": 14,
+    "verse": 11,
+    "gretil_id": "14.11",
+    "iast": "sarvadvāreṣu dehesmin prakāśa upajāyate jñānaṃ yadā tadā vidyād vivṛddhaṃ sattvam ity uta"
+  },
+  {
+    "id": "14.12",
+    "chapter": 14,
+    "verse": 12,
+    "gretil_id": "14.12",
+    "iast": "lobhaḥ pravṛttir ārambhaḥ karmaṇām aśamaḥ spṛhā rajasy etāni jāyante vivṛddhe bharatarṣabha"
+  },
+  {
+    "id": "14.13",
+    "chapter": 14,
+    "verse": 13,
+    "gretil_id": "14.13",
+    "iast": "aprakāśopravṛttiś ca pramādo moha eva ca tamasy etāni jāyante vivṛddhe kurunandana"
+  },
+  {
+    "id": "14.14",
+    "chapter": 14,
+    "verse": 14,
+    "gretil_id": "14.14",
+    "iast": "yadā sattve pravṛddhe tu pralayaṃ yāti dehabhṛt tadottamavidāṃ lokān amalān pratipadyate"
+  },
+  {
+    "id": "14.15",
+    "chapter": 14,
+    "verse": 15,
+    "gretil_id": "14.15",
+    "iast": "rajasi pralayaṃ gatvā karmasaṅgiṣu jāyate tathā pralīnas tamasi mūḍhayoniṣu jāyate"
+  },
+  {
+    "id": "14.16",
+    "chapter": 14,
+    "verse": 16,
+    "gretil_id": "14.16",
+    "iast": "karmaṇaḥ sukṛtasyāhuḥ sāttvikaṃ nirmalaṃ phalam rajasas tu phalaṃ duḥkham ajñānaṃ tamasaḥ phalam"
+  },
+  {
+    "id": "14.17",
+    "chapter": 14,
+    "verse": 17,
+    "gretil_id": "14.17",
+    "iast": "sattvāt saṃjāyate jñānaṃ rajaso lobha eva ca pramādamohau tamaso bhavatojñānam eva ca"
+  },
+  {
+    "id": "14.18",
+    "chapter": 14,
+    "verse": 18,
+    "gretil_id": "14.18",
+    "iast": "ūrdhvaṃ gacchanti sattvasthā madhye tiṣṭhanti rājasāḥ jaghanyaguṇavṛttisthā adho gacchhanti tāmasāḥ"
+  },
+  {
+    "id": "14.19",
+    "chapter": 14,
+    "verse": 19,
+    "gretil_id": "14.19",
+    "iast": "nānyaṃ guṇebhyaḥ kartāraṃ yadā draṣṭānupaśyati guṇebhyaś ca paraṃ vetti madbhāvaṃ sodhigacchhati"
+  },
+  {
+    "id": "14.20",
+    "chapter": 14,
+    "verse": 20,
+    "gretil_id": "14.20",
+    "iast": "guṇān etān atītya trīn dehī dehasamudbhavān janmamṛtyujarāduḥkhair vimuktomṛtam aśnute"
+  },
+  {
+    "id": "14.21",
+    "chapter": 14,
+    "verse": 21,
+    "gretil_id": "14.21",
+    "iast": "arjuna uvāca kair liṅgais trīn guṇān etān atīto bhavati prabho kimācāraḥ kathaṃ caitāṃs trīn guṇān ativartate"
+  },
+  {
+    "id": "14.22",
+    "chapter": 14,
+    "verse": 22,
+    "gretil_id": "14.22",
+    "iast": "śrībhagavān uvāca prakāśaṃ ca pravṛttiṃ ca moham eva ca pāṇḍava ta dveṣṭi saṃpravṛttāni na nivṛttāni kāṅkṣati"
+  },
+  {
+    "id": "14.23",
+    "chapter": 14,
+    "verse": 23,
+    "gretil_id": "14.23",
+    "iast": "udāsīnavad āsīno guṇair yo na vicālyate guṇā vartanta ity eva yovatiṣṭhati neṅgate"
+  },
+  {
+    "id": "14.24",
+    "chapter": 14,
+    "verse": 24,
+    "gretil_id": "14.24",
+    "iast": "samaduḥkhasukhaḥ svasthaḥ samaloṣṭāśmakāñcanaḥ tulyapriyāpriyo dhīras tulyanindātmasaṃstutiḥ"
+  },
+  {
+    "id": "14.25",
+    "chapter": 14,
+    "verse": 25,
+    "gretil_id": "14.25",
+    "iast": "mānāpamānayos tulyas tulyo mitrāripakṣayoḥ sarvārambhaparityāgī guṇātītaḥ sa ucyate"
+  },
+  {
+    "id": "14.26",
+    "chapter": 14,
+    "verse": 26,
+    "gretil_id": "14.26",
+    "iast": "māṃ ca yovyabhicāreṇa bhaktiyogena sevate sa guṇān samatītyaitān brahmabhūyāya kalpate"
+  },
+  {
+    "id": "14.27",
+    "chapter": 14,
+    "verse": 27,
+    "gretil_id": "14.27",
+    "iast": "brahmaṇo hi pratiṣṭhāham amṛtasyāvyayasya ca śāśvatasya ca dharmasya sukhasyaikāntikasya ca"
+  },
+  {
+    "id": "15.1",
+    "chapter": 15,
+    "verse": 1,
+    "gretil_id": "15.1",
+    "iast": "XV. atha pañcadaśodhyāyaḥ. (puruṣottamayogaḥ) śrībhagavān uvāca ūrdhvamūlam adhaḥśākham aśvatthaṃ prāhur avyam chandāṃsi yasya parṇāni yas taṃ veda sa vedavit"
+  },
+  {
+    "id": "15.2",
+    "chapter": 15,
+    "verse": 2,
+    "gretil_id": "15.2",
+    "iast": "adhaś cordhvaṃ prasṛtāstasya śākhā guṇapravṛddhā viṣayapravālāḥ adhaś ca mūlāny anusaṃtatāni karmānubandhīni manuṣyaloke"
+  },
+  {
+    "id": "15.3",
+    "chapter": 15,
+    "verse": 3,
+    "gretil_id": "15.3",
+    "iast": "na rūpam asyeha tathopalabhyate nānto na cādir na ca saṃpratiṣṭhā aśvattham enaṃ suvirūḍhamūlaṃ asaṅgaśastreṇa dṛḍhena chittvā"
+  },
+  {
+    "id": "15.4",
+    "chapter": 15,
+    "verse": 4,
+    "gretil_id": "15.4",
+    "iast": "tataḥ padaṃ tatparimārgitavyaṃ yasmin gatā na nivartanti bhūyaḥ tameva cādyaṃ puruṣaṃ prapadye yataḥ pravṛttiḥ prasṛtā purāṇī"
+  },
+  {
+    "id": "15.5",
+    "chapter": 15,
+    "verse": 5,
+    "gretil_id": "15.5",
+    "iast": "nirmānamohā jitasaṅgadoṣā adhyātmanityā vinivṛttakāmāḥ dvandvair vimuktāḥ sukhaduḥkhasaṃjñaiḥ gacchhanty amūḍhāḥ padam avyayaṃ tat"
+  },
+  {
+    "id": "15.6",
+    "chapter": 15,
+    "verse": 6,
+    "gretil_id": "15.6",
+    "iast": "na tad bhāsayate sūryo na śaśāṅko na pāvakaḥ yad gatvā na nivartante tad dhāma paramaṃ mama"
+  },
+  {
+    "id": "15.7",
+    "chapter": 15,
+    "verse": 7,
+    "gretil_id": "15.7",
+    "iast": "mamaivāṃśo jīvaloke jīvabhūtaḥ sanātanaḥ manaḥṣaṣṭhānīndriyāṇi prakṛtisthāni karṣati"
+  },
+  {
+    "id": "15.8",
+    "chapter": 15,
+    "verse": 8,
+    "gretil_id": "15.8",
+    "iast": "śarīraṃ yad avāpnoti yac cāpy utkrāmatīśvaraḥ gṛhitvaitāni saṃyāti vāyur gandhān ivāśayāt"
+  },
+  {
+    "id": "15.9",
+    "chapter": 15,
+    "verse": 9,
+    "gretil_id": "15.9",
+    "iast": "śrotraṃ cakṣuḥ sparśanaṃ ca rasanaṃ ghrāṇam eva ca adhiṣṭhāya manaś cāyaṃ viṣayān upasevate"
+  },
+  {
+    "id": "15.10",
+    "chapter": 15,
+    "verse": 10,
+    "gretil_id": "15.10",
+    "iast": "utkrāmantaṃ sthitaṃ vāpi bhuñjānaṃ vā guṇānvitam vimūḍhā nānupaśyanti paśyanti jñānacakṣuṣaḥ"
+  },
+  {
+    "id": "15.11",
+    "chapter": 15,
+    "verse": 11,
+    "gretil_id": "15.11",
+    "iast": "yatanto yoginaś cainaṃ paśyanty ātmany avasthitam yatantopy akṛtātmāno nainaṃ paśyanty acetasaḥ"
+  },
+  {
+    "id": "15.12",
+    "chapter": 15,
+    "verse": 12,
+    "gretil_id": "15.12",
+    "iast": "yad ādityagataṃ tejo jagad bhāsayatekhilam yac candramasi yac cāgnau tat tejo viddhi māmakam"
+  },
+  {
+    "id": "15.13",
+    "chapter": 15,
+    "verse": 13,
+    "gretil_id": "15.13",
+    "iast": "gām āviśya ca bhūtāni dhārayāmy aham ojasā puṣṇāmi cauṣadhīḥ sarvāḥ somo bhūtvā rasātmakaḥ"
+  },
+  {
+    "id": "15.14",
+    "chapter": 15,
+    "verse": 14,
+    "gretil_id": "15.14",
+    "iast": "ahaṃ vaiśvānaro bhūtvā prāṇināṃ deham āśritaḥ prāṇāpānasamāyuktaḥ pacāmy annaṃ caturvidham"
+  },
+  {
+    "id": "15.15",
+    "chapter": 15,
+    "verse": 15,
+    "gretil_id": "15.15",
+    "iast": "sarvasya cāhaṃ hṛdi saṃniviṣṭo mattaḥ smṛtir jñānam apohanaṃ ca vedaiś ca sarvair aham eva vedyo vedāntakṛd vedavid eva cāham"
+  },
+  {
+    "id": "15.16",
+    "chapter": 15,
+    "verse": 16,
+    "gretil_id": "15.16",
+    "iast": "dvāv imau puruṣau loke kṣaraś cākṣara eva ca kṣaraḥ sarvāṇi bhūtāni kūṭasthokṣara ucyate"
+  },
+  {
+    "id": "15.17",
+    "chapter": 15,
+    "verse": 17,
+    "gretil_id": "15.17",
+    "iast": "uttamaḥ puruṣas tv anyaḥ paramātmety udāhṛtaḥ yo lokatrayam āviśya bibharty avyaya īśvaraḥ"
+  },
+  {
+    "id": "15.18",
+    "chapter": 15,
+    "verse": 18,
+    "gretil_id": "15.18",
+    "iast": "yasmāt kṣaram atītoham akṣarād api cottamaḥ atosmi loke vede ca prathitaḥ puruṣottamaḥ"
+  },
+  {
+    "id": "15.19",
+    "chapter": 15,
+    "verse": 19,
+    "gretil_id": "15.19",
+    "iast": "yo mām evam asaṃmūḍho jānāti puruṣottamam sa sarvavid bhajati māṃ sarvabhāvena bhārata"
+  },
+  {
+    "id": "15.20",
+    "chapter": 15,
+    "verse": 20,
+    "gretil_id": "15.20",
+    "iast": "iti guhyatamaṃ śāstram idam uktaṃ mayānagha etat buddhvā buddhimān syāt kṛtakṛtyaś ca bhārata"
+  },
+  {
+    "id": "16.1",
+    "chapter": 16,
+    "verse": 1,
+    "gretil_id": "16.1",
+    "iast": "XVI. atha ṣoḍaśodhyāyaḥ. (daivāsurasaṃpadvibhāgayogaḥ) śrībhagavān uvāca abhayaṃ sattvasaṃśuddhir jñānayogavyavasthitiḥ dānaṃ damaś ca yajñaś ca svādhyāyas tapa ārjavam"
+  },
+  {
+    "id": "16.2",
+    "chapter": 16,
+    "verse": 2,
+    "gretil_id": "16.2",
+    "iast": "ahiṃsā satyam akrodhas tyāgaḥ śāntir apaiśunam dayā bhūteṣv aloluptvaṃ mārdavaṃ hrīr acāpalam"
+  },
+  {
+    "id": "16.3",
+    "chapter": 16,
+    "verse": 3,
+    "gretil_id": "16.3",
+    "iast": "tejaḥ kṣamā dhṛtiḥ śaucam adroho nātimānitā bhavanti saṃpadaṃ daivīm abhijātasya bhārata"
+  },
+  {
+    "id": "16.4",
+    "chapter": 16,
+    "verse": 4,
+    "gretil_id": "16.4",
+    "iast": "dambho darpobhimānaś ca krodhaḥ pāruṣyam eva ca ajñānaṃ cābhijātasya pārtha saṃpadam āsurīm"
+  },
+  {
+    "id": "16.5",
+    "chapter": 16,
+    "verse": 5,
+    "gretil_id": "16.5",
+    "iast": "daivī saṃpad vimokṣāya nibandhāyāsurī matā mā śucaḥ saṃpadaṃ daivīm abhijātosi pāṇḍava"
+  },
+  {
+    "id": "16.6",
+    "chapter": 16,
+    "verse": 6,
+    "gretil_id": "16.6",
+    "iast": "dvau bhūtasargau lokesmin daiva āsura eva ca daivo vistaraśaḥ prokta āsuraṃ pārtha me śṛṇu"
+  },
+  {
+    "id": "16.7",
+    "chapter": 16,
+    "verse": 7,
+    "gretil_id": "16.7",
+    "iast": "pravṛttiṃ ca nivṛttiṃ ca janā na vidur āsurāḥ na śaucaṃ nāpi cācāro na satyaṃ teṣu vidyate"
+  },
+  {
+    "id": "16.8",
+    "chapter": 16,
+    "verse": 8,
+    "gretil_id": "16.8",
+    "iast": "asatyam apratiṣṭhaṃ te jagad āhur anīśvaram aparasparasaṃbhūtaṃ kim anyat kāmahaitukam"
+  },
+  {
+    "id": "16.9",
+    "chapter": 16,
+    "verse": 9,
+    "gretil_id": "16.9",
+    "iast": "etāṃ dṛṣṭim avaṣṭabhya naṣṭātmānolpabuddhayaḥ prabhavanty ugrakarmāṇaḥ kṣayāya jagatohitāḥ"
+  },
+  {
+    "id": "16.10",
+    "chapter": 16,
+    "verse": 10,
+    "gretil_id": "16.10",
+    "iast": "kāmam āśritya duṣpūraṃ dambhamānamadānvitāḥ mohād gṛhītvāsadgrāhān pravartanteśucivratāḥ"
+  },
+  {
+    "id": "16.11",
+    "chapter": 16,
+    "verse": 11,
+    "gretil_id": "16.11",
+    "iast": "cintām aparimeyāṃ ca pralayāntām upāśritāḥ kāmopabhogaparamā etāvad iti niścitāḥ"
+  },
+  {
+    "id": "16.12",
+    "chapter": 16,
+    "verse": 12,
+    "gretil_id": "16.12",
+    "iast": "āśāpāśaśatair baddhāḥ kāmakrodhaparāyaṇāḥ īhante kāmabhogārtham anyāyenārthasaṃcayān"
+  },
+  {
+    "id": "16.13",
+    "chapter": 16,
+    "verse": 13,
+    "gretil_id": "16.13",
+    "iast": "idam adya mayā labdham imaṃ prāpsye manoratham idam astīdam api me bhaviṣyati punar dhanam"
+  },
+  {
+    "id": "16.14",
+    "chapter": 16,
+    "verse": 14,
+    "gretil_id": "16.14",
+    "iast": "asau mayā hataḥ śatrur haniṣye cāparān api īśvaro.aham ahaṃ bhogī siddhohaṃ balavān sukhī"
+  },
+  {
+    "id": "16.15",
+    "chapter": 16,
+    "verse": 15,
+    "gretil_id": "16.15",
+    "iast": "āḍhyobhijanavān asmi konyosti sadṛśo mayā yakṣye dāsyāmi modiṣya ity ajñānavimohitāḥ"
+  },
+  {
+    "id": "16.16",
+    "chapter": 16,
+    "verse": 16,
+    "gretil_id": "16.16",
+    "iast": "anekacittavibhrāntā mohajālasamāvṛtāḥ prasaktāḥ kāmabhogeṣu patanti narakeśucau"
+  },
+  {
+    "id": "16.17",
+    "chapter": 16,
+    "verse": 17,
+    "gretil_id": "16.17",
+    "iast": "ātmasaṃbhāvitāḥ stabdhā dhanamānamadānvitāḥ yajante nāmayajñais te dambhenāvidhipūrvakam"
+  },
+  {
+    "id": "16.18",
+    "chapter": 16,
+    "verse": 18,
+    "gretil_id": "16.18",
+    "iast": "ahaṃkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ ca saṃśritāḥ mām ātmaparadeheṣu pradviṣantobhyasūyakāḥ"
+  },
+  {
+    "id": "16.19",
+    "chapter": 16,
+    "verse": 19,
+    "gretil_id": "16.19",
+    "iast": "tān ahaṃ dviṣataḥ krurān saṃsāreṣu narādhamān kṣipāmy ajasram aśubhān āsurīṣv eva yoniṣu"
+  },
+  {
+    "id": "16.20",
+    "chapter": 16,
+    "verse": 20,
+    "gretil_id": "16.20",
+    "iast": "āsurīṃ yonim āpannā mūḍhā janmanijanmani mām aprāpyaiva kaunteya tato yānty adhamāṃ gatim"
+  },
+  {
+    "id": "16.21",
+    "chapter": 16,
+    "verse": 21,
+    "gretil_id": "16.21",
+    "iast": "trividhaṃ narakasyedaṃ dvāraṃ nāśanam ātmanaḥ kāmaḥ krodhas tathā lobhas tasmād etat trayaṃ tyajet"
+  },
+  {
+    "id": "16.22",
+    "chapter": 16,
+    "verse": 22,
+    "gretil_id": "16.22",
+    "iast": "etair vimuktaḥ kaunteya tamodvārais tribhir naraḥ ācaraty ātmanaḥ śreyas tato yāti parāṃ gatim"
+  },
+  {
+    "id": "16.23",
+    "chapter": 16,
+    "verse": 23,
+    "gretil_id": "16.23",
+    "iast": "yaḥ śāstravidhim utsṛjya vartate kāmakārataḥ na sa siddhim avāpnoti na sukhaṃ na parāṃ gatim"
+  },
+  {
+    "id": "16.24",
+    "chapter": 16,
+    "verse": 24,
+    "gretil_id": "16.24",
+    "iast": "tasmāc chāstraṃ pramāṇaṃ te kāryākāryavyavasthitau jñātvā śāstravidhānoktaṃ karma kartum ihārhasi"
+  },
+  {
+    "id": "17.1",
+    "chapter": 17,
+    "verse": 1,
+    "gretil_id": "17.1",
+    "iast": "XVII. atha saptadaśodhyāyaḥ. (śraddhātrayavibhāgayogaḥ) arjuna uvāca ye śāstravidhim utsṛjya yajante śraddhayānvitāḥ teṣāṃ niṣṭhā tu kā kṛṣṇa sattvam āho rajas tamaḥ"
+  },
+  {
+    "id": "17.2",
+    "chapter": 17,
+    "verse": 2,
+    "gretil_id": "17.2",
+    "iast": "śrībhagavān uvāca trividhā bhavati śraddhā dehināṃ sā svabhāvajā sāttvikī rājasī caiva tāmasī ceti tāṃ śṛṇu"
+  },
+  {
+    "id": "17.3",
+    "chapter": 17,
+    "verse": 3,
+    "gretil_id": "17.3",
+    "iast": "sattvānurūpā sarvasya śraddhā bhavati bhārata śraddhāmayoyaṃ puruṣo yo yacchraddhaḥ sa eva saḥ"
+  },
+  {
+    "id": "17.4",
+    "chapter": 17,
+    "verse": 4,
+    "gretil_id": "17.4",
+    "iast": "yajante sāttvikā devān yakṣarakṣāṃsi rājasāḥ pretān bhūtagaṇāñś cānye yajante tāmasā janāḥ"
+  },
+  {
+    "id": "17.5",
+    "chapter": 17,
+    "verse": 5,
+    "gretil_id": "17.5",
+    "iast": "aśāstravihitaṃ ghoraṃ tapyante ye tapo janāḥ dambhāhaṃkārasaṃyuktāḥ kāmarāgabalānvitāḥ"
+  },
+  {
+    "id": "17.6",
+    "chapter": 17,
+    "verse": 6,
+    "gretil_id": "17.6",
+    "iast": "karṣayantaḥ śarīrasthaṃ bhūtagrāmam acetasaḥ māṃ caivāntaḥśarīrasthaṃ tān viddhy āsuraniścayān"
+  },
+  {
+    "id": "17.7",
+    "chapter": 17,
+    "verse": 7,
+    "gretil_id": "17.7",
+    "iast": "āhāras tv api sarvasya trividho bhavati priyaḥ yajñas tapas tathā dānaṃ teṣāṃ bhedam imaṃ śṛṇu"
+  },
+  {
+    "id": "17.8",
+    "chapter": 17,
+    "verse": 8,
+    "gretil_id": "17.8",
+    "iast": "āyuḥsattvabalārogyasukhaprītivivardhanāḥ rasyāḥ snigdhāḥ sthirā hṛdyā āhārāḥ sāttvikapriyāḥ"
+  },
+  {
+    "id": "17.9",
+    "chapter": 17,
+    "verse": 9,
+    "gretil_id": "17.9",
+    "iast": "kaṭvamlalavaṇātyuṣṇatīkṣṇarūkṣavidāhinaḥ āhārā rājasasyeṣṭā duḥkhaśokāmayapradāḥ"
+  },
+  {
+    "id": "17.10",
+    "chapter": 17,
+    "verse": 10,
+    "gretil_id": "17.10",
+    "iast": "yātayāmaṃ gatarasaṃ pūti paryuṣitaṃ ca yat ucchiṣṭam api cāmedhyaṃ bhojanaṃ tāmasapriyam"
+  },
+  {
+    "id": "17.11",
+    "chapter": 17,
+    "verse": 11,
+    "gretil_id": "17.11",
+    "iast": "aphalāṅkṣibhir yajño vidhidṛṣṭo ya ijyate yaṣṭavyam eveti manaḥ samādhāya sa sāttvikaḥ"
+  },
+  {
+    "id": "17.12",
+    "chapter": 17,
+    "verse": 12,
+    "gretil_id": "17.12",
+    "iast": "abhisaṃdhāya tu phalaṃ dambhārtham api caiva yat ijyate bharataśreṣṭha taṃ yajñaṃ viddhi rājasam"
+  },
+  {
+    "id": "17.13",
+    "chapter": 17,
+    "verse": 13,
+    "gretil_id": "17.13",
+    "iast": "vidhihīnam asṛṣṭānnaṃ mantrahīnam adakṣiṇam śraddhāvirahitaṃ yajñaṃ tāmasaṃ paricakṣate"
+  },
+  {
+    "id": "17.14",
+    "chapter": 17,
+    "verse": 14,
+    "gretil_id": "17.14",
+    "iast": "devadvijaguruprājñapūjanaṃ śaucam ārjavam brahmacaryam ahiṃsā ca śārīraṃ tapa ucyate"
+  },
+  {
+    "id": "17.15",
+    "chapter": 17,
+    "verse": 15,
+    "gretil_id": "17.15",
+    "iast": "anudvegakaraṃ vākyaṃ satyaṃ priyahitaṃ ca yat svādhyāyābhyasanaṃ caiva vāṅmayaṃ tapa ucyate"
+  },
+  {
+    "id": "17.16",
+    "chapter": 17,
+    "verse": 16,
+    "gretil_id": "17.16",
+    "iast": "manaḥprasādaḥ saumyatvaṃ maunam ātmavinigrahaḥ bhāvasaṃśuddhir ity etat tapo mānasam ucyate"
+  },
+  {
+    "id": "17.17",
+    "chapter": 17,
+    "verse": 17,
+    "gretil_id": "17.17",
+    "iast": "śraddhayā parayā taptaṃ tapas tat trividhaṃ naraiḥ aphalākāṅkṣibhir yuktaiḥ sāttvikaṃ paricakṣate"
+  },
+  {
+    "id": "17.18",
+    "chapter": 17,
+    "verse": 18,
+    "gretil_id": "17.18",
+    "iast": "satkāramānapūjārthaṃ tapo dambhena caiva yat kriyate tad iha proktaṃ rājasaṃ calam adhruvam"
+  },
+  {
+    "id": "17.19",
+    "chapter": 17,
+    "verse": 19,
+    "gretil_id": "17.19",
+    "iast": "mūḍhagrāheṇātmano yat pīḍayā kriyate tapaḥ parasyotsādanārthaṃ vā tat tāmasam udāhṛtam"
+  },
+  {
+    "id": "17.20",
+    "chapter": 17,
+    "verse": 20,
+    "gretil_id": "17.20",
+    "iast": "dātavyam iti yad dānaṃ dīyatenupakāriṇe deśe kāle ca pātre ca tad dānaṃ sāttvikaṃ smṛtam"
+  },
+  {
+    "id": "17.21",
+    "chapter": 17,
+    "verse": 21,
+    "gretil_id": "17.21",
+    "iast": "yat tu prattyupakārārthaṃ phalam uddiśya vā punaḥ dīyate ca parikliṣṭaṃ tad dānaṃ rājasaṃ smṛtam"
+  },
+  {
+    "id": "17.22",
+    "chapter": 17,
+    "verse": 22,
+    "gretil_id": "17.22",
+    "iast": "adeśakāle yad dānam apātrebhyaś ca dīyate asatkṛtam avajñātaṃ tat tāmasam udāhṛtam"
+  },
+  {
+    "id": "17.23",
+    "chapter": 17,
+    "verse": 23,
+    "gretil_id": "17.23",
+    "iast": "oṃ tat sad iti nirdeśo brahmaṇas trividhaḥ smṛtaḥ brāhmaṇās tena vedāś ca yajñāś ca vihitāḥ purā"
+  },
+  {
+    "id": "17.24",
+    "chapter": 17,
+    "verse": 24,
+    "gretil_id": "17.24",
+    "iast": "tasmād om ity udāhṛtya yajñadānatapaḥkriyāḥ pravartante vidhānoktāḥ satataṃ brahmavādinām"
+  },
+  {
+    "id": "17.25",
+    "chapter": 17,
+    "verse": 25,
+    "gretil_id": "17.25",
+    "iast": "tad ity anabhisaṃdhāya phalaṃ yajñatapaḥkriyāḥ dānakriyāś ca vividhāḥ kriyante mokṣakāṅkṣibhiḥ"
+  },
+  {
+    "id": "17.26",
+    "chapter": 17,
+    "verse": 26,
+    "gretil_id": "17.26",
+    "iast": "sadbhāve sādhubhāve ca sad ity etat prayujyate praśaste karmaṇi tathā sacchabdaḥ pārtha yujyate"
+  },
+  {
+    "id": "17.27",
+    "chapter": 17,
+    "verse": 27,
+    "gretil_id": "17.27",
+    "iast": "yajñe tapasi dāne ca sthitiḥ sad iti cocyate karma caiva tadarthīyaṃ sad ity evābhidhīyate"
+  },
+  {
+    "id": "17.28",
+    "chapter": 17,
+    "verse": 28,
+    "gretil_id": "17.28",
+    "iast": "aśraddhayā hutaṃ dattaṃ tapas taptaṃ kṛtaṃ ca yat asad ity ucyate pārtha na ca tat prepya no iha"
+  },
+  {
+    "id": "18.1",
+    "chapter": 18,
+    "verse": 1,
+    "gretil_id": "18.1",
+    "iast": "XVIII. athāṣṭādaśodhyāyaḥ. (mokṣasaṃnyāsayogaḥ) arjuna uvāca saṃnyāsasya mahābāho tattvam icchāmi veditum tyāgasya ca hṛṣīkeśa pṛthak keśiniṣūdana"
+  },
+  {
+    "id": "18.2",
+    "chapter": 18,
+    "verse": 2,
+    "gretil_id": "18.2",
+    "iast": "śrībhagavān uvāca kāmyānāṃ karmaṇāṃ nyāsaṃ saṃnyāsaṃ kavayo viduḥ sarvakarmaphalatyāgaṃ prāhus tyāgaṃ vicakṣaṇāḥ"
+  },
+  {
+    "id": "18.3",
+    "chapter": 18,
+    "verse": 3,
+    "gretil_id": "18.3",
+    "iast": "tyājyaṃ doṣavad ity eke karma prāhur manīṣiṇaḥ yajñadānatapaḥkarma na tyājyam iti cāpare"
+  },
+  {
+    "id": "18.4",
+    "chapter": 18,
+    "verse": 4,
+    "gretil_id": "18.4",
+    "iast": "niścayaṃ śṛṇu me tatra tyāge bharatasattama tyāgo hi puruṣavyāghra trividhaḥ saṃprakīrtitaḥ"
+  },
+  {
+    "id": "18.5",
+    "chapter": 18,
+    "verse": 5,
+    "gretil_id": "18.5",
+    "iast": "yajñadānatapaḥkarma na tyājyaṃ kāryam eva tat yajño dānaṃ tapaś caiva pāvanāni manīṣiṇām"
+  },
+  {
+    "id": "18.6",
+    "chapter": 18,
+    "verse": 6,
+    "gretil_id": "18.6",
+    "iast": "etāny api tu karmāṇi saṅgaṃ tyaktvā phalāni ca kartavyānīti me pārtha niścitaṃ matam uttamam"
+  },
+  {
+    "id": "18.7",
+    "chapter": 18,
+    "verse": 7,
+    "gretil_id": "18.7",
+    "iast": "niyatasya tu saṃnyāsaḥ karmaṇo nopapadyate mohāt tasya parityāgas tāmasaḥ parikīrtitaḥ"
+  },
+  {
+    "id": "18.8",
+    "chapter": 18,
+    "verse": 8,
+    "gretil_id": "18.8",
+    "iast": "duḥkham ity eva yat karma kāyakleśabhayāt tyajet sa kṛtvā rājasaṃ tyāgaṃ naiva tyāgaphalaṃ labhet"
+  },
+  {
+    "id": "18.9",
+    "chapter": 18,
+    "verse": 9,
+    "gretil_id": "18.9",
+    "iast": "kāryam ity eva yat karma niyataṃ kriyaterjuna saṅgaṃ tyaktvā phalaṃ caiva sa tyāgaḥ sāttviko mataḥ"
+  },
+  {
+    "id": "18.10",
+    "chapter": 18,
+    "verse": 10,
+    "gretil_id": "18.10",
+    "iast": "na dveṣṭy akuśalaṃ karma kuśale nānuṣajjate tyāgī sattvasamāviṣṭo medhāvī chinnasaṃśayaḥ"
+  },
+  {
+    "id": "18.11",
+    "chapter": 18,
+    "verse": 11,
+    "gretil_id": "18.11",
+    "iast": "na hi dehabhṛtā śakyaṃ tyaktuṃ karmāṇy aśeṣataḥ yas tu karmaphalatyāgī sa tyāgīty abhidhīyate"
+  },
+  {
+    "id": "18.12",
+    "chapter": 18,
+    "verse": 12,
+    "gretil_id": "18.12",
+    "iast": "aniṣṭam iṣṭaṃ miśraṃ ca trividhaṃ karmaṇaḥ phalam bhavaty atyāgināṃ pretya na tu saṃnyāsināṃ kvacit"
+  },
+  {
+    "id": "18.13",
+    "chapter": 18,
+    "verse": 13,
+    "gretil_id": "18.13",
+    "iast": "pañcaitāni mahābāho kāraṇāni nibodha me sāṃkhye kṛtānte proktāni siddhaye sarvakarmaṇām"
+  },
+  {
+    "id": "18.14",
+    "chapter": 18,
+    "verse": 14,
+    "gretil_id": "18.14",
+    "iast": "adhiṣṭhānaṃ tathā kartā karaṇaṃ ca pṛthagvidham vividhāś ca pṛthakceṣṭā daivaṃ caivātra pañcamam"
+  },
+  {
+    "id": "18.15",
+    "chapter": 18,
+    "verse": 15,
+    "gretil_id": "18.15",
+    "iast": "śarīravāṅmanobhir yat karma prārabhate naraḥ nyāyyaṃ vā viparītaṃ vā pañcaite tasya hetavaḥ"
+  },
+  {
+    "id": "18.16",
+    "chapter": 18,
+    "verse": 16,
+    "gretil_id": "18.16",
+    "iast": "tatraivaṃ sati kartāram ātmānaṃ kevalaṃ tu yaḥ paśyaty akṛtabuddhitvān na sa paśyati durmatiḥ"
+  },
+  {
+    "id": "18.17",
+    "chapter": 18,
+    "verse": 17,
+    "gretil_id": "18.17",
+    "iast": "yasya nāhaṃkṛto bhāvo buddhir yasya na lipyate hatvā.api sa imāṃl lokān na hanti na nibadhyate"
+  },
+  {
+    "id": "18.18",
+    "chapter": 18,
+    "verse": 18,
+    "gretil_id": "18.18",
+    "iast": "jñānaṃ jñeyaṃ parijñātā trividhā karmacodanā karaṇaṃ karma karteti trividhaḥ karmasaṃgrahaḥ"
+  },
+  {
+    "id": "18.19",
+    "chapter": 18,
+    "verse": 19,
+    "gretil_id": "18.19",
+    "iast": "jñānaṃ karma ca kartā ca tridhaiva guṇabhedataḥ procyate guṇasaṃkhyāne yathāvac chṛṇu tāny api"
+  },
+  {
+    "id": "18.20",
+    "chapter": 18,
+    "verse": 20,
+    "gretil_id": "18.20",
+    "iast": "sarvabhūteṣu yenaikaṃ bhāvam avyayam īkṣate avibhaktaṃ vibhakteṣu taj jñānaṃ viddhi sāttvikam"
+  },
+  {
+    "id": "18.21",
+    "chapter": 18,
+    "verse": 21,
+    "gretil_id": "18.21",
+    "iast": "pṛthaktvena tu yaj jñānaṃ nānābhāvān pṛthagvidhān vetti sarveṣu bhūteṣu taj jñānaṃ viddhi rājasam"
+  },
+  {
+    "id": "18.22",
+    "chapter": 18,
+    "verse": 22,
+    "gretil_id": "18.22",
+    "iast": "yat tu kṛtsnavad ekasmin kārye saktam ahetukam atattvārthavad alpaṃ ca tat tāmasam udāhṛtam"
+  },
+  {
+    "id": "18.23",
+    "chapter": 18,
+    "verse": 23,
+    "gretil_id": "18.23",
+    "iast": "niyataṃ saṅgarahitam arāgadveṣataḥ kṛtam aphalaprepsunā karma yat tat sāttvikam ucyate"
+  },
+  {
+    "id": "18.24",
+    "chapter": 18,
+    "verse": 24,
+    "gretil_id": "18.24",
+    "iast": "yat tu kāmepsunā karma sāhaṃkāreṇa vā punaḥ kriyate bahulāyāsaṃ tad rājasam udāhṛtam"
+  },
+  {
+    "id": "18.25",
+    "chapter": 18,
+    "verse": 25,
+    "gretil_id": "18.25",
+    "iast": "anubandhaṃ kṣayaṃ hiṃsām anapekṣya ca pauruṣam mohād ārabhyate karma yat tat tāmasam ucyate"
+  },
+  {
+    "id": "18.26",
+    "chapter": 18,
+    "verse": 26,
+    "gretil_id": "18.26",
+    "iast": "muktasaṅgonahaṃvādī dhṛtyutsāhasamanvitaḥ siddhyasiddhyor nirvikāraḥ kartā sāttvika ucyate"
+  },
+  {
+    "id": "18.27",
+    "chapter": 18,
+    "verse": 27,
+    "gretil_id": "18.27",
+    "iast": "rāgī karmaphalaprepsur lubdho hiṃsātmakośuciḥ harṣaśokānvitaḥ kartā rājasaḥ parikīrtitaḥ"
+  },
+  {
+    "id": "18.28",
+    "chapter": 18,
+    "verse": 28,
+    "gretil_id": "18.28",
+    "iast": "ayuktaḥ prākṛtaḥ stabdhaḥ śaṭho naiṣkṛtikolasaḥ viṣādī dīrghasūtrī ca kartā tāmasa ucyate"
+  },
+  {
+    "id": "18.29",
+    "chapter": 18,
+    "verse": 29,
+    "gretil_id": "18.29",
+    "iast": "buddher bhedaṃ dhṛteś caiva guṇatas trividhaṃ śṛṇu procyamānam aśeṣeṇa pṛthaktvena dhanaṃjaya"
+  },
+  {
+    "id": "18.30",
+    "chapter": 18,
+    "verse": 30,
+    "gretil_id": "18.30",
+    "iast": "pravṛttiṃ ca nivṛttiṃ ca kāryākārye bhayābhaye bandhaṃ mokṣaṃ ca yā vetti buddhiḥ sā pārtha sāttvikī"
+  },
+  {
+    "id": "18.31",
+    "chapter": 18,
+    "verse": 31,
+    "gretil_id": "18.31",
+    "iast": "yayā dharmam adharmaṃ ca kāryaṃ cākāryam eva ca ayathāvat prajānāti buddhiḥ sā pārtha rājasī"
+  },
+  {
+    "id": "18.32",
+    "chapter": 18,
+    "verse": 32,
+    "gretil_id": "18.32",
+    "iast": "adharmaṃ dharmam iti yā manyate tamasāvṛtā sarvārthān viparītāñś ca buddhiḥ sā pārtha tāmasī"
+  },
+  {
+    "id": "18.33",
+    "chapter": 18,
+    "verse": 33,
+    "gretil_id": "18.33",
+    "iast": "dhṛtyā yayā dhārayate manaḥprāṇendriyakriyāḥ yogenāvyabhicāriṇyā dhṛtiḥ sā pārtha sāttvikī"
+  },
+  {
+    "id": "18.34",
+    "chapter": 18,
+    "verse": 34,
+    "gretil_id": "18.34",
+    "iast": "yayā tu dharmakāmārthān dhṛtyā dhārayaterjuna prasaṅgena phalākāṅkṣī dhṛtiḥ sā pārtha rājasī"
+  },
+  {
+    "id": "18.35",
+    "chapter": 18,
+    "verse": 35,
+    "gretil_id": "18.35",
+    "iast": "yayā svapnaṃ bhayaṃ śokaṃ viṣādaṃ madam eva ca na vimuñcati durmedhā dhṛtiḥ sā pārtha tāmasī"
+  },
+  {
+    "id": "18.36",
+    "chapter": 18,
+    "verse": 36,
+    "gretil_id": "18.36",
+    "iast": "sukhaṃ tv idānīṃ trividhaṃ śṛṇu me bharatarṣabha abhyāsād ramate yatra duḥkhāntaṃ ca nigacchhati"
+  },
+  {
+    "id": "18.37",
+    "chapter": 18,
+    "verse": 37,
+    "gretil_id": "18.37",
+    "iast": "yat tadagre viṣam iva pariṇāmemṛtopamam tat sukhaṃ sāttvikaṃ proktam ātmabuddhiprasādajam"
+  },
+  {
+    "id": "18.38",
+    "chapter": 18,
+    "verse": 38,
+    "gretil_id": "18.38",
+    "iast": "viṣayendriyasañyogād yat tad agremṛtopamam pariṇāme viṣam iva tat sukhaṃ rājasaṃ smṛtam"
+  },
+  {
+    "id": "18.39",
+    "chapter": 18,
+    "verse": 39,
+    "gretil_id": "18.39",
+    "iast": "yad agre cānubandhe ca sukhaṃ mohanam ātmanaḥ nidrālasyapramādotthaṃ tat tāmasam udāhṛtam"
+  },
+  {
+    "id": "18.40",
+    "chapter": 18,
+    "verse": 40,
+    "gretil_id": "18.40",
+    "iast": "na tad asti pṛthivyāṃ vā divi deveṣu vā punaḥ sattvaṃ prakṛtijair muktaṃ yad ebhiḥ syāt tribhir guṇaiḥ"
+  },
+  {
+    "id": "18.41",
+    "chapter": 18,
+    "verse": 41,
+    "gretil_id": "18.41",
+    "iast": "brāhmaṇakṣatriyaviśāṃ śūdrāṇāṃ ca paraṃtapa karmāṇi pravibhaktāni svabhāvaprabhavair guṇaiḥ"
+  },
+  {
+    "id": "18.42",
+    "chapter": 18,
+    "verse": 42,
+    "gretil_id": "18.42",
+    "iast": "śamo damas tapaḥ śaucaṃ kṣāntir ārjavam eva ca jñānaṃ vijñānam āstikyaṃ brahmakarma svabhāvajam"
+  },
+  {
+    "id": "18.43",
+    "chapter": 18,
+    "verse": 43,
+    "gretil_id": "18.43",
+    "iast": "śauryaṃ tejo dhṛtir dākṣyaṃ yuddhe cāpy apalāyanam dānam īśvarabhāvaś ca kṣātraṃ karma svabhāvajam"
+  },
+  {
+    "id": "18.44",
+    "chapter": 18,
+    "verse": 44,
+    "gretil_id": "18.44",
+    "iast": "kṛṣigaurakṣyavāṇijyaṃ vaiśyakarma svabhāvajam paricaryātmakaṃ karma śūdrasyāpi svabhāvajam"
+  },
+  {
+    "id": "18.45",
+    "chapter": 18,
+    "verse": 45,
+    "gretil_id": "18.45",
+    "iast": "sve sve karmaṇy abhirataḥ saṃsiddhiṃ labhate naraḥ svakarmanirataḥ siddhiṃ yathā vindati tac chṛṇu"
+  },
+  {
+    "id": "18.46",
+    "chapter": 18,
+    "verse": 46,
+    "gretil_id": "18.46",
+    "iast": "yataḥ pravṛttir bhūtānāṃ yena sarvam idaṃ tatam svakarmaṇā tam abhyarcya siddhiṃ vindati mānavaḥ"
+  },
+  {
+    "id": "18.47",
+    "chapter": 18,
+    "verse": 47,
+    "gretil_id": "18.47",
+    "iast": "śreyān svadharmo viguṇaḥ paradharmot svanuṣṭhitāt svabhāvaniyataṃ karma kurvan nāpnoti kilbiṣam"
+  },
+  {
+    "id": "18.48",
+    "chapter": 18,
+    "verse": 48,
+    "gretil_id": "18.48",
+    "iast": "sahajaṃ karma kaunteya sadoṣam api na tyajet sarvārambhā hi doṣeṇa dhūmenāgnir ivāvṛtāḥ"
+  },
+  {
+    "id": "18.49",
+    "chapter": 18,
+    "verse": 49,
+    "gretil_id": "18.49",
+    "iast": "asaktabuddhiḥ sarvatra jitātmā vigataspṛhaḥ naiṣkarmyasiddhiṃ paramāṃ saṃnyāsenādhigacchati"
+  },
+  {
+    "id": "18.50",
+    "chapter": 18,
+    "verse": 50,
+    "gretil_id": "18.50",
+    "iast": "siddhiṃ prāpto yathā brahma tathāpnoti nibodha me samāsenaiva kaunteya niṣṭhā jñānasya yā parā"
+  },
+  {
+    "id": "18.51",
+    "chapter": 18,
+    "verse": 51,
+    "gretil_id": "18.51",
+    "iast": "buddhyā viśuddhayā yukto dhṛtyātmānaṃ niyamya ca śabdādīn viṣayāṃs tyaktvā rāgadveṣau vyudasya ca"
+  },
+  {
+    "id": "18.52",
+    "chapter": 18,
+    "verse": 52,
+    "gretil_id": "18.52",
+    "iast": "viviktasevī laghvāśī yatavākkāyamānasaḥ dhyānayogaparo nityaṃ vairāgyaṃ samupāśritaḥ"
+  },
+  {
+    "id": "18.53",
+    "chapter": 18,
+    "verse": 53,
+    "gretil_id": "18.53",
+    "iast": "ahaṃkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ parigraham vimucya nirmamaḥ śānto brahmabhūyāya kalpate"
+  },
+  {
+    "id": "18.54",
+    "chapter": 18,
+    "verse": 54,
+    "gretil_id": "18.54",
+    "iast": "brahmabhūtaḥ prasannātmā na śocati na kāṅkṣati samaḥ sarveṣu bhūteṣu madbhaktiṃ labhate parām"
+  },
+  {
+    "id": "18.55",
+    "chapter": 18,
+    "verse": 55,
+    "gretil_id": "18.55",
+    "iast": "bhaktyā mām abhijānāti yāvān yaś cāsmi tattvataḥ tato māṃ tattvato jñātvā viśate tadanantaram"
+  },
+  {
+    "id": "18.56",
+    "chapter": 18,
+    "verse": 56,
+    "gretil_id": "18.56",
+    "iast": "sarvakarmāṇy api sadā kurvāṇo madvyapāśrayaḥ matprasādād avāpnoti śāśvataṃ padam avyayam"
+  },
+  {
+    "id": "18.57",
+    "chapter": 18,
+    "verse": 57,
+    "gretil_id": "18.57",
+    "iast": "cetasā sarvakarmāṇi mayi saṃnyasya matparaḥ buddhiyogam upāśritya maccittaḥ satataṃ bhava"
+  },
+  {
+    "id": "18.58",
+    "chapter": 18,
+    "verse": 58,
+    "gretil_id": "18.58",
+    "iast": "maccittaḥ sarvadurgāṇi matprasādat tariṣyasi atha cet tvam ahaṃkārān na śroṣyasi vinaṅkṣyasi"
+  },
+  {
+    "id": "18.59",
+    "chapter": 18,
+    "verse": 59,
+    "gretil_id": "18.59",
+    "iast": "yad ahaṃkāram āśritya na yotsya iti manyase mithyaiṣa vyavasāyas te prakṛtis tvāṃ niyokṣyati"
+  },
+  {
+    "id": "18.60",
+    "chapter": 18,
+    "verse": 60,
+    "gretil_id": "18.60",
+    "iast": "svabhāvajena kaunteya nibaddhaḥ svena karmaṇā kartuṃ necchasi yan mohāt kariṣyasy avaśopi tat"
+  },
+  {
+    "id": "18.61",
+    "chapter": 18,
+    "verse": 61,
+    "gretil_id": "18.61",
+    "iast": "īśvaraḥ sarvabhūtānāṃ hṛddeśerjuna tiṣṭhati bhrāmayan sarvabhūtāni yantrārūḍhāni māyayā"
+  },
+  {
+    "id": "18.62",
+    "chapter": 18,
+    "verse": 62,
+    "gretil_id": "18.62",
+    "iast": "tam eva śaraṇaṃ gaccha sarvabhāvena bhārata tatprasādāt parāṃ śāntiṃ sthānaṃ prāpsyasi śāśvatam"
+  },
+  {
+    "id": "18.63",
+    "chapter": 18,
+    "verse": 63,
+    "gretil_id": "18.63",
+    "iast": "iti te jñānam ākhyātaṃ guhyād guhyataraṃ mayā vimṛśyaitad aśeṣeṇa yathecchasi tathā kuru"
+  },
+  {
+    "id": "18.64",
+    "chapter": 18,
+    "verse": 64,
+    "gretil_id": "18.64",
+    "iast": "sarvaguhyatamaṃ bhūyaḥ śṛṇu me paramaṃ vacaḥ iṣṭosi me dṛḍham iti tato vakṣyāmi te hitam"
+  },
+  {
+    "id": "18.65",
+    "chapter": 18,
+    "verse": 65,
+    "gretil_id": "18.65",
+    "iast": "manmanā bhava madbhakto madyājī māṃ namaskuru mām evaiṣyasi satyaṃ te pratijāne priyosi me"
+  },
+  {
+    "id": "18.66",
+    "chapter": 18,
+    "verse": 66,
+    "gretil_id": "18.66",
+    "iast": "sarvadharmān parityajya mām ekaṃ śaraṇaṃ vraja ahaṃ tvā sarvapāpebhyo mokṣyayiṣyāmi mā śucaḥ"
+  },
+  {
+    "id": "18.67",
+    "chapter": 18,
+    "verse": 67,
+    "gretil_id": "18.67",
+    "iast": "idaṃ te nātapaskāya nābhaktāya kadācana na cāśuśrūṣave vācyaṃ na ca māṃ yobhyasūyati"
+  },
+  {
+    "id": "18.68",
+    "chapter": 18,
+    "verse": 68,
+    "gretil_id": "18.68",
+    "iast": "ya idaṃ paramaṃ guhyaṃ madbhakteṣv abhidhāsyati bhaktiṃ mayi parāṃ kṛtvā mām evaiṣyaty asaṃśayaḥ"
+  },
+  {
+    "id": "18.69",
+    "chapter": 18,
+    "verse": 69,
+    "gretil_id": "18.69",
+    "iast": "na ca tasmān manuṣyeṣu kaścin me priyakṛttamaḥ bhavitā na ca me tasmād anyaḥ priyataro bhuvi"
+  },
+  {
+    "id": "18.70",
+    "chapter": 18,
+    "verse": 70,
+    "gretil_id": "18.70",
+    "iast": "adhyeṣyate ca ya imaṃ dharmyaṃ saṃvādam āvayoḥ jñānayajñena tenāham iṣṭaḥ syām iti me matiḥ"
+  },
+  {
+    "id": "18.71",
+    "chapter": 18,
+    "verse": 71,
+    "gretil_id": "18.71",
+    "iast": "śraddhāvān anasūyaś ca śṛṇuyād api yo naraḥ sopi muktaḥ śubhāṃl lokān prāpnuyāt puṇyakarmaṇām"
+  },
+  {
+    "id": "18.72",
+    "chapter": 18,
+    "verse": 72,
+    "gretil_id": "18.72",
+    "iast": "kaccid etac chrutaṃ pārtha tvayaikāgreṇa cetasā kaccid ajñānasaṃmohaḥ pranaṣṭas te dhanaṃjaya"
+  },
+  {
+    "id": "18.73",
+    "chapter": 18,
+    "verse": 73,
+    "gretil_id": "18.73",
+    "iast": "arjuna uvāca naṣṭo mohaḥ smṛtir labdhā tvatprasādān mayācyuta sthitosmi gatasaṃdehaḥ kariṣye vacanaṃ tava"
+  },
+  {
+    "id": "18.74",
+    "chapter": 18,
+    "verse": 74,
+    "gretil_id": "18.74",
+    "iast": "sañjaya uvāca ity ahaṃ vāsudevasya pārthasya ca mahātmanaḥ saṃvādam imam aśrauṣam adbhutaṃ romaharṣaṇam"
+  },
+  {
+    "id": "18.75",
+    "chapter": 18,
+    "verse": 75,
+    "gretil_id": "18.75",
+    "iast": "vyāsaprasādāc chrutavān etad guhyam ahaṃ param yogaṃ yogeśvarāt kṛṣṇāt sākṣāt kathayataḥ svayam"
+  },
+  {
+    "id": "18.76",
+    "chapter": 18,
+    "verse": 76,
+    "gretil_id": "18.76",
+    "iast": "rājan saṃsmṛtya saṃsmṛtya saṃvādam imam adbhutam keśavārjunayoḥ puṇyaṃ hṛṣyāmi ca muhur muhuḥ"
+  },
+  {
+    "id": "18.77",
+    "chapter": 18,
+    "verse": 77,
+    "gretil_id": "18.77",
+    "iast": "tac ca saṃsmṛtya saṃsmṛtya rūpam atyadbhutaṃ hareḥ vismayo me mahān rājan hṛṣyāmi ca punaḥ punaḥ"
+  },
+  {
+    "id": "18.78",
+    "chapter": 18,
+    "verse": 78,
+    "gretil_id": "18.78",
+    "iast": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ tatra śrīr vijayo bhūtir dhruvā nītir matir mama"
+  }
+]
