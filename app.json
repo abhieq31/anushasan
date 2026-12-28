@@ -14,7 +14,17 @@
       "name": "Anushasan",
       "shortName": "Anushasan",
       "backgroundColor": "#F5F2EA",
-      "themeColor": "#3D4F2F"
+      "themeColor": "#384B2A"
+    },
+    "ios": {
+      "bundleIdentifier": "com.abhieq31.anushasan",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.abhieq31.anushasan",
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F2EA"
+      }
     },
     "plugins": ["expo-router"]
   }
