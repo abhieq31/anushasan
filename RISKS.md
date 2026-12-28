@@ -30,7 +30,6 @@ Tracked transparently alongside each milestone. No advisories or compromises are
 ## 3. Content Curation & Source Risks
 
 - **Empty author curation fields:** `one_line` and `orders` in `data/attributes.json` are intentionally empty (`""` / `[]`) until authored by the owner. The UI renders honest plain TODO labels rather than AI filler.
-- **Single-verse pool:** `Loyalty` currently contains one seed verse (`9.22`), so it repeats every 10 days until more verses are added.
-- **Shared seed verses:** `16.1` appears under both *Physical Courage* and *Character*; `16.2` appears under both *Human Touch* and *Character*.
-- **Besant 4th (1922) Wikisource OCR spelling:** Discourse 8 colophon on DjVu p.135 prints `INDESCTRUCTIBLE` (documented verbatim in `CREDITS.md`).
+- **Shared seed verses:** `3.35` appears under *Moral Courage* and *Loyalty*; `16.1` appears under *Physical Courage* and *Character*; `16.2` appears under *Human Touch* and *Character*.
+- **Besant 4th (1922) Wikisource OCR spelling:** Discourse 8 colophon on DjVu p.135 prints `INDESCTRUCTIBLE`; raw snapshot stays untouched and `scripts/build-gita.ts` corrects it deterministically to `Indestructible` per [`data/ERRATA.md`](data/ERRATA.md) (`ERRATA-001`).
 - **Upstream Wikisource drift:** CI now builds offline against committed `sources/raw/` snapshots locked by `data/sources.lock.json`. Live upstream checks run only via manual `workflow_dispatch` (`.github/workflows/upstream-verify.yml`).

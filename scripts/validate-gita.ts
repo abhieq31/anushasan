@@ -179,6 +179,26 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
   if (chapterSum !== 700) {
     throw new Error(`data/chapters.json total verseCount ${chapterSum} !== 700`);
   }
+  const errataPath = path.join(dataDir, "ERRATA.md");
+  if (!fs.existsSync(errataPath)) {
+    throw new Error("Missing data/ERRATA.md");
+  }
+  const errataText = fs.readFileSync(errataPath, "utf8");
+  for (const token of ["ERRATA-001", "INDESCTRUCTIBLE", "Indestructible"]) {
+    if (!errataText.includes(token)) {
+      throw new Error(`data/ERRATA.md missing required token "${token}"`);
+    }
+  }
+  if (chapters[7]?.titleEn !== "The Yoga of the Indestructible Supreme Eternal") {
+    throw new Error(
+      `Chapter 8 titleEn expected "The Yoga of the Indestructible Supreme Eternal", got "${chapters[7]?.titleEn}"`
+    );
+  }
+  for (const ci of chapters) {
+    if (ci.titleEn.includes("Indesctructible")) {
+      throw new Error(`Unfixed OCR typo "Indesctructible" found in chapter ${ci.chapter} titleEn`);
+    }
+  }
 
   // Mandatory Chapter 13 content spot-check (first, three middle, last)
   for (const check of CHAPTER_13_SPOT_CHECKS) {

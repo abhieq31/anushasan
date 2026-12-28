@@ -26,11 +26,12 @@ describe("gita.json, today-pool.json, chapters.json, attributes.json, and source
       assert.equal(attr.one_line, "", `Expected empty one_line for ${attr.key}`);
       assert.deepEqual(attr.orders, [], `Expected empty orders for ${attr.key}`);
     }
-    assert.deepEqual(byKey.get("loyalty")?.verses, ["9.22"]);
+    assert.deepEqual(byKey.get("decision")?.verses, ["2.3", "2.31", "18.63", "18.73"]);
+    assert.deepEqual(byKey.get("loyalty")?.verses, ["3.35", "9.22"]);
     assert.deepEqual(byKey.get("human_touch")?.verses, ["12.13", "16.2"]);
     assert.deepEqual(byKey.get("character")?.verses, ["6.5", "6.6", "16.1", "16.2", "16.3"]);
     assert.deepEqual(byKey.get("physical_courage")?.verses, ["2.14", "2.56", "16.1"]);
-    assert.deepEqual(byKey.get("self_confession")?.verses, ["2.62", "2.63", "18.63"]);
+    assert.deepEqual(byKey.get("self_confession")?.verses, ["2.62", "2.63"]);
   });
 
   it("generates 18 chapter entries summing to 700 verses with Sanskrit, IAST, and Besant English titles", () => {
@@ -44,7 +45,19 @@ describe("gita.json, today-pool.json, chapters.json, attributes.json, and source
     );
     assert.equal(chapters[0]?.titleEn, "The Despondency of Arjuna");
     assert.equal(chapters[1]?.titleEn, "Yoga by the Sankhya");
+    assert.equal(chapters[7]?.titleEn, "The Yoga of the Indestructible Supreme Eternal");
     assert.equal(chapters[17]?.titleEn, "The Yoga of Liberation by Renunciation");
+    assert.equal(fs.existsSync(path.join(ROOT, "data/ERRATA.md")), true);
+  });
+
+  it("pins expo, expo-router, and react-native-web to exact semver versions", () => {
+    const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8")) as {
+      dependencies: Record<string, string>;
+    };
+    for (const name of ["expo", "expo-router", "react-native-web"]) {
+      const ver = pkg.dependencies[name] ?? "";
+      assert.match(ver, /^\d+\.\d+\.\d+$/, `Expected exact semver for ${name}, got "${ver}"`);
+    }
   });
 
   it("re-keys Chapter 13 from Besant (2)..(35) to 13.1..13.34 and omits variant (1)", () => {

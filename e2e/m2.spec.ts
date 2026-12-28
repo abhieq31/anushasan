@@ -2,6 +2,48 @@ import { AxeBuilder } from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
 test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility", () => {
+  test("client JS boot hydrates SSR document and handles interactive state + SPA routing without errors", async ({
+    page,
+  }) => {
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    page.on("console", (msg) => {
+      if (msg.type() === "error") consoleErrors.push(msg.text());
+    });
+    page.on("pageerror", (err) => {
+      pageErrors.push(err.message);
+    });
+
+    await page.clock.install({ time: new Date("2026-12-27T06:30:00Z") });
+    await page.goto("/", { waitUntil: "networkidle" });
+    await expect(page.locator("#root")).not.toBeEmpty();
+    await expect(page.getByText(/ORDER OF THE DAY · 0630 HRS/)).toBeVisible();
+
+    await page.evaluate(() => {
+      (window as unknown as Record<string, boolean>).__BOOT_OK__ = true;
+    });
+
+    const carriedBtn = page.getByRole("button", { name: /Carried out/i });
+    await carriedBtn.click();
+    await expect(page.getByText("Carried out — Yes")).toBeVisible();
+    await expect(carriedBtn).toHaveAttribute("aria-pressed", "true");
+    await carriedBtn.click();
+    await expect(carriedBtn).toHaveAttribute("aria-pressed", "false");
+
+    await page.getByRole("link", { name: "18 Chapters" }).click();
+    await expect(page).toHaveURL(/\/chapters$/);
+    const survivedSpaNav = await page.evaluate(
+      () => (window as unknown as Record<string, boolean>).__BOOT_OK__ === true
+    );
+    expect(survivedSpaNav).toBe(true);
+    await expect(
+      page.getByText("The Yoga of the Indestructible Supreme Eternal")
+    ).toBeVisible();
+
+    expect(pageErrors).toEqual([]);
+    expect(consoleErrors).toEqual([]);
+  });
+
   test("renders Home with zero fetch to /data/gita.json, toggles Carried out, and navigates chapters + reader", async ({
     page,
   }) => {

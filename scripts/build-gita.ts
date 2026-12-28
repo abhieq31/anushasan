@@ -887,6 +887,16 @@ function buildIastAuditReport(verses: readonly GitaVerse[], gretilVerses: readon
   return lines.join("\n");
 }
 
+const CHAPTER_TITLE_ERRATA: Readonly<
+  Record<number, { readonly expectedRawSubstring: string; readonly replacement: string; readonly errataId: string }>
+> = {
+  8: {
+    expectedRawSubstring: "Indesctructible",
+    replacement: "Indestructible",
+    errataId: "ERRATA-001",
+  },
+};
+
 function extractBesantChapterTitle(
   chapter: number,
   pageEnd: number,
@@ -904,7 +914,7 @@ function extractBesantChapterTitle(
   }
   const upper = cMatch[1].replace(/\.$/, "").replace(/\s+/g, " ").trim();
   const minor = new Set(["OF", "BY", "THE", "AND", "FROM", "BETWEEN", "TO", "IN"]);
-  return upper
+  let titled = upper
     .split(" ")
     .map((word, i) => {
       if (i > 0 && minor.has(word)) {
@@ -916,6 +926,17 @@ function extractBesantChapterTitle(
         .join("-");
     })
     .join(" ");
+
+  const erratum = CHAPTER_TITLE_ERRATA[chapter];
+  if (erratum !== undefined) {
+    if (!titled.includes(erratum.expectedRawSubstring)) {
+      throw new Error(
+        `Errata ${erratum.errataId} mismatch on chapter ${chapter}: expected "${erratum.expectedRawSubstring}" in "${titled}"`
+      );
+    }
+    titled = titled.replace(erratum.expectedRawSubstring, erratum.replacement);
+  }
+  return titled;
 }
 
 function saSnapshotPath(chapter: number): string {

@@ -121,7 +121,7 @@ Normal `npm run data:check` verifies every single file's SHA-256 against `data/s
 ### 4.4 Chapter Titles (`data/chapters.json`)
 - `titleSanskrit` is extracted from each pinned Sanskrit Wikisource page title after `/`; `titleIast` is generated deterministically via `lib/iast.ts`.
 - `titleEn` is extracted verbatim from each Besant 4th DjVu colophon (`entitled:}} ... {{c|...}}`) converted from ALL CAPS to Title Case without substituting wording.
-- Note: Besant Discourse 8 colophon on DjVu p.135 prints the OCR spelling `INDESCTRUCTIBLE` (`The Yoga of the Indesctructible Supreme Eternal`). Preserved verbatim from the pinned witness and noted transparently here.
+- Note: Besant Discourse 8 colophon on DjVu p.135 prints the OCR spelling `INDESCTRUCTIBLE` (`The Yoga of the Indesctructible Supreme Eternal`). The raw snapshot remains untouched; `scripts/build-gita.ts` applies the deterministic correction to `Indestructible` (`The Yoga of the Indestructible Supreme Eternal`) as documented in [`data/ERRATA.md`](data/ERRATA.md) (`ERRATA-001`).
 
 ### 4.5 GRETIL Audit Witness Quirks
 When parsing `bhagvg_u.htm` strictly for the offline `node:test` IAST audit (never shown in the app):

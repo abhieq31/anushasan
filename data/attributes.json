@@ -10,7 +10,7 @@
     "key": "decision",
     "title": "Decision",
     "one_line": "",
-    "verses": ["2.3", "2.31", "18.73"],
+    "verses": ["2.3", "2.31", "18.63", "18.73"],
     "orders": []
   },
   {
@@ -38,7 +38,7 @@
     "key": "loyalty",
     "title": "Loyalty",
     "one_line": "",
-    "verses": ["9.22"],
+    "verses": ["3.35", "9.22"],
     "orders": []
   },
   {
@@ -66,7 +66,7 @@
     "key": "self_confession",
     "title": "Self-Confession",
     "one_line": "",
-    "verses": ["2.62", "2.63", "18.63"],
+    "verses": ["2.62", "2.63"],
     "orders": []
   }
 ]

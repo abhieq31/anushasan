@@ -23,6 +23,7 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 
 - **2.3** — Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!
 - **2.31** — Further, looking to thine own duty thou shouldst not tremble; for there is nothing more welcome to a Kshattriya than righteous war.
+- **18.63** — Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.
 - **18.73** — Arjuna said: Destroyed is my delusion. I have gained knowledge through Thy grace, O Immutable one. I am firm, my doubts have fled away. I will do according to Thy word.
 
 ## 3. Justice & Impartiality (`justice_impartiality`)
@@ -39,6 +40,9 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 
 - **one_line:** TODO (empty — write in `data/attributes.json`)
 - **orders:** TODO (empty — add daily small actions in `data/attributes.json`)
+
+**Review flags (kept unchanged — your call):**
+- Verse `3.35` is also seeded under: Loyalty.
 
 ### Seed Verses
 
@@ -65,10 +69,11 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 - **orders:** TODO (empty — add daily small actions in `data/attributes.json`)
 
 **Review flags (kept unchanged — your call):**
-- Single-verse pool (9.22) — repeats every 10 days until you add more verses.
+- Verse `3.35` is also seeded under: Moral Courage.
 
 ### Seed Verses
 
+- **3.35** — Better one's own duty, though destitute of merit, than the duty of another, well discharged. Better death in the discharge of one's own duty; the duty of another is full of danger.
 - **9.22** — To those men who worship Me alone thinking of no other, to those ever harmonious, I bring full security.
 
 ## 7. Human Touch (`human_touch`)
@@ -129,4 +134,3 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 
 - **2.62** — Man, musing on the objects of sense, conceiveth an attachment to these; from attachment ariseth desire; from desire anger cometh forth;
 - **2.63** — From anger proceedeth delusion; from delusion confused memory; from confused memory the destruction of Reason; from destruction of Reason he perishes.
-- **18.63** — Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.
