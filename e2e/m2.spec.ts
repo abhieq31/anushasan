@@ -154,15 +154,89 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
     await context.close();
   });
 
+  test("completes morning order, decision drill, 2100 report, Record verification, and JSON export/clear/import round-trip", async ({
+    page,
+  }) => {
+    const fs = await import("node:fs");
+    await page.clock.install({ time: new Date(2026, 11, 27, 8, 0, 0) });
+    await page.goto("/", { waitUntil: "networkidle" });
+
+    // Report locked before 19:00 local
+    await expect(page.getByText("Unlocks at 1900 hrs.")).toBeVisible();
+
+    // Mark Order of the Day carried out
+    await page.getByRole("button", { name: /Carried out/i }).click();
+    await expect(page.getByText("Carried out — Yes")).toBeVisible();
+
+    // Decision drill: log postponed decision -> 0 days pending -> Decided, I own it
+    await page.getByLabel("Decision postponed").fill("Publish architecture note");
+    await page.getByLabel("Deadline (YYYY-MM-DD)").fill("2026-12-29");
+    await page.getByRole("button", { name: "Log postponed decision" }).click();
+    await expect(page.getByText(/0 days pending/)).toBeVisible();
+    await page.getByRole("button", { name: "Decided, I own it" }).click();
+    await expect(page.getByLabel("Decision postponed")).toBeVisible();
+
+    // Advance mocked clock to 21:00 local and reload to confirm persistence + unlock
+    await page.clock.setFixedTime(new Date(2026, 11, 27, 21, 0, 0));
+    await page.goto("/", { waitUntil: "networkidle" });
+    await expect(page.getByLabel("What did I study today?")).toBeVisible();
+    await expect(page.getByRole("button", { name: "Yes", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    await page.getByLabel("What did I study today?").fill("Chapter 2 Sankhya Yoga");
+    await page.getByLabel("What did I do wrong today?").fill("Delayed morning review");
+    await page.getByRole("button", { name: "File report" }).click();
+    await expect(page.getByText(/Report filed · 2026-12-27/)).toBeVisible();
+
+    // Verify Record screen shows counts (1, 1, 1) and entries
+    await page.getByRole("link", { name: "Record" }).click();
+    await expect(page).toHaveURL(/\/record$/);
+    await expect(page.getByText("Chapter 2 Sankhya Yoga")).toBeVisible();
+    await expect(page.getByText("Delayed morning review")).toBeVisible();
+    await expect(page.getByText(/Publish architecture note/)).toBeVisible();
+
+    // Export JSON download
+    const [download] = await Promise.all([
+      page.waitForEvent("download"),
+      page.getByRole("button", { name: "Export JSON" }).click(),
+    ]);
+    const dlPath = await download.path();
+    expect(dlPath).not.toBeNull();
+    const exportedJson = fs.readFileSync(dlPath ?? "", "utf8");
+    expect(exportedJson).toContain("anushasan-record");
+
+    // Clear data via Settings confirmation
+    await page.getByRole("link", { name: "Settings" }).click();
+    await expect(page).toHaveURL(/\/settings$/);
+    await page.getByRole("button", { name: "Clear data" }).click();
+    await page.getByRole("button", { name: "Confirm clear all data" }).click();
+    await expect(page.getByText("All local data cleared.")).toBeVisible();
+
+    await page.getByRole("link", { name: "Record" }).click();
+    await expect(page.getByText("No entries recorded yet.")).toBeVisible();
+
+    // Import exported JSON back and verify full restoration
+    await page.getByRole("link", { name: "Settings" }).click();
+    await page.getByLabel("JSON backup payload").fill(exportedJson);
+    await page.getByRole("button", { name: "Import JSON" }).click();
+    await expect(page.getByText("Backup imported.")).toBeVisible();
+
+    await page.getByRole("link", { name: "Record" }).click();
+    await expect(page.getByText("Chapter 2 Sankhya Yoga")).toBeVisible();
+    await expect(page.getByText("Delayed morning review")).toBeVisible();
+    await expect(page.getByText(/Publish architecture note/)).toBeVisible();
+  });
+
   for (const scheme of ["light", "dark"] as const) {
-    test(`axe-core reports 0 serious/critical violations on every M2 screen (${scheme})`, async ({
+    test(`axe-core reports 0 serious/critical violations on every screen (${scheme})`, async ({
       browser,
     }) => {
       const context = await browser.newContext({ colorScheme: scheme });
       const page = await context.newPage();
-      await page.clock.install({ time: new Date("2026-12-27T06:30:00Z") });
+      await page.clock.install({ time: new Date(2026, 11, 27, 21, 0, 0) });
 
-      const routes = ["/", "/chapters", "/chapters/2", "/verse/2.47"];
+      const routes = ["/", "/record", "/settings", "/chapters", "/chapters/2", "/verse/2.47"];
       for (const route of routes) {
         await page.goto(route, { waitUntil: "networkidle" });
         const results = await new AxeBuilder({ page }).analyze();

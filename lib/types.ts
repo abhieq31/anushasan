@@ -96,3 +96,52 @@ export interface CopyData {
   };
   reviewQuestions: string[];
 }
+
+export interface DailyLogEntry {
+  dateKey: string;
+  attributeKey: string;
+  verseId: string;
+  orderCarriedOut: boolean | null;
+  studiedToday: string;
+  wrongToday: string;
+  reportSubmittedAt: string | null;
+}
+
+export interface PendingDecision {
+  id: string;
+  text: string;
+  deadlineDateKey: string;
+  createdDateKey: string;
+}
+
+export interface CompletedDecision {
+  id: string;
+  text: string;
+  deadlineDateKey: string;
+  createdDateKey: string;
+  decidedDateKey: string;
+  pendingDays: number;
+}
+
+export type FontScale = "sm" | "md" | "lg";
+export type ThemePreference = "system" | "light" | "dark";
+
+export interface UserSettings {
+  reveilleTime: string;
+  reportTime: string;
+  fontScale: FontScale;
+  showSanskrit: boolean;
+  showTransliteration: boolean;
+  themePreference: ThemePreference;
+  notificationsEnabled: boolean;
+}
+
+export interface AppStateV1 {
+  schemaVersion: 1;
+  daily: Record<string, DailyLogEntry>;
+  activeDecision: PendingDecision | null;
+  decisionsLog: CompletedDecision[];
+  bookmarks: string[];
+  lastReadVerseId: string | null;
+  settings: UserSettings;
+}

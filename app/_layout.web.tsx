@@ -1,6 +1,7 @@
 import { Slot } from "expo-router";
 import { useEffect } from "react";
 import { View } from "react-native";
+import { AppStateProvider } from "../lib/state";
 import { useTheme } from "../lib/theme";
 
 export default function RootLayoutWeb() {
@@ -32,8 +33,10 @@ export default function RootLayoutWeb() {
   }, []);
 
   return (
-    <View style={{ flex: 1, minHeight: "100%", backgroundColor: palette.bg }}>
-      <Slot />
-    </View>
+    <AppStateProvider>
+      <View style={{ flex: 1, minHeight: "100%", backgroundColor: palette.bg }}>
+        <Slot />
+      </View>
+    </AppStateProvider>
   );
 }

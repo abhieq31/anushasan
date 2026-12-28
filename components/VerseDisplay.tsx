@@ -1,35 +1,61 @@
 import { Platform, StyleSheet, Text, View } from "react-native";
-import { FONT_FAMILIES, useTheme } from "../lib/theme";
-import type { GitaVerse } from "../lib/types";
+import { FONT_FAMILIES, FONT_SCALE_MULTIPLIER, useTheme } from "../lib/theme";
+import type { FontScale, GitaVerse } from "../lib/types";
 
 interface VerseDisplayProps {
   verse: GitaVerse;
   showSource?: boolean;
+  showSanskrit?: boolean;
+  showTransliteration?: boolean;
+  fontScale?: FontScale;
 }
 
-export function VerseDisplay({ verse, showSource = false }: VerseDisplayProps) {
+export function VerseDisplay({
+  verse,
+  showSource = false,
+  showSanskrit = true,
+  showTransliteration = true,
+  fontScale = "md",
+}: VerseDisplayProps) {
   const palette = useTheme();
   const isWeb = Platform.OS === "web";
+  const scale = FONT_SCALE_MULTIPLIER[fontScale];
 
   return (
     <View style={styles.block}>
-      <Text
-        selectable
-        style={[styles.sanskrit, { color: palette.ink }]}
-        {...(isWeb ? ({ lang: "sa" } as Record<string, string>) : {})}
-      >
-        {verse.sanskrit}
-      </Text>
+      {showSanskrit ? (
+        <Text
+          selectable
+          style={[
+            styles.sanskrit,
+            { color: palette.ink, fontSize: Math.round(21 * scale), lineHeight: Math.round(36 * scale) },
+          ]}
+          {...(isWeb ? ({ lang: "sa" } as Record<string, string>) : {})}
+        >
+          {verse.sanskrit}
+        </Text>
+      ) : null}
+
+      {showTransliteration ? (
+        <Text
+          selectable
+          style={[
+            styles.transliteration,
+            { color: palette.muted, fontSize: Math.round(16 * scale), lineHeight: Math.round(26 * scale) },
+          ]}
+          {...(isWeb ? ({ lang: "sa-Latn" } as Record<string, string>) : {})}
+        >
+          {verse.transliteration_iast}
+        </Text>
+      ) : null}
 
       <Text
         selectable
-        style={[styles.transliteration, { color: palette.muted }]}
-        {...(isWeb ? ({ lang: "sa-Latn" } as Record<string, string>) : {})}
+        style={[
+          styles.english,
+          { color: palette.ink, fontSize: Math.round(19 * scale), lineHeight: Math.round(30 * scale) },
+        ]}
       >
-        {verse.transliteration_iast}
-      </Text>
-
-      <Text selectable style={[styles.english, { color: palette.ink }]}>
         {verse.translation_en}
       </Text>
 

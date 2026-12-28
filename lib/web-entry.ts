@@ -27,6 +27,9 @@ function bootChunked(): void {
       require("expo-router/build/ExpoRoot");
     },
     () => {
+      require("expo-router/build/qualified-entry");
+    },
+    () => {
       const { App } = require("expo-router/build/qualified-entry") as QualifiedEntryModule;
       const { renderRootComponent } =
         require("expo-router/build/renderRootComponent") as RenderRootModule;

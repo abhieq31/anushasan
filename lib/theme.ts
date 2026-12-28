@@ -1,4 +1,5 @@
 import { Platform, useColorScheme } from "react-native";
+import type { FontScale, ThemePreference } from "./types";
 
 export interface Palette {
   mode: "light" | "dark";
@@ -59,10 +60,18 @@ export const FONT_FAMILIES =
         mono: "IBMPlexMono_400Regular",
       } as const);
 
-export function useTheme(): Palette {
+export const FONT_SCALE_MULTIPLIER: Readonly<Record<FontScale, number>> = {
+  sm: 0.9,
+  md: 1,
+  lg: 1.15,
+};
+
+export function useTheme(override?: ThemePreference): Palette {
   const scheme = useColorScheme();
   if (Platform.OS === "web") {
     return WEB_CSS_PALETTE;
   }
+  if (override === "dark") return DARK_PALETTE;
+  if (override === "light") return LIGHT_PALETTE;
   return scheme === "dark" ? DARK_PALETTE : LIGHT_PALETTE;
 }

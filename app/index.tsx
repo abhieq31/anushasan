@@ -1,19 +1,25 @@
 import { Link } from "expo-router";
-import { useState, useSyncExternalStore } from "react";
-import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { PageShell } from "../components/PageShell";
 import { VerseDisplay } from "../components/VerseDisplay";
 import copy from "../data/copy.json";
-import { getDailyAssignmentForDateKey, getLocalDateParts } from "../lib/daily";
+import {
+  getDailyAssignmentForDateKey,
+  getLocalDateParts,
+  getPendingDays,
+  isReportUnlocked,
+} from "../lib/daily";
 import { getServerExportDateKey } from "../lib/ssr-date";
+import { useAppState } from "../lib/state";
+import { isValidDateKey } from "../lib/storage";
 import { FONT_FAMILIES, useTheme } from "../lib/theme";
 import { ATTRIBUTES, TODAY_POOL_BY_ID } from "../lib/today-catalog";
 
 const QUICK_JUMP_PLANNED: readonly { label: string; milestone: string }[] = [
-  { label: copy.headings.attributes, milestone: "M4" },
-  { label: copy.headings.saved, milestone: "M4" },
-  { label: copy.headings.search, milestone: "M4" },
-  { label: copy.headings.record, milestone: "M3" },
+  { label: copy.headings.attributes, milestone: "P4" },
+  { label: copy.headings.saved, milestone: "P2" },
+  { label: copy.headings.search, milestone: "P2" },
 ];
 
 const emptySubscribe = (): (() => void) => () => {};
@@ -43,17 +49,120 @@ export default function HomeScreen() {
   const palette = useTheme();
   const isWeb = Platform.OS === "web";
   const dateKey = useDailyDateKey();
-  const [carriedOut, setCarriedOut] = useState(false);
+  const {
+    state,
+    recoveredFromCorruption,
+    dismissCorruptionNotice,
+    setOrderCarriedOut,
+    submitNightlyReport,
+    setActiveDecision,
+    completeActiveDecision,
+    clearActiveDecision,
+  } = useAppState();
 
   const assignment = getDailyAssignmentForDateKey(dateKey, ATTRIBUTES, TODAY_POOL_BY_ID);
   const attrNumber = String(assignment.attributeIndex + 1).padStart(2, "0");
+  const dailyEntry = state.daily[dateKey];
+  const carriedOut = dailyEntry?.orderCarriedOut === true;
+
+  // Decision drill local draft state
+  const [decisionDraft, setDecisionDraft] = useState("");
+  const [deadlineDraft, setDeadlineDraft] = useState<string | undefined>(undefined);
+  const [decisionError, setDecisionError] = useState<string | null>(null);
+  const effectiveDeadline = deadlineDraft !== undefined ? deadlineDraft : dateKey;
+
+  // Report unlock check (false during SSR; updates live after mount + every 30s + window focus)
+  const [reportUnlocked, setReportUnlocked] = useState(false);
+  useEffect(() => {
+    const checkUnlock = (): void => {
+      setReportUnlocked(isReportUnlocked(new Date()));
+    };
+    checkUnlock();
+    if (typeof window === "undefined") {
+      return;
+    }
+    const interval = window.setInterval(checkUnlock, 30_000);
+    window.addEventListener("focus", checkUnlock);
+    return () => {
+      window.clearInterval(interval);
+      window.removeEventListener("focus", checkUnlock);
+    };
+  }, []);
+
+  // Report draft state (falls back cleanly to stored dailyEntry without effect loops)
+  const [reportCarriedDraft, setReportCarriedDraft] = useState<boolean | undefined>(undefined);
+  const [studiedDraft, setStudiedDraft] = useState<string | undefined>(undefined);
+  const [wrongDraft, setWrongDraft] = useState<string | undefined>(undefined);
+  const [reportError, setReportError] = useState<string | null>(null);
+
+  const effectiveReportCarried =
+    reportCarriedDraft !== undefined ? reportCarriedDraft : (dailyEntry?.orderCarriedOut ?? null);
+  const effectiveStudied = studiedDraft !== undefined ? studiedDraft : (dailyEntry?.studiedToday ?? "");
+  const effectiveWrong = wrongDraft !== undefined ? wrongDraft : (dailyEntry?.wrongToday ?? "");
+
+  const handleLogDecision = (): void => {
+    const trimmed = decisionDraft.trim();
+    if (!trimmed) {
+      setDecisionError("Enter the decision being postponed.");
+      return;
+    }
+    if (!isValidDateKey(effectiveDeadline.trim())) {
+      setDecisionError("Deadline must be YYYY-MM-DD.");
+      return;
+    }
+    setActiveDecision(trimmed, effectiveDeadline.trim(), dateKey);
+    setDecisionDraft("");
+    setDeadlineDraft(undefined);
+    setDecisionError(null);
+  };
+
+  const handleSubmitReport = (): void => {
+    if (effectiveReportCarried === null) {
+      setReportError("Select Yes or No for Order carried out.");
+      return;
+    }
+    submitNightlyReport({
+      dateKey,
+      attributeKey: assignment.attribute.key,
+      verseId: assignment.verse.id,
+      orderCarriedOut: effectiveReportCarried,
+      studiedToday: effectiveStudied,
+      wrongToday: effectiveWrong,
+      submittedAt: new Date().toISOString(),
+    });
+    setReportCarriedDraft(undefined);
+    setStudiedDraft(undefined);
+    setWrongDraft(undefined);
+    setReportError(null);
+  };
+
+  const pendingDays = state.activeDecision
+    ? getPendingDays(state.activeDecision.createdDateKey, dateKey)
+    : 0;
 
   return (
     <PageShell>
+      {recoveredFromCorruption ? (
+        <View
+          style={[styles.noticeBand, { borderColor: palette.rule, backgroundColor: palette.surface }]}
+        >
+          <Text style={[styles.noticeText, { color: palette.ink }]}>
+            Local storage was corrupted and reset to defaults.
+          </Text>
+          <Pressable
+            accessibilityRole="button"
+            onPress={dismissCorruptionNotice}
+            style={[styles.noticeButton, { borderColor: palette.rule }]}
+          >
+            <Text style={[styles.metaMono, { color: palette.accent }]}>Dismiss</Text>
+          </Pressable>
+        </View>
+      ) : null}
+
       {/* Top Header Band */}
       <View style={[styles.topBand, { borderBottomColor: palette.rule }]}>
         <Text style={[styles.eyebrow, { color: palette.accent }]}>
-          {`${copy.headings.orderOfTheDay.toUpperCase()} · 0630 HRS`}
+          {`${copy.headings.orderOfTheDay.toUpperCase()} · ${state.settings.reveilleTime} HRS`}
         </Text>
         <Text style={[styles.dateText, { color: palette.muted }]}>{assignment.dateKey}</Text>
       </View>
@@ -75,7 +184,12 @@ export default function HomeScreen() {
         ) : null}
 
         <View style={styles.verseWrap}>
-          <VerseDisplay verse={assignment.verse} />
+          <VerseDisplay
+            verse={assignment.verse}
+            showSanskrit={state.settings.showSanskrit}
+            showTransliteration={state.settings.showTransliteration}
+            fontScale={state.settings.fontScale}
+          />
         </View>
 
         <View style={[styles.refRow, { borderTopColor: palette.rule }]}>
@@ -110,11 +224,10 @@ export default function HomeScreen() {
         <Pressable
           accessibilityRole="button"
           accessibilityState={isWeb ? undefined : { checked: carriedOut }}
-          accessibilityLabel={
-            carriedOut ? "Order carried out" : `Mark ${copy.headings.carriedOut}`
-          }
           {...(isWeb ? ({ "aria-pressed": carriedOut } as Record<string, boolean>) : {})}
-          onPress={() => setCarriedOut((prev) => !prev)}
+          onPress={() => {
+            setOrderCarriedOut(dateKey, assignment.attribute.key, assignment.verse.id, !carriedOut);
+          }}
           style={[
             styles.orderButton,
             {
@@ -134,6 +247,258 @@ export default function HomeScreen() {
         </Pressable>
       </View>
 
+      {/* Decision Drill ("Be one quickly") */}
+      <View style={[styles.drillSection, { borderTopColor: palette.rule }]}>
+        <Text
+          accessibilityRole="header"
+          style={[styles.sectionLabel, { color: palette.muted }]}
+          {...(isWeb ? ({ "aria-level": 2 } as Record<string, number>) : {})}
+        >
+          {copy.headings.decisionDrill.toUpperCase()}
+        </Text>
+
+        {state.activeDecision === null ? (
+          <View style={styles.formBlock}>
+            <View style={styles.fieldGroup}>
+              <Text style={[styles.fieldLabel, { color: palette.muted }]}>Decision postponed</Text>
+              <TextInput
+                accessibilityLabel="Decision postponed"
+                value={decisionDraft}
+                onChangeText={setDecisionDraft}
+                placeholder="One decision you are postponing"
+                placeholderTextColor={palette.muted}
+                style={[
+                  styles.input,
+                  {
+                    borderColor: palette.rule,
+                    backgroundColor: palette.surface,
+                    color: palette.ink,
+                  },
+                ]}
+              />
+            </View>
+
+            <View style={styles.fieldGroup}>
+              <Text style={[styles.fieldLabel, { color: palette.muted }]}>
+                Deadline (YYYY-MM-DD)
+              </Text>
+              <TextInput
+                accessibilityLabel="Deadline (YYYY-MM-DD)"
+                value={effectiveDeadline}
+                onChangeText={setDeadlineDraft}
+                placeholder="YYYY-MM-DD"
+                placeholderTextColor={palette.muted}
+                style={[
+                  styles.inputMono,
+                  {
+                    borderColor: palette.rule,
+                    backgroundColor: palette.surface,
+                    color: palette.ink,
+                  },
+                ]}
+              />
+            </View>
+
+            {decisionError ? (
+              <Text style={[styles.errorText, { color: palette.ink }]}>{decisionError}</Text>
+            ) : null}
+
+            <Pressable
+              accessibilityRole="button"
+              onPress={handleLogDecision}
+              style={[styles.orderButton, { borderColor: palette.accent }]}
+            >
+              <Text style={[styles.orderButtonText, { color: palette.accent }]}>
+                Log postponed decision
+              </Text>
+            </Pressable>
+          </View>
+        ) : (
+          <View style={styles.formBlock}>
+            <Text style={[styles.orderText, { color: palette.ink }]}>
+              {state.activeDecision.text}
+            </Text>
+            <Text style={[styles.metaMono, { color: palette.muted }]}>
+              {`Deadline · ${state.activeDecision.deadlineDateKey} · ${pendingDays} ${
+                pendingDays === 1 ? "day" : "days"
+              } pending`}
+            </Text>
+            <View style={styles.buttonRow}>
+              <Pressable
+                accessibilityRole="button"
+                onPress={() => completeActiveDecision(dateKey)}
+                style={[
+                  styles.orderButton,
+                  { borderColor: palette.accent, backgroundColor: palette.accent },
+                ]}
+              >
+                <Text style={[styles.orderButtonText, { color: palette.onAccent }]}>
+                  {copy.headings.decidedOwnIt}
+                </Text>
+              </Pressable>
+              <Pressable
+                accessibilityRole="button"
+                onPress={clearActiveDecision}
+                style={[styles.secondaryButton, { borderColor: palette.rule }]}
+              >
+                <Text style={[styles.secondaryButtonText, { color: palette.muted }]}>
+                  Cancel decision
+                </Text>
+              </Pressable>
+            </View>
+          </View>
+        )}
+      </View>
+
+      {/* Nightly Report ("Report · 2100 hrs") */}
+      <View style={[styles.drillSection, { borderTopColor: palette.rule }]}>
+        <Text
+          accessibilityRole="header"
+          style={[styles.sectionLabel, { color: palette.muted }]}
+          {...(isWeb ? ({ "aria-level": 2 } as Record<string, number>) : {})}
+        >
+          {`${copy.headings.report.toUpperCase()} · ${state.settings.reportTime} HRS`}
+        </Text>
+
+        {!reportUnlocked ? (
+          <Text style={[styles.metaMono, { color: palette.muted }]}>Unlocks at 1900 hrs.</Text>
+        ) : (
+          <View style={styles.formBlock}>
+            <View style={styles.fieldGroup}>
+              <Text style={[styles.fieldLabel, { color: palette.ink }]}>
+                {copy.reportQuestions.orderCarriedOut}
+              </Text>
+              <View style={styles.buttonRow}>
+                <Pressable
+                  accessibilityRole="button"
+                  {...(isWeb
+                    ? ({ "aria-pressed": effectiveReportCarried === true } as Record<
+                        string,
+                        boolean
+                      >)
+                    : {})}
+                  onPress={() => setReportCarriedDraft(true)}
+                  style={[
+                    styles.choiceButton,
+                    {
+                      borderColor:
+                        effectiveReportCarried === true ? palette.accent : palette.rule,
+                      backgroundColor:
+                        effectiveReportCarried === true ? palette.accent : "transparent",
+                    },
+                  ]}
+                >
+                  <Text
+                    style={[
+                      styles.orderButtonText,
+                      {
+                        color:
+                          effectiveReportCarried === true ? palette.onAccent : palette.ink,
+                      },
+                    ]}
+                  >
+                    Yes
+                  </Text>
+                </Pressable>
+                <Pressable
+                  accessibilityRole="button"
+                  {...(isWeb
+                    ? ({ "aria-pressed": effectiveReportCarried === false } as Record<
+                        string,
+                        boolean
+                      >)
+                    : {})}
+                  onPress={() => setReportCarriedDraft(false)}
+                  style={[
+                    styles.choiceButton,
+                    {
+                      borderColor:
+                        effectiveReportCarried === false ? palette.accent : palette.rule,
+                      backgroundColor:
+                        effectiveReportCarried === false ? palette.accent : "transparent",
+                    },
+                  ]}
+                >
+                  <Text
+                    style={[
+                      styles.orderButtonText,
+                      {
+                        color:
+                          effectiveReportCarried === false ? palette.onAccent : palette.ink,
+                      },
+                    ]}
+                  >
+                    No
+                  </Text>
+                </Pressable>
+              </View>
+            </View>
+
+            <View style={styles.fieldGroup}>
+              <Text style={[styles.fieldLabel, { color: palette.ink }]}>
+                {copy.reportQuestions.studiedToday}
+              </Text>
+              <TextInput
+                accessibilityLabel={copy.reportQuestions.studiedToday}
+                value={effectiveStudied}
+                onChangeText={setStudiedDraft}
+                style={[
+                  styles.input,
+                  {
+                    borderColor: palette.rule,
+                    backgroundColor: palette.surface,
+                    color: palette.ink,
+                  },
+                ]}
+              />
+            </View>
+
+            <View style={styles.fieldGroup}>
+              <Text style={[styles.fieldLabel, { color: palette.ink }]}>
+                {copy.reportQuestions.wrongToday}
+              </Text>
+              <TextInput
+                accessibilityLabel={copy.reportQuestions.wrongToday}
+                value={effectiveWrong}
+                onChangeText={setWrongDraft}
+                style={[
+                  styles.input,
+                  {
+                    borderColor: palette.rule,
+                    backgroundColor: palette.surface,
+                    color: palette.ink,
+                  },
+                ]}
+              />
+            </View>
+
+            {reportError ? (
+              <Text style={[styles.errorText, { color: palette.ink }]}>{reportError}</Text>
+            ) : null}
+
+            <View style={styles.buttonRow}>
+              <Pressable
+                accessibilityRole="button"
+                onPress={handleSubmitReport}
+                style={[
+                  styles.orderButton,
+                  { borderColor: palette.accent, backgroundColor: palette.accent },
+                ]}
+              >
+                <Text style={[styles.orderButtonText, { color: palette.onAccent }]}>
+                  File report
+                </Text>
+              </Pressable>
+              {dailyEntry?.reportSubmittedAt ? (
+                <Text style={[styles.metaMono, { color: palette.accent }]}>
+                  {`Report filed · ${dateKey}`}
+                </Text>
+              ) : null}
+            </View>
+          </View>
+        )}
+      </View>
+
       {/* Quick-Jump Navigation */}
       <View
         style={[styles.navSection, { borderTopColor: palette.rule }]}
@@ -150,9 +515,24 @@ export default function HomeScreen() {
             href="/chapters"
             style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
             accessibilityRole="link"
-            accessibilityLabel={copy.headings.chapters}
           >
             {copy.headings.chapters}
+          </Link>
+
+          <Link
+            href="/record"
+            style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
+            accessibilityRole="link"
+          >
+            {copy.headings.record}
+          </Link>
+
+          <Link
+            href="/settings"
+            style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
+            accessibilityRole="link"
+          >
+            {copy.headings.settings}
           </Link>
 
           {QUICK_JUMP_PLANNED.map((item) => (
@@ -169,6 +549,28 @@ export default function HomeScreen() {
 }
 
 const styles = StyleSheet.create({
+  noticeBand: {
+    borderWidth: 1,
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    marginBottom: 16,
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    gap: 12,
+  },
+  noticeText: {
+    flex: 1,
+    fontFamily: FONT_FAMILIES.serif,
+    fontSize: 14,
+  },
+  noticeButton: {
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    minHeight: 44,
+    justifyContent: "center",
+    alignItems: "center",
+  },
   topBand: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -232,6 +634,55 @@ const styles = StyleSheet.create({
     paddingVertical: 24,
     gap: 14,
   },
+  drillSection: {
+    borderTopWidth: 1,
+    paddingVertical: 24,
+    gap: 14,
+  },
+  formBlock: {
+    gap: 14,
+  },
+  fieldGroup: {
+    gap: 6,
+  },
+  fieldLabel: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
+  },
+  input: {
+    borderWidth: 1,
+    minHeight: 44,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontFamily: FONT_FAMILIES.serif,
+    fontSize: 16,
+  },
+  inputMono: {
+    borderWidth: 1,
+    minHeight: 44,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 14,
+  },
+  errorText: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
+  },
+  buttonRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    alignItems: "center",
+    gap: 10,
+  },
+  choiceButton: {
+    borderWidth: 1,
+    minHeight: 44,
+    minWidth: 72,
+    paddingHorizontal: 18,
+    justifyContent: "center",
+    alignItems: "center",
+  },
   sectionLabel: {
     fontFamily: FONT_FAMILIES.mono,
     fontSize: 11,
@@ -242,18 +693,33 @@ const styles = StyleSheet.create({
     fontSize: 18,
     lineHeight: 28,
   },
+  metaMono: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
+  },
   orderButton: {
     alignSelf: "flex-start",
     borderWidth: 1,
-    paddingHorizontal: 22,
-    minHeight: 48,
+    paddingHorizontal: 20,
+    minHeight: 44,
     justifyContent: "center",
     alignItems: "center",
   },
   orderButtonText: {
     fontFamily: FONT_FAMILIES.mono,
     fontSize: 13,
-    letterSpacing: 0.5,
+    letterSpacing: 0.4,
+  },
+  secondaryButton: {
+    borderWidth: 1,
+    paddingHorizontal: 16,
+    minHeight: 44,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  secondaryButtonText: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
   },
   navSection: {
     borderTopWidth: 1,

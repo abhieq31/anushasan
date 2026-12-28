@@ -52,6 +52,26 @@ const BASE_CSS = `
     --anushasan-on-accent: #0F100D;
   }
 }
+html[data-theme="light"] {
+  color-scheme: light;
+  --anushasan-bg: #F5F2EA;
+  --anushasan-surface: #EFECE2;
+  --anushasan-ink: #1B1B18;
+  --anushasan-muted: #54534B;
+  --anushasan-rule: #D6D1C4;
+  --anushasan-accent: #3D4F2F;
+  --anushasan-on-accent: #F5F2EA;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --anushasan-bg: #0F100D;
+  --anushasan-surface: #161814;
+  --anushasan-ink: #EFECE4;
+  --anushasan-muted: #A5A296;
+  --anushasan-rule: #2A2D26;
+  --anushasan-accent: #8FA67A;
+  --anushasan-on-accent: #0F100D;
+}
 *, *::before, *::after {
   box-sizing: border-box;
 }
