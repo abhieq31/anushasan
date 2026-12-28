@@ -1,8 +1,8 @@
 import { Link } from "expo-router";
 import { useEffect, useState } from "react";
 import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
+import { BackArrowIcon } from "../components/Icons";
 import { PageShell } from "../components/PageShell";
-import copy from "../data/copy.json";
 import { getBundledVerseSync, loadAllVerses } from "../lib/gita-loader";
 import { useAppState } from "../lib/state";
 import { FONT_FAMILIES, useTheme } from "../lib/theme";
@@ -31,47 +31,43 @@ export default function SavedScreen() {
   }, [state.bookmarks.length]);
 
   return (
-    <PageShell>
-      <View
-        style={[styles.topBand, { borderBottomColor: palette.rule }]}
-        {...(isWeb ? ({ role: "navigation", "aria-label": "Breadcrumb" } as Record<string, string>) : {})}
-      >
-        <Link href="/" style={[styles.navLink, { color: palette.accent }]} accessibilityRole="link">
-          {`← ${copy.headings.orderOfTheDay}`}
-        </Link>
+    <PageShell activeTab="home">
+      <View style={styles.topBar}>
         <Link
-          href="/search"
-          style={[styles.navLink, { color: palette.accent }]}
+          href="/"
           accessibilityRole="link"
+          accessibilityLabel="Back to Chapters"
+          style={styles.iconBtn}
         >
-          {copy.headings.search}
+          <View style={styles.iconCenter}>
+            <BackArrowIcon color={palette.ink} />
+          </View>
         </Link>
+        <Text
+          accessibilityRole="header"
+          style={[styles.title, { color: palette.ink }]}
+          {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
+        >
+          Saved Verses
+        </Text>
       </View>
 
-      <Text
-        accessibilityRole="header"
-        style={[styles.title, { color: palette.ink }]}
-        {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
-      >
-        {copy.headings.saved}
+      <Text style={[styles.meta, { color: palette.muted }]}>
+        {`${state.bookmarks.length} ${state.bookmarks.length === 1 ? "verse" : "verses"} saved`}
       </Text>
 
-      <Text style={[styles.metaMono, { color: palette.muted }]}>
-        {`${state.bookmarks.length} ${state.bookmarks.length === 1 ? "verse" : "verses"} bookmarked`}
-      </Text>
-
-      <View style={[styles.list, { borderTopColor: palette.rule }]}>
+      <View style={styles.list}>
         {state.bookmarks.length === 0 ? (
-          <View style={styles.emptyBox}>
+          <View style={[styles.emptyCard, { backgroundColor: palette.surface }]}>
             <Text style={[styles.body, { color: palette.muted }]}>
-              No verses saved yet. Tap Save on Today or in the chapter reader.
+              No verses saved yet. Tap the heart button in any verse to bookmark it.
             </Text>
           </View>
         ) : (
           state.bookmarks.map((id) => {
             const verse = verseMap?.get(id) ?? getBundledVerseSync(id) ?? null;
             return (
-              <View key={id} style={[styles.card, { borderBottomColor: palette.rule }]}>
+              <View key={id} style={[styles.card, { backgroundColor: palette.surface }]}>
                 <View style={styles.cardHeader}>
                   <Link
                     href={`/verse/${id}`}
@@ -84,7 +80,7 @@ export default function SavedScreen() {
                     accessibilityRole="button"
                     accessibilityLabel={`Remove BG ${id} from saved`}
                     onPress={() => toggleBookmark(id)}
-                    style={[styles.removeButton, { borderColor: palette.rule }]}
+                    style={[styles.removeButton, { backgroundColor: palette.surfaceElevated }]}
                   >
                     <Text style={[styles.removeText, { color: palette.muted }]}>Remove</Text>
                   </Pressable>
@@ -92,14 +88,14 @@ export default function SavedScreen() {
                 {verse ? (
                   <View style={styles.versePreview}>
                     <Text style={[styles.speakerText, { color: palette.muted }]}>
-                      {verse.speaker.toUpperCase()}
+                      {`${verse.speaker} said`}
                     </Text>
                     <Text style={[styles.body, { color: palette.ink }]}>
                       {verse.translation_en}
                     </Text>
                   </View>
                 ) : (
-                  <Text style={[styles.metaMono, { color: palette.muted }]}>Loading verse…</Text>
+                  <Text style={[styles.meta, { color: palette.muted }]}>Loading verse…</Text>
                 )}
               </View>
             );
@@ -111,42 +107,45 @@ export default function SavedScreen() {
 }
 
 const styles = StyleSheet.create({
-  topBand: {
+  topBar: {
     flexDirection: "row",
-    justifyContent: "space-between",
     alignItems: "center",
-    borderBottomWidth: 1,
-    paddingBottom: 8,
-    minHeight: 44,
-    gap: 12,
+    gap: 8,
+    minHeight: 48,
+    marginBottom: 8,
   },
-  navLink: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 13,
-    minHeight: 44,
-    paddingVertical: 12,
+  iconBtn: {
+    width: 44,
+    height: 44,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  iconCenter: {
+    width: 44,
+    height: 44,
+    alignItems: "center",
+    justifyContent: "center",
   },
   title: {
-    fontFamily: FONT_FAMILIES.serif,
-    fontSize: 30,
-    lineHeight: 38,
-    marginTop: 24,
-    marginBottom: 6,
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 26,
+    fontWeight: "600",
   },
-  metaMono: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 12,
-    marginBottom: 20,
+  meta: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 13,
+    marginBottom: 16,
   },
   list: {
-    borderTopWidth: 1,
+    gap: 12,
   },
-  emptyBox: {
-    paddingVertical: 28,
+  emptyCard: {
+    borderRadius: 16,
+    padding: 20,
   },
   card: {
-    borderBottomWidth: 1,
-    paddingVertical: 18,
+    borderRadius: 16,
+    padding: 16,
     gap: 10,
   },
   cardHeader: {
@@ -158,27 +157,29 @@ const styles = StyleSheet.create({
   refLink: {
     fontFamily: FONT_FAMILIES.mono,
     fontSize: 14,
+    fontWeight: "600",
     minHeight: 44,
     paddingVertical: 10,
   },
   removeButton: {
-    borderWidth: 1,
+    borderRadius: 999,
     minHeight: 44,
-    paddingHorizontal: 14,
+    paddingHorizontal: 16,
     justifyContent: "center",
     alignItems: "center",
   },
   removeText: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 12,
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 13,
+    fontWeight: "500",
   },
   versePreview: {
     gap: 6,
   },
   speakerText: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 11,
-    letterSpacing: 1,
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 12,
+    fontWeight: "500",
   },
   body: {
     fontFamily: FONT_FAMILIES.serif,

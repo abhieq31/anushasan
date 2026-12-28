@@ -1,123 +1,200 @@
 import { Link } from "expo-router";
 import type { ReactNode } from "react";
 import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { FONT_FAMILIES, useTheme } from "../lib/theme";
+import { CalendarIcon, HomeIcon } from "./Icons";
 
 interface PageShellProps {
   children: ReactNode;
+  activeTab?: "home" | "daily";
+  hideBottomBar?: boolean;
 }
 
-const PRIMARY_LINKS: readonly { href: "/" | "/chapters" | "/sandesh" | "/record" | "/settings"; label: string }[] = [
-  { href: "/", label: "Today" },
-  { href: "/chapters", label: "Gita" },
-  { href: "/sandesh", label: "Sandesh" },
-  { href: "/record", label: "Record" },
-  { href: "/settings", label: "Settings" },
-];
-
-export function PageShell({ children }: PageShellProps) {
+export function PageShell({ children, activeTab = "home", hideBottomBar = false }: PageShellProps) {
   const palette = useTheme();
   const isWeb = Platform.OS === "web";
+  const insets = useSafeAreaInsets();
+  const bottomInset = isWeb ? 0 : insets.bottom;
+  const topInset = isWeb ? 0 : insets.top;
 
   return (
-    <ScrollView
-      style={[styles.scroll, { backgroundColor: palette.bg }]}
-      contentContainerStyle={styles.contentContainer}
-    >
-      <View style={styles.frame}>
+    <View style={[styles.root, { backgroundColor: palette.bg, paddingTop: topInset }]}>
+      <ScrollView
+        style={[styles.scroll, { backgroundColor: palette.bg }]}
+        contentContainerStyle={[
+          styles.contentContainer,
+          { paddingBottom: (hideBottomBar ? 112 : 96) + bottomInset },
+        ]}
+      >
         <View
-          style={[styles.header, { borderBottomColor: palette.rule }]}
-          {...(isWeb
-            ? ({ role: "banner" } as Record<string, string>)
-            : {})}
-        >
-          <Link href="/" accessibilityRole="link" style={styles.brandLink}>
-            <Text style={[styles.brand, { color: palette.ink }]}>ANUSHASAN</Text>
-          </Link>
-          <View
-            style={styles.nav}
-            {...(isWeb
-              ? ({ role: "navigation", "aria-label": "Primary" } as Record<string, string>)
-              : {})}
-          >
-            {PRIMARY_LINKS.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                accessibilityRole="link"
-                style={[styles.navItem, { color: palette.muted }]}
-              >
-                {item.label}
-              </Link>
-            ))}
-          </View>
-        </View>
-
-        <View
-          style={[styles.main, isWeb ? styles.mainWeb : undefined]}
+          style={[styles.frame, isWeb ? styles.mainWeb : undefined]}
           accessibilityRole={isWeb ? undefined : "none"}
           {...(isWeb ? ({ role: "main" } as Record<string, string>) : {})}
         >
           {children}
         </View>
-      </View>
-    </ScrollView>
+      </ScrollView>
+
+      {!hideBottomBar ? (
+        <View
+          style={[
+            styles.tabBarOuter,
+            isWeb ? styles.tabBarWeb : undefined,
+            {
+              backgroundColor: palette.bg,
+              borderTopColor: palette.rule,
+              paddingBottom: Math.max(8, bottomInset),
+            },
+          ]}
+          {...(isWeb
+            ? ({ role: "navigation", "aria-label": "Main navigation" } as Record<string, string>)
+            : { accessibilityRole: "tablist" })}
+        >
+          <View style={styles.tabBarInner}>
+            <Link
+              href="/"
+              accessibilityRole="link"
+              accessibilityLabel="Home"
+              {...(isWeb && activeTab === "home"
+                ? ({ "aria-current": "page" } as Record<string, string>)
+                : {})}
+              style={styles.tabLink}
+            >
+              <View style={styles.tabItem}>
+                <View
+                  style={[
+                    styles.tabPill,
+                    {
+                      backgroundColor:
+                        activeTab === "home" ? palette.surfaceElevated : "transparent",
+                    },
+                  ]}
+                >
+                  <HomeIcon
+                    color={activeTab === "home" ? palette.ink : palette.muted}
+                    filled={activeTab === "home"}
+                  />
+                </View>
+                <Text
+                  style={[
+                    styles.tabLabel,
+                    {
+                      color: activeTab === "home" ? palette.ink : palette.muted,
+                      fontWeight: activeTab === "home" ? "600" : "400",
+                    },
+                  ]}
+                >
+                  Home
+                </Text>
+              </View>
+            </Link>
+
+            <Link
+              href="/daily"
+              accessibilityRole="link"
+              accessibilityLabel="Daily"
+              {...(isWeb && activeTab === "daily"
+                ? ({ "aria-current": "page" } as Record<string, string>)
+                : {})}
+              style={styles.tabLink}
+            >
+              <View style={styles.tabItem}>
+                <View
+                  style={[
+                    styles.tabPill,
+                    {
+                      backgroundColor:
+                        activeTab === "daily" ? palette.surfaceElevated : "transparent",
+                    },
+                  ]}
+                >
+                  <CalendarIcon
+                    color={activeTab === "daily" ? palette.ink : palette.muted}
+                    filled={activeTab === "daily"}
+                  />
+                </View>
+                <Text
+                  style={[
+                    styles.tabLabel,
+                    {
+                      color: activeTab === "daily" ? palette.ink : palette.muted,
+                      fontWeight: activeTab === "daily" ? "600" : "400",
+                    },
+                  ]}
+                >
+                  Daily
+                </Text>
+              </View>
+            </Link>
+          </View>
+        </View>
+      ) : null}
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
+  root: {
+    flex: 1,
+    minHeight: "100%",
+  },
   scroll: {
     flex: 1,
   },
   contentContainer: {
     flexGrow: 1,
     alignItems: "center",
-    paddingHorizontal: 20,
+    paddingHorizontal: 16,
     paddingTop: 12,
-    paddingBottom: 64,
   },
   frame: {
     width: "100%",
-    maxWidth: 720,
-  },
-  header: {
-    flexDirection: "row",
-    flexWrap: "wrap",
-    justifyContent: "space-between",
-    alignItems: "center",
-    borderBottomWidth: 1,
-    paddingBottom: 6,
-    marginBottom: 22,
-    gap: 4,
-  },
-  brandLink: {
-    minHeight: 44,
-    justifyContent: "center",
-    paddingRight: 12,
-    paddingVertical: 10,
-  },
-  brand: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 12,
-    letterSpacing: 2.2,
-  },
-  nav: {
-    flexDirection: "row",
-    flexWrap: "wrap",
-    alignItems: "center",
-    gap: 4,
-  },
-  navItem: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 12,
-    minHeight: 44,
-    paddingHorizontal: 8,
-    paddingVertical: 12,
-  },
-  main: {
-    width: "100%",
+    maxWidth: 680,
   },
   mainWeb: {
     minHeight: "100%",
+  },
+  tabBarOuter: {
+    borderTopWidth: 1,
+    paddingTop: 8,
+    width: "100%",
+    alignItems: "center",
+  },
+  tabBarWeb: {
+    position: "fixed" as "absolute",
+    bottom: 0,
+    left: 0,
+    right: 0,
+    zIndex: 40,
+  },
+  tabBarInner: {
+    width: "100%",
+    maxWidth: 680,
+    flexDirection: "row",
+    justifyContent: "space-around",
+    alignItems: "center",
+  },
+  tabLink: {
+    minWidth: 96,
+    minHeight: 52,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  tabItem: {
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 4,
+  },
+  tabPill: {
+    width: 60,
+    height: 32,
+    borderRadius: 16,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  tabLabel: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 12,
   },
 });

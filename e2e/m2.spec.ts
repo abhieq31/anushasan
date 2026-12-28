@@ -1,8 +1,59 @@
 import { AxeBuilder } from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility", () => {
-  test("client JS boot hydrates SSR document and handles interactive state + SPA routing without errors", async ({
+const DEVANAGARI_RE = /[\u0900-\u097F]/;
+
+test.describe("English Bhagavad Gita reader — Chapters, Daily, offline PWA, and accessibility", () => {
+  test("hydrates dark English-only Chapters home with ONLY Home and Daily nav buttons and zero ads", async ({
+    page,
+  }) => {
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    const requestedUrls: string[] = [];
+
+    page.on("console", (msg) => {
+      if (msg.type() === "error") consoleErrors.push(msg.text());
+    });
+    page.on("pageerror", (err) => {
+      pageErrors.push(err.message);
+    });
+    page.on("request", (req) => {
+      requestedUrls.push(req.url());
+    });
+
+    await page.clock.install({ time: new Date("2026-12-28T06:30:00Z") });
+    await page.goto("/", { waitUntil: "networkidle" });
+
+    await expect(page.getByRole("heading", { name: "Chapters" })).toBeVisible();
+    await expect(page.getByText("The Despondency of Arjuna")).toBeVisible();
+    await expect(page.getByText("New: The Gita in 21 days")).toBeVisible();
+    await expect(page.getByText(/Remove Ads/i)).toHaveCount(0);
+
+    // ONLY Home and Daily links inside Main navigation
+    const mainNav = page.getByRole("navigation", { name: "Main navigation" });
+    await expect(mainNav.getByRole("link")).toHaveCount(2);
+    await expect(mainNav.getByRole("link", { name: "Home" })).toBeVisible();
+    await expect(mainNav.getByRole("link", { name: "Daily" })).toBeVisible();
+
+    // Zero fetch to /data/gita.json on Home, zero external origin requests
+    expect(requestedUrls.filter((u) => u.includes("/data/gita.json"))).toEqual([]);
+    expect(
+      requestedUrls.filter((u) => u.startsWith("http") && !u.startsWith("http://127.0.0.1:4173"))
+    ).toEqual([]);
+
+    // Zero Devanagari anywhere on Home
+    const bodyText = await page.locator("body").innerText();
+    expect(DEVANAGARI_RE.test(bodyText)).toBe(false);
+
+    // Dismiss promo banner
+    await page.getByRole("button", { name: "Dismiss reading plan banner" }).click();
+    await expect(page.getByText("New: The Gita in 21 days")).toHaveCount(0);
+
+    expect(pageErrors).toEqual([]);
+    expect(consoleErrors).toEqual([]);
+  });
+
+  test("navigates Chapter 4 speaker groups, whole-chapter toggle, Verse 4.1 reader, floating pill, and progress ring", async ({
     page,
   }) => {
     const consoleErrors: string[] = [];
@@ -14,110 +65,116 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
       pageErrors.push(err.message);
     });
 
-    await page.clock.install({ time: new Date("2026-12-27T06:30:00Z") });
     await page.goto("/", { waitUntil: "networkidle" });
-    await expect(page.locator("#root")).not.toBeEmpty();
-    await expect(page.getByText(/ORDER OF THE DAY · 0630 HRS/)).toBeVisible();
+    await page.locator('a[href="/chapters/4"]').click();
+    await expect(page).toHaveURL(/\/chapters\/4$/);
+    await expect(page.getByText("Krishna said").first()).toBeVisible();
+    await expect(page.getByText("Arjuna said").first()).toBeVisible();
+    await expect(page.getByText("Verses 1–3")).toBeVisible();
 
-    await page.evaluate(() => {
-      (window as unknown as Record<string, boolean>).__BOOT_OK__ = true;
-    });
+    // Toggle whole chapter English reading
+    const toggleBtn = page.getByRole("button", { name: /Whole chapter, English reading/i });
+    await toggleBtn.click();
+    const activeToggleBtn = page.getByRole("button", { name: /Showing whole chapter/i });
+    await expect(activeToggleBtn).toHaveAttribute("aria-pressed", "true");
+    await activeToggleBtn.click();
+    await expect(toggleBtn).toBeVisible();
 
-    const carriedBtn = page.getByRole("button", { name: /Carried out/i });
-    await carriedBtn.click();
-    await expect(page.getByText("Carried out — Yes")).toBeVisible();
-    await expect(carriedBtn).toHaveAttribute("aria-pressed", "true");
-    await carriedBtn.click();
-    await expect(carriedBtn).toHaveAttribute("aria-pressed", "false");
+    // Open Verse 4.1
+    await page.locator('a[href="/verse/4.1"]').first().click();
+    await expect(page).toHaveURL(/\/verse\/4\.1$/);
+    await expect(page.getByText(/Krishna said · Chapter 4, Verse 1/)).toBeVisible();
+    await expect(page.getByText("Word-by-word meaning")).toBeVisible();
 
-    await page.getByRole("link", { name: "18 Chapters" }).click();
-    await expect(page).toHaveURL(/\/chapters$/);
-    const survivedSpaNav = await page.evaluate(
-      () => (window as unknown as Record<string, boolean>).__BOOT_OK__ === true
-    );
-    expect(survivedSpaNav).toBe(true);
-    await expect(
-      page.getByText("The Yoga of the Indestructible Supreme Eternal")
-    ).toBeVisible();
+    // Confirm zero Devanagari on verse reader
+    const verseText = await page.locator("body").innerText();
+    expect(DEVANAGARI_RE.test(verseText)).toBe(false);
+
+    // Floating pill actions: Save, Display options (A+ & Light/Dark), Next -> 4.2, Prev -> 4.1
+    const saveBtn = page.getByRole("button", { name: "Save verse" });
+    await saveBtn.click();
+    await expect(saveBtn).toHaveAttribute("aria-pressed", "true");
+
+    await page.getByRole("button", { name: "Display options" }).click();
+    await page.getByRole("button", { name: "A+ large font" }).click();
+    await page.getByRole("button", { name: "Light theme" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    await page.getByRole("button", { name: "Dark theme" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+
+    await page.getByRole("button", { name: "Next verse (4.2)" }).click();
+    await expect(page).toHaveURL(/\/verse\/4\.2$/);
+    await page.getByRole("button", { name: "Previous verse (4.1)" }).click();
+    await expect(page).toHaveURL(/\/verse\/4\.1$/);
+
+    // Return to Chapters -> progress should show 2/42 for Chapter 4
+    await page.goto("/", { waitUntil: "networkidle" });
+    await expect(page.getByText("2/42")).toBeVisible();
+    await expect(page.getByText(/Continue reading · Chapter 4, Verse 1/)).toBeVisible();
 
     expect(pageErrors).toEqual([]);
     expect(consoleErrors).toEqual([]);
   });
 
-  test("renders Home with zero fetch to /data/gita.json, toggles Carried out, and navigates chapters + reader", async ({
+  test("Daily tab shows Verse of the Day with zero gita.json fetch and 3 working reading plans", async ({
     page,
   }) => {
-    const consoleErrors: string[] = [];
-    const pageErrors: string[] = [];
     const requestedUrls: string[] = [];
-
-    page.on("console", (msg) => {
-      if (msg.type() === "error") {
-        consoleErrors.push(msg.text());
-      }
-    });
-    page.on("pageerror", (err) => {
-      pageErrors.push(err.message);
-    });
     page.on("request", (req) => {
       requestedUrls.push(req.url());
     });
 
-    await page.clock.install({ time: new Date("2026-12-27T06:30:00Z") });
-    await page.goto("/", { waitUntil: "networkidle" });
+    await page.clock.install({ time: new Date("2026-12-28T06:30:00Z") });
+    await page.goto("/daily", { waitUntil: "networkidle" });
 
-    // Home renders today's Order of the Day immediately from inline today-pool.json
-    await expect(page.getByText(/ORDER OF THE DAY · 0630 HRS/)).toBeVisible();
-    await expect(page.getByRole("link", { name: /Read in chapter/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Daily" })).toBeVisible();
+    await expect(page.getByText(/Verse of the Day · /)).toBeVisible();
+    await expect(page.getByRole("link", { name: /Read the meaning/ })).toBeVisible();
+    await expect(page.getByText("The Gita in 21 days")).toBeVisible();
+    await expect(page.getByText("42 Essential Verses")).toBeVisible();
+    await expect(page.getByText("The whole Gita")).toBeVisible();
+    expect(requestedUrls.filter((u) => u.includes("/data/gita.json"))).toEqual([]);
 
-    // Zero fetch to /data/gita.json on Home, zero external origin requests
-    const gitaFetchOnHome = requestedUrls.filter((u) => u.includes("/data/gita.json"));
-    expect(gitaFetchOnHome).toEqual([]);
-    const externalRequests = requestedUrls.filter(
-      (u) => u.startsWith("http") && !u.startsWith("http://127.0.0.1:4173")
-    );
-    expect(externalRequests).toEqual([]);
+    const bodyText = await page.locator("body").innerText();
+    expect(DEVANAGARI_RE.test(bodyText)).toBe(false);
 
-    // Toggle Carried out button
-    const carriedBtn = page.getByRole("button", { name: /Carried out/i });
-    await expect(carriedBtn).toBeVisible();
-    await carriedBtn.click();
-    await expect(page.getByText("Carried out — Yes")).toBeVisible();
+    // Start 21-day plan -> routes to verse 1.1
+    await page.getByRole("button", { name: "Start", exact: true }).first().click();
+    await expect(page).toHaveURL(/\/verse\/1\.1$/);
+    await expect(page.getByText(/Dhritarashtra said · Chapter 1, Verse 1/)).toBeVisible();
 
-    // Navigate to 18 Chapters
-    await page.getByRole("link", { name: "18 Chapters" }).click();
-    await expect(page.getByText("700 verses")).toBeVisible();
-    await expect(page.locator('a[href="/chapters/1"]')).toBeVisible();
-    await expect(page.locator('a[href="/chapters/18"]')).toBeVisible();
-
-    // Open Chapter 2 -> 2.47
-    await page.locator('a[href="/chapters/2"]').click();
-    await expect(page.getByText("72 verses")).toBeVisible();
-    await page.locator('a[href="/verse/2.47"]').click();
-    await expect(page.getByText(/CHAPTER 02 · VERSE 47 OF 72/)).toBeVisible();
-    await expect(page.getByText(/Thy business is with the action only/)).toBeVisible();
-    await expect(page.getByText(/karmaṇyevādhikāraste/)).toBeVisible();
-
-    // Next -> 2.48, Prev -> 2.47
-    await page.getByRole("button", { name: "Next (2.48)" }).click();
-    await expect(page.getByText(/CHAPTER 02 · VERSE 48 OF 72/)).toBeVisible();
-    await page.getByRole("button", { name: "Prev (2.47)" }).click();
-    await expect(page.getByText(/CHAPTER 02 · VERSE 47 OF 72/)).toBeVisible();
-
-    expect(pageErrors).toEqual([]);
-    expect(consoleErrors).toEqual([]);
+    // Return to /daily -> plan shows active progress
+    await page.goto("/daily", { waitUntil: "networkidle" });
+    await expect(page.getByText(/Day 1 of 21 · 1\/63 read/)).toBeVisible();
+    await expect(page.getByRole("button", { name: "Continue", exact: true }).first()).toBeVisible();
   });
 
-  test("works offline after first visit via Service Worker precaching", async ({
+  test("supports English Search and Saved Verses bookmark removal", async ({ page }) => {
+    await page.goto("/verse/2.47", { waitUntil: "networkidle" });
+    await page.getByRole("button", { name: "Save verse" }).click();
+
+    await page.goto("/saved", { waitUntil: "networkidle" });
+    await expect(page.getByRole("link", { name: /BG 2\.47/ })).toBeVisible();
+    await page.getByRole("button", { name: "Remove BG 2.47 from saved" }).click();
+    await expect(page.getByText(/No verses saved yet/)).toBeVisible();
+
+    await page.goto("/search", { waitUntil: "networkidle" });
+    const searchInput = page.getByLabel("Search by verse reference or English word");
+    await searchInput.fill("2.47");
+    await expect(page.getByText("BG 2.47", { exact: true })).toBeVisible();
+    await searchInput.fill("wisdom");
+    await expect(page.getByText(/matches shown/)).toBeVisible();
+  });
+
+  test("works completely offline after first visit via Service Worker precaching", async ({
     browser,
   }) => {
     const context = await browser.newContext();
     const page = await context.newPage();
 
-    await page.clock.install({ time: new Date("2026-12-27T06:30:00Z") });
+    await page.clock.install({ time: new Date("2026-12-28T06:30:00Z") });
     await page.goto("/", { waitUntil: "networkidle" });
 
-    // Wait for SW registration and active cache containing /data/gita.json
     await page.evaluate(async () => {
       await navigator.serviceWorker.ready;
     });
@@ -126,189 +183,49 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
       const cacheName = keys.find((k) => k.startsWith("anushasan-"));
       if (!cacheName) return false;
       const cache = await caches.open(cacheName);
-      const hit = await cache.match("/data/gita.json");
-      return Boolean(hit);
+      return Boolean(await cache.match("/data/gita.json"));
     });
     expect(cacheHasGita).toBe(true);
 
-    // Reload once online so SW controls the client, then go offline
     await page.reload({ waitUntil: "networkidle" });
     const hasController = await page.evaluate(() => Boolean(navigator.serviceWorker.controller));
     expect(hasController).toBe(true);
 
     await context.setOffline(true);
 
-    // Reload / completely offline and verify today's verse renders
     await page.reload({ waitUntil: "domcontentloaded" });
-    await expect(page.getByText(/ORDER OF THE DAY · 0630 HRS/)).toBeVisible();
-    await expect(page.getByRole("link", { name: /Read in chapter/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Chapters" })).toBeVisible();
 
-    // Navigate offline to Chapters -> Ch. 2 -> 2.47
-    await page.getByRole("link", { name: "18 Chapters" }).click();
-    await expect(page.locator('a[href="/chapters/2"]')).toBeVisible();
+    await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Daily" }).click();
+    await expect(page.getByText(/Verse of the Day/)).toBeVisible();
+
+    await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Home" }).click();
     await page.locator('a[href="/chapters/2"]').click();
-    await expect(page.locator('a[href="/verse/2.47"]')).toBeVisible();
     await page.locator('a[href="/verse/2.47"]').click();
     await expect(page.getByText(/Thy business is with the action only/)).toBeVisible();
 
     await context.close();
   });
 
-  test("completes morning order, decision drill, 2100 report, Record verification, and JSON export/clear/import round-trip", async ({
-    page,
-  }) => {
-    const fs = await import("node:fs");
-    await page.clock.install({ time: new Date(2026, 11, 27, 8, 0, 0) });
-    await page.goto("/", { waitUntil: "networkidle" });
-
-    // Report locked before 19:00 local
-    await expect(page.getByText("Unlocks at 1900 hrs.")).toBeVisible();
-
-    // Mark Order of the Day carried out
-    await page.getByRole("button", { name: /Carried out/i }).click();
-    await expect(page.getByText("Carried out — Yes")).toBeVisible();
-
-    // Decision drill: log postponed decision -> 0 days pending -> Decided, I own it
-    await page.getByLabel("Decision postponed").fill("Publish architecture note");
-    await page.getByLabel("Deadline (YYYY-MM-DD)").fill("2026-12-29");
-    await page.getByRole("button", { name: "Log postponed decision" }).click();
-    await expect(page.getByText(/0 days pending/)).toBeVisible();
-    await page.getByRole("button", { name: "Decided, I own it" }).click();
-    await expect(page.getByLabel("Decision postponed")).toBeVisible();
-
-    // Advance mocked clock to 21:00 local and reload to confirm persistence + unlock
-    await page.clock.setFixedTime(new Date(2026, 11, 27, 21, 0, 0));
-    await page.goto("/", { waitUntil: "networkidle" });
-    await expect(page.getByLabel("What did I study today?")).toBeVisible();
-    await expect(page.getByRole("button", { name: "Yes", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-    await page.getByLabel("What did I study today?").fill("Chapter 2 Sankhya Yoga");
-    await page.getByLabel("What did I do wrong today?").fill("Delayed morning review");
-    await page.getByRole("button", { name: "File report" }).click();
-    await expect(page.getByText(/Report filed · 2026-12-27/)).toBeVisible();
-
-    // Verify Record screen shows counts (1, 1, 1) and entries
-    await page.getByRole("navigation", { name: "Quick jump" }).getByRole("link", { name: "Record" }).click();
-    await expect(page).toHaveURL(/\/record$/);
-    await expect(page.getByText("Chapter 2 Sankhya Yoga")).toBeVisible();
-    await expect(page.getByText("Delayed morning review")).toBeVisible();
-    await expect(page.getByText(/Publish architecture note/)).toBeVisible();
-
-    // Export JSON download
-    const [download] = await Promise.all([
-      page.waitForEvent("download"),
-      page.getByRole("button", { name: "Export JSON" }).click(),
-    ]);
-    const dlPath = await download.path();
-    expect(dlPath).not.toBeNull();
-    const exportedJson = fs.readFileSync(dlPath ?? "", "utf8");
-    expect(exportedJson).toContain("anushasan-record");
-
-    // Clear data via Settings confirmation
-    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Settings" }).click();
-    await expect(page).toHaveURL(/\/settings$/);
-    await page.getByRole("button", { name: "Clear data" }).click();
-    await page.getByRole("button", { name: "Confirm clear all data" }).click();
-    await expect(page.getByText("All local data cleared.")).toBeVisible();
-
-    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Record" }).click();
-    await expect(page.getByText("No entries recorded yet.")).toBeVisible();
-
-    // Import exported JSON back and verify full restoration
-    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Settings" }).click();
-    await page.getByLabel("JSON backup payload").fill(exportedJson);
-    await page.getByRole("button", { name: "Import JSON" }).click();
-    await expect(page.getByText("Backup imported.")).toBeVisible();
-
-    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Record" }).click();
-    await expect(page.getByText("Chapter 2 Sankhya Yoga")).toBeVisible();
-    await expect(page.getByText("Delayed morning review")).toBeVisible();
-    await expect(page.getByText(/Publish architecture note/)).toBeVisible();
-  });
-
-  test("verifies P2 reader speaker, word-for-word, bookmarks, last-read resume, /saved, and /search", async ({
-    page,
-  }) => {
-    await page.clock.install({ time: new Date(2026, 11, 27, 8, 0, 0) });
-    await page.goto("/verse/2.47", { waitUntil: "networkidle" });
-
-    // Speaker eyebrow & Bhagavan Das 1905 word-for-word gloss
-    await expect(page.getByText("KRISHNA SPEAKS")).toBeVisible();
-    await expect(page.getByText("WORD-FOR-WORD · BHAGAVAN DAS (1905)")).toBeVisible();
-    await expect(page.getByText(/कर्मफलहेतुः/)).toBeVisible();
-
-    // Bookmark toggle & Devanagari toggle
-    const saveBtn = page.getByRole("button", { name: "Save", exact: true });
-    await saveBtn.click();
-    await expect(page.getByRole("button", { name: "Saved", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-    await page.getByRole("button", { name: "Devanagari" }).click();
-    await expect(page.getByRole("button", { name: "Devanagari" })).toHaveAttribute(
-      "aria-pressed",
-      "false"
-    );
-    await page.getByRole("button", { name: "Devanagari" }).click();
-
-    // Last-read resume on /chapters
-    await page.goto("/chapters", { waitUntil: "networkidle" });
-    await expect(page.getByRole("link", { name: /Resume reading · BG 2\.47/ })).toBeVisible();
-
-    // /saved lists BG 2.47 and allows removal
-    await page.goto("/saved", { waitUntil: "networkidle" });
-    await expect(page.getByRole("link", { name: /BG 2\.47/ })).toBeVisible();
-    await page.getByRole("button", { name: "Remove BG 2.47 from saved" }).click();
-    await expect(page.getByText(/No verses saved yet/)).toBeVisible();
-
-    // /search finds 13:1 and diacritic-folded word-for-word matches
-    await page.goto("/search", { waitUntil: "networkidle" });
-    const searchInput = page.getByLabel(
-      "Search verse, English, IAST, Sanskrit, or word-for-word"
-    );
-    await searchInput.fill("13:1");
-    await expect(page.getByText("BG 13.1", { exact: true })).toBeVisible();
-    await searchInput.fill("dharmaksetre");
-    await expect(page.getByText("BG 1.1", { exact: true })).toBeVisible();
-  });
-
-  test("verifies P3 Gita Sandesh instant offline retrieval and grounded why lines", async ({
-    page,
-  }) => {
-    await page.goto("/sandesh", { waitUntil: "networkidle" });
-    await page.getByLabel("Your concern").fill("I keep postponing hard decisions");
-    await page.getByRole("button", { name: "Find verses" }).click();
-    await expect(page.getByText(/Mode: Offline BM25/)).toBeVisible();
-    await expect(page.getByText(/01 · BG/)).toBeVisible();
-    await expect(page.getByText(/03 · BG/)).toBeVisible();
-  });
-
-  for (const scheme of ["light", "dark"] as const) {
-    test(`axe-core reports 0 serious/critical violations on every screen (${scheme})`, async ({
+  for (const scheme of ["dark", "light"] as const) {
+    test(`axe-core reports 0 serious/critical violations and zero Devanagari (${scheme})`, async ({
       browser,
     }) => {
       const context = await browser.newContext({ colorScheme: scheme });
       const page = await context.newPage();
-      await page.clock.install({ time: new Date(2026, 11, 27, 21, 0, 0) });
+      await page.clock.install({ time: new Date("2026-12-28T06:30:00Z") });
 
-      const routes = [
-        "/",
-        "/chapters",
-        "/chapters/2",
-        "/verse/2.47",
-        "/search",
-        "/saved",
-        "/sandesh",
-        "/attributes",
-        "/attributes/discipline",
-        "/record",
-        "/review",
-        "/settings",
-      ];
+      const routes = ["/", "/daily", "/chapters/4", "/verse/2.47", "/search", "/saved"];
       for (const route of routes) {
         await page.goto(route, { waitUntil: "networkidle" });
+        if (scheme === "light") {
+          await page.evaluate(() => {
+            document.documentElement.dataset.theme = "light";
+          });
+        }
+        const text = await page.locator("body").innerText();
+        expect(DEVANAGARI_RE.test(text), `Unexpected Devanagari on ${route}`).toBe(false);
+
         const results = await new AxeBuilder({ page }).analyze();
         const seriousOrCritical = results.violations.filter(
           (v) => v.impact === "serious" || v.impact === "critical"

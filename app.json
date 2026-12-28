@@ -1,20 +1,21 @@
 {
   "expo": {
-    "name": "Anushasan",
+    "name": "Bhagavad Gita",
     "slug": "anushasan",
-    "version": "0.1.0",
+    "version": "1.0.0",
     "scheme": "anushasan",
     "orientation": "portrait",
-    "userInterfaceStyle": "automatic",
-    "backgroundColor": "#F5F2EA",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "icon": "./public/icons/icon-512.png",
     "platforms": ["ios", "android", "web"],
     "web": {
       "bundler": "metro",
       "output": "static",
-      "name": "Anushasan",
-      "shortName": "Anushasan",
-      "backgroundColor": "#F5F2EA",
-      "themeColor": "#384B2A"
+      "name": "Bhagavad Gita",
+      "shortName": "Bhagavad Gita",
+      "backgroundColor": "#000000",
+      "themeColor": "#000000"
     },
     "ios": {
       "bundleIdentifier": "com.abhieq31.anushasan",
@@ -23,7 +24,8 @@
     "android": {
       "package": "com.abhieq31.anushasan",
       "adaptiveIcon": {
-        "backgroundColor": "#F5F2EA"
+        "foregroundImage": "./public/icons/icon-512.png",
+        "backgroundColor": "#000000"
       }
     },
     "plugins": ["expo-router"]

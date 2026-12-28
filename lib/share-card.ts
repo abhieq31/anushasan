@@ -8,7 +8,7 @@ export interface ShareVerseCardInput {
 }
 
 export async function shareVerseCard(input: ShareVerseCardInput): Promise<string> {
-  const message = `${input.eyebrow}\n\n${input.verse.sanskrit}\n\n${input.verse.translation_en}\n\n— Bhagavad Gita ${input.verse.id} (Anushasan)`;
+  const message = `${input.verse.speaker} said:\n\n"${input.verse.translation_en}"\n\n— Bhagavad Gita ${input.verse.chapter}.${input.verse.verse} (${input.eyebrow})`;
   await Share.share({ message });
   return "Shared verse text.";
 }

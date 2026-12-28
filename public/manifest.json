@@ -1,12 +1,12 @@
 {
-  "name": "Anushasan — Gita for Discipline",
-  "short_name": "Anushasan",
-  "description": "Free, offline daily Bhagavad Gita study and discipline tracker.",
+  "name": "Bhagavad Gita — Daily English Reader",
+  "short_name": "Bhagavad Gita",
+  "description": "Free, ad-free, offline Bhagavad Gita reader in English with daily verses and reading plans.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#F5F2EA",
-  "theme_color": "#384B2A",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
     {
       "src": "/icons/icon-192.png",

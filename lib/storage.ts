@@ -60,9 +60,9 @@ export function createDefaultSettings(): UserSettings {
     reveilleTime: "0630",
     reportTime: "2100",
     fontScale: "md",
-    showSanskrit: true,
-    showTransliteration: true,
-    themePreference: "system",
+    showSanskrit: false,
+    showTransliteration: false,
+    themePreference: "dark",
     notificationsEnabled: false,
   };
 }
@@ -74,6 +74,9 @@ export function createDefaultAppState(): AppStateV1 {
     activeDecision: null,
     decisionsLog: [],
     bookmarks: [],
+    readVerses: [],
+    activePlanIds: [],
+    dismissedHomeBanner: false,
     lastReadVerseId: null,
     settings: createDefaultSettings(),
   };
@@ -252,6 +255,33 @@ export function migrateAppState(input: unknown): AppStateV1 {
     }
   }
 
+  const readVersesSet = new Set<string>();
+  if (input.readVerses !== undefined) {
+    if (!Array.isArray(input.readVerses)) {
+      throw new StorageCorruptionError("readVerses must be an array");
+    }
+    for (const item of input.readVerses) {
+      if (typeof item === "string" && item.trim().length > 0) {
+        readVersesSet.add(item);
+      }
+    }
+  }
+
+  const activePlanIdsSet = new Set<string>();
+  if (input.activePlanIds !== undefined) {
+    if (!Array.isArray(input.activePlanIds)) {
+      throw new StorageCorruptionError("activePlanIds must be an array");
+    }
+    for (const item of input.activePlanIds) {
+      if (typeof item === "string" && item.trim().length > 0) {
+        activePlanIdsSet.add(item);
+      }
+    }
+  }
+
+  const dismissedHomeBanner =
+    typeof input.dismissedHomeBanner === "boolean" ? input.dismissedHomeBanner : false;
+
   const lastReadVerseId =
     typeof input.lastReadVerseId === "string" && input.lastReadVerseId.trim().length > 0
       ? input.lastReadVerseId
@@ -263,6 +293,9 @@ export function migrateAppState(input: unknown): AppStateV1 {
     activeDecision,
     decisionsLog,
     bookmarks: [...bookmarksSet],
+    readVerses: [...readVersesSet],
+    activePlanIds: [...activePlanIdsSet],
+    dismissedHomeBanner,
     lastReadVerseId,
     settings: normalizeSettings(input.settings),
   };

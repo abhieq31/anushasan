@@ -35,12 +35,19 @@ function createMemoryStore(initial: Record<string, string> = {}): KeyValueStore 
 }
 
 describe("storage v1 — migration, corruption recovery, export/import round-trip", () => {
-  it("returns default v1 state when store is empty", async () => {
+  it("returns default v1 state when store is empty (dark English-only defaults)", async () => {
     const store = createMemoryStore();
     const res = await loadAppState(store);
     assert.equal(res.hadStoredData, false);
     assert.equal(res.recoveredFromCorruption, false);
-    assert.deepEqual(res.state, createDefaultAppState());
+    const defaults = createDefaultAppState();
+    assert.deepEqual(res.state, defaults);
+    assert.equal(defaults.settings.themePreference, "dark");
+    assert.equal(defaults.settings.showSanskrit, false);
+    assert.equal(defaults.settings.showTransliteration, false);
+    assert.deepEqual(defaults.readVerses, []);
+    assert.deepEqual(defaults.activePlanIds, []);
+    assert.equal(defaults.dismissedHomeBanner, false);
   });
 
   it("saves and reloads canonical v1 state", async () => {
@@ -55,6 +62,9 @@ describe("storage v1 — migration, corruption recovery, export/import round-tri
       wrongToday: "Delayed reply",
       reportSubmittedAt: "2026-12-27T15:30:00.000Z",
     };
+    state.readVerses = ["1.1", "2.47"];
+    state.activePlanIds = ["gita-21-days"];
+    state.dismissedHomeBanner = true;
     await saveAppState(state, store);
     const loaded = await loadAppState(store);
     assert.equal(loaded.hadStoredData, true);
@@ -62,7 +72,7 @@ describe("storage v1 — migration, corruption recovery, export/import round-tri
     assert.deepEqual(loaded.state, state);
   });
 
-  it("migrates legacy v0 / unversioned objects into canonical v1", () => {
+  it("migrates legacy v0 / unversioned objects and earlier v1 objects missing new fields", () => {
     const migrated = migrateAppState({
       records: {
         "2026-12-20": {
@@ -75,7 +85,7 @@ describe("storage v1 — migration, corruption recovery, export/import round-tri
       settings: {
         reveilleTime: "0545",
         reportTime: "9999",
-        themePreference: "dark",
+        themePreference: "light",
       },
     });
     assert.equal(migrated.schemaVersion, 1);
@@ -84,8 +94,23 @@ describe("storage v1 — migration, corruption recovery, export/import round-tri
     assert.equal(migrated.daily["2026-12-20"]?.reportSubmittedAt, null);
     assert.equal(migrated.settings.reveilleTime, "0545");
     assert.equal(migrated.settings.reportTime, "2100");
-    assert.equal(migrated.settings.themePreference, "dark");
+    assert.equal(migrated.settings.themePreference, "light");
     assert.equal(migrated.settings.fontScale, "md");
+    assert.equal(migrated.settings.showSanskrit, false);
+    assert.equal(migrated.settings.showTransliteration, false);
+    assert.deepEqual(migrated.readVerses, []);
+    assert.deepEqual(migrated.activePlanIds, []);
+    assert.equal(migrated.dismissedHomeBanner, false);
+
+    const deduped = migrateAppState({
+      schemaVersion: 1,
+      readVerses: ["2.47", "2.47", "", "4.1"],
+      activePlanIds: ["whole-gita", "whole-gita"],
+      dismissedHomeBanner: true,
+    });
+    assert.deepEqual(deduped.readVerses, ["2.47", "4.1"]);
+    assert.deepEqual(deduped.activePlanIds, ["whole-gita"]);
+    assert.equal(deduped.dismissedHomeBanner, true);
   });
 
   it("recovers from corrupted JSON and invalid shapes without throwing", async () => {
@@ -93,7 +118,10 @@ describe("storage v1 — migration, corruption recovery, export/import round-tri
     const r1 = await loadAppState(badJsonStore);
     assert.equal(r1.recoveredFromCorruption, true);
     assert.deepEqual(r1.state, createDefaultAppState());
-    assert.deepEqual(JSON.parse(badJsonStore.data.get(STORAGE_KEY) ?? "{}"), createDefaultAppState());
+    assert.deepEqual(
+      JSON.parse(badJsonStore.data.get(STORAGE_KEY) ?? "{}"),
+      createDefaultAppState()
+    );
 
     const arrayStore = createMemoryStore({ [STORAGE_KEY]: "[1, 2, 3]" });
     const r2 = await loadAppState(arrayStore);
@@ -101,6 +129,7 @@ describe("storage v1 — migration, corruption recovery, export/import round-tri
     assert.deepEqual(r2.state, createDefaultAppState());
 
     assert.throws(() => migrateAppState({ schemaVersion: 99 }), StorageCorruptionError);
+    assert.throws(() => migrateAppState({ schemaVersion: 1, readVerses: "bad" }), StorageCorruptionError);
   });
 
   it("round-trips export -> clear -> import with zero loss", async () => {
@@ -144,12 +173,15 @@ describe("storage v1 — migration, corruption recovery, export/import round-tri
         },
       ],
       bookmarks: ["2.47", "18.63"],
+      readVerses: ["1.1", "2.47", "4.1"],
+      activePlanIds: ["gita-21-days", "essential-42"],
+      dismissedHomeBanner: true,
       lastReadVerseId: "2.48",
       settings: {
         reveilleTime: "0600",
         reportTime: "2130",
         fontScale: "lg",
-        showSanskrit: true,
+        showSanskrit: false,
         showTransliteration: false,
         themePreference: "dark",
         notificationsEnabled: true,

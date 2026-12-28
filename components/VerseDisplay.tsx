@@ -1,4 +1,4 @@
-import { Platform, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import { FONT_FAMILIES, FONT_SCALE_MULTIPLIER, useTheme } from "../lib/theme";
 import type { FontScale, GitaVerse } from "../lib/types";
 
@@ -15,45 +15,16 @@ export function VerseDisplay({
   verse,
   showSpeaker = true,
   showSource = false,
-  showSanskrit = true,
-  showTransliteration = true,
   fontScale = "md",
 }: VerseDisplayProps) {
   const palette = useTheme();
-  const isWeb = Platform.OS === "web";
   const scale = FONT_SCALE_MULTIPLIER[fontScale];
 
   return (
     <View style={styles.block}>
       {showSpeaker ? (
         <Text style={[styles.speaker, { color: palette.accent }]}>
-          {`${verse.speaker.toUpperCase()} SPEAKS`}
-        </Text>
-      ) : null}
-
-      {showSanskrit ? (
-        <Text
-          selectable
-          style={[
-            styles.sanskrit,
-            { color: palette.ink, fontSize: Math.round(21 * scale), lineHeight: Math.round(36 * scale) },
-          ]}
-          {...(isWeb ? ({ lang: "sa" } as Record<string, string>) : {})}
-        >
-          {verse.sanskrit}
-        </Text>
-      ) : null}
-
-      {showTransliteration ? (
-        <Text
-          selectable
-          style={[
-            styles.transliteration,
-            { color: palette.muted, fontSize: Math.round(16 * scale), lineHeight: Math.round(26 * scale) },
-          ]}
-          {...(isWeb ? ({ lang: "sa-Latn" } as Record<string, string>) : {})}
-        >
-          {verse.transliteration_iast}
+          {`${verse.speaker} said · Chapter ${verse.chapter}, Verse ${verse.verse}`}
         </Text>
       ) : null}
 
@@ -76,22 +47,12 @@ export function VerseDisplay({
 
 const styles = StyleSheet.create({
   block: {
-    gap: 16,
+    gap: 12,
   },
   speaker: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 11,
-    letterSpacing: 1.2,
-  },
-  sanskrit: {
-    fontFamily: FONT_FAMILIES.sanskrit,
-    fontSize: 21,
-    lineHeight: 36,
-  },
-  transliteration: {
-    fontFamily: FONT_FAMILIES.serifItalic,
-    fontSize: 16,
-    lineHeight: 26,
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 13,
+    fontWeight: "600",
   },
   english: {
     fontFamily: FONT_FAMILIES.serif,

@@ -52,6 +52,9 @@ interface AppStateContextValue {
   clearActiveDecision: () => void;
   updateSettings: (patch: Partial<UserSettings>) => Promise<void>;
   toggleBookmark: (verseId: string) => void;
+  markVerseRead: (verseId: string) => void;
+  startPlan: (planId: string) => void;
+  dismissHomeBanner: () => void;
   setLastReadVerseId: (verseId: string) => void;
   replaceStateFromImport: (rawJson: string) => void;
   resetAllData: () => Promise<void>;
@@ -273,6 +276,39 @@ export function AppStateProvider({ children }: PropsWithChildren) {
     [commit]
   );
 
+  const markVerseRead = useCallback(
+    (verseId: string): void => {
+      const prev = stateRef.current;
+      if (prev.readVerses.includes(verseId)) return;
+      commit({
+        ...prev,
+        readVerses: [...prev.readVerses, verseId],
+      });
+    },
+    [commit]
+  );
+
+  const startPlan = useCallback(
+    (planId: string): void => {
+      const prev = stateRef.current;
+      if (prev.activePlanIds.includes(planId)) return;
+      commit({
+        ...prev,
+        activePlanIds: [...prev.activePlanIds, planId],
+      });
+    },
+    [commit]
+  );
+
+  const dismissHomeBanner = useCallback((): void => {
+    const prev = stateRef.current;
+    if (prev.dismissedHomeBanner) return;
+    commit({
+      ...prev,
+      dismissedHomeBanner: true,
+    });
+  }, [commit]);
+
   const setLastReadVerseId = useCallback(
     (verseId: string): void => {
       const prev = stateRef.current;
@@ -314,6 +350,9 @@ export function AppStateProvider({ children }: PropsWithChildren) {
       clearActiveDecision,
       updateSettings,
       toggleBookmark,
+      markVerseRead,
+      startPlan,
+      dismissHomeBanner,
       setLastReadVerseId,
       replaceStateFromImport,
       resetAllData,
@@ -330,6 +369,9 @@ export function AppStateProvider({ children }: PropsWithChildren) {
       clearActiveDecision,
       updateSettings,
       toggleBookmark,
+      markVerseRead,
+      startPlan,
+      dismissHomeBanner,
       setLastReadVerseId,
       replaceStateFromImport,
       resetAllData,

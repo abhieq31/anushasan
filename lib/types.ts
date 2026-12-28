@@ -160,6 +160,9 @@ export interface AppStateV1 {
   activeDecision: PendingDecision | null;
   decisionsLog: CompletedDecision[];
   bookmarks: string[];
+  readVerses: string[];
+  activePlanIds: string[];
+  dismissedHomeBanner: boolean;
   lastReadVerseId: string | null;
   settings: UserSettings;
 }

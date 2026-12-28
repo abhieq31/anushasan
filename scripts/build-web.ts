@@ -50,10 +50,6 @@ if (!fs.existsSync(DIST_WFW) || Buffer.compare(srcWfw, fs.readFileSync(DIST_WFW)
 // 2b. Copy approved web fonts to dist/fonts/ for native CSS @font-face loading (no expo-font runtime on web)
 const FONT_COPIES: readonly { src: string; dest: string }[] = [
   {
-    src: "node_modules/@expo-google-fonts/noto-serif-devanagari/400Regular/NotoSerifDevanagari_400Regular.ttf",
-    dest: "fonts/NotoSerifDevanagari_400Regular.ttf",
-  },
-  {
     src: "node_modules/@expo-google-fonts/newsreader/400Regular/Newsreader_400Regular.ttf",
     dest: "fonts/Newsreader_400Regular.ttf",
   },

@@ -4,13 +4,6 @@ import { getServerExportDateKey } from "../lib/ssr-date";
 
 const BASE_CSS = `
 @font-face {
-  font-family: "NotoSerifDevanagari_400Regular";
-  src: url("/fonts/NotoSerifDevanagari_400Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
   font-family: "Newsreader_400Regular";
   src: url("/fonts/Newsreader_400Regular.ttf") format("truetype");
   font-weight: 400;
@@ -32,45 +25,43 @@ const BASE_CSS = `
   font-display: swap;
 }
 :root {
-  color-scheme: light dark;
-  --anushasan-bg: #F5F2EA;
-  --anushasan-surface: #EAE5D8;
-  --anushasan-ink: #1B1B18;
-  --anushasan-muted: #525048;
-  --anushasan-rule: #D6D1C4;
-  --anushasan-accent: #384B2A;
-  --anushasan-on-accent: #F5F2EA;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --anushasan-bg: #0F100D;
-    --anushasan-surface: #171915;
-    --anushasan-ink: #EFECE4;
-    --anushasan-muted: #A8A599;
-    --anushasan-rule: #2A2D26;
-    --anushasan-accent: #95AD80;
-    --anushasan-on-accent: #0F100D;
-  }
+  color-scheme: dark;
+  --bg-bg: #000000;
+  --bg-surface: #1C1D1F;
+  --bg-surface-elevated: #26282B;
+  --bg-featured: #0F2734;
+  --bg-pill: #163342;
+  --bg-ink: #F5F6F8;
+  --bg-muted: #9EA3AB;
+  --bg-rule: #2C2E33;
+  --bg-accent: #38BDF8;
+  --bg-on-accent: #04121A;
 }
 html[data-theme="light"] {
   color-scheme: light;
-  --anushasan-bg: #F5F2EA;
-  --anushasan-surface: #EAE5D8;
-  --anushasan-ink: #1B1B18;
-  --anushasan-muted: #525048;
-  --anushasan-rule: #D6D1C4;
-  --anushasan-accent: #384B2A;
-  --anushasan-on-accent: #F5F2EA;
+  --bg-bg: #F5F7FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #E8EEF4;
+  --bg-featured: #E6F4FB;
+  --bg-pill: #DCEEF8;
+  --bg-ink: #111315;
+  --bg-muted: #525860;
+  --bg-rule: #DDE3EA;
+  --bg-accent: #026AA2;
+  --bg-on-accent: #FFFFFF;
 }
 html[data-theme="dark"] {
   color-scheme: dark;
-  --anushasan-bg: #0F100D;
-  --anushasan-surface: #171915;
-  --anushasan-ink: #EFECE4;
-  --anushasan-muted: #A8A599;
-  --anushasan-rule: #2A2D26;
-  --anushasan-accent: #95AD80;
-  --anushasan-on-accent: #0F100D;
+  --bg-bg: #000000;
+  --bg-surface: #1C1D1F;
+  --bg-surface-elevated: #26282B;
+  --bg-featured: #0F2734;
+  --bg-pill: #163342;
+  --bg-ink: #F5F6F8;
+  --bg-muted: #9EA3AB;
+  --bg-rule: #2C2E33;
+  --bg-accent: #38BDF8;
+  --bg-on-accent: #04121A;
 }
 *, *::before, *::after {
   box-sizing: border-box;
@@ -79,8 +70,8 @@ html, body, #root {
   margin: 0;
   padding: 0;
   min-height: 100%;
-  background-color: var(--anushasan-bg);
-  color: var(--anushasan-ink);
+  background-color: var(--bg-bg);
+  color: var(--bg-ink);
   -webkit-font-smoothing: antialiased;
 }
 a {
@@ -91,10 +82,10 @@ a, button, [role="button"], input, textarea {
   transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
 }
 a:hover, button:hover, [role="button"]:hover {
-  opacity: 0.88;
+  opacity: 0.9;
 }
 :focus-visible {
-  outline: 2px solid var(--anushasan-accent);
+  outline: 2px solid var(--bg-accent);
   outline-offset: 2px;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -115,14 +106,13 @@ export default function RootHtml({ children }: PropsWithChildren) {
         <meta charSet="utf-8" />
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <title>Anushasan — Gita for Discipline</title>
+        <title>Bhagavad Gita — Daily English Reader</title>
         <meta
           name="description"
-          content="Free, offline daily Bhagavad Gita study and discipline tracker."
+          content="Free, ad-free, offline Bhagavad Gita reader in English with daily verses and reading plans."
         />
         <meta name="anushasan-ssr-date" content={getServerExportDateKey()} />
-        <meta name="theme-color" content="#384B2A" media="(prefers-color-scheme: light)" />
-        <meta name="theme-color" content="#0F100D" media="(prefers-color-scheme: dark)" />
+        <meta name="theme-color" content="#000000" />
         <link rel="manifest" href="/manifest.json" />
         <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
         <link rel="apple-touch-icon" href="/icons/icon-192.png" />

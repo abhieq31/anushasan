@@ -8,3 +8,5 @@ web-build/
 test-results/
 playwright-report/
 .lighthouseci/
+android/
+ios/

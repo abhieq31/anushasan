@@ -1,17 +1,43 @@
 import { Link, useLocalSearchParams } from "expo-router";
-import { useEffect, useState } from "react";
-import { Platform, StyleSheet, Text, View } from "react-native";
+import { useEffect, useMemo, useState } from "react";
+import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { BackArrowIcon, GridIcon } from "../../components/Icons";
 import { PageShell } from "../../components/PageShell";
-import copy from "../../data/copy.json";
-import { CHAPTERS_BY_NUMBER } from "../../lib/gita-catalog";
+import { CHAPTERS, CHAPTERS_BY_NUMBER } from "../../lib/gita-catalog";
 import { loadChapterVerses } from "../../lib/gita-loader";
 import { FONT_FAMILIES, useTheme } from "../../lib/theme";
-import type { GitaVerse } from "../../lib/types";
+import type { GitaVerse, VerseSpeaker } from "../../lib/types";
 
 interface LoadedChapterState {
   chapter: number;
   verses: readonly GitaVerse[] | null;
   error: string | null;
+}
+
+interface SpeakerGroup {
+  speaker: VerseSpeaker;
+  startVerse: number;
+  endVerse: number;
+  verses: GitaVerse[];
+}
+
+function groupVersesBySpeaker(verses: readonly GitaVerse[]): SpeakerGroup[] {
+  const groups: SpeakerGroup[] = [];
+  for (const v of verses) {
+    const last = groups[groups.length - 1];
+    if (last && last.speaker === v.speaker) {
+      last.verses.push(v);
+      last.endVerse = v.verse;
+    } else {
+      groups.push({
+        speaker: v.speaker,
+        startVerse: v.verse,
+        endVerse: v.verse,
+        verses: [v],
+      });
+    }
+  }
+  return groups;
 }
 
 export default function ChapterDetailScreen() {
@@ -22,6 +48,7 @@ export default function ChapterDetailScreen() {
   const info = Number.isInteger(chapterNum) ? CHAPTERS_BY_NUMBER.get(chapterNum) : undefined;
 
   const [loaded, setLoaded] = useState<LoadedChapterState | null>(null);
+  const [wholeChapterMode, setWholeChapterMode] = useState(false);
 
   useEffect(() => {
     if (!info) {
@@ -52,21 +79,29 @@ export default function ChapterDetailScreen() {
   const verses = currentLoaded?.verses ?? null;
   const errorMsg = currentLoaded?.error ?? null;
 
+  const speakerGroups = useMemo(() => {
+    if (!verses) return [];
+    return groupVersesBySpeaker(verses);
+  }, [verses]);
+
   if (!info) {
     return (
-      <PageShell>
-        <View style={[styles.topBand, { borderBottomColor: palette.rule }]}>
-          <Link href="/chapters" style={[styles.backLink, { color: palette.accent }]}>
-            {`← ${copy.headings.chapters}`}
+      <PageShell activeTab="home">
+        <View style={styles.topBar}>
+          <Link href="/" accessibilityRole="link" accessibilityLabel="Back to Chapters" style={styles.iconBtn}>
+            <View style={styles.iconCenter}>
+              <BackArrowIcon color={palette.ink} />
+            </View>
           </Link>
+          <Text
+            accessibilityRole="header"
+            style={[styles.topTitle, { color: palette.ink }]}
+            {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
+          >
+            Chapter not found
+          </Text>
+          <View style={styles.spacer} />
         </View>
-        <Text
-          accessibilityRole="header"
-          style={[styles.titleEn, { color: palette.ink }]}
-          {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
-        >
-          Chapter not found
-        </Text>
         <Text style={[styles.body, { color: palette.muted }]}>
           Valid chapters are 1 through 18.
         </Text>
@@ -74,80 +109,183 @@ export default function ChapterDetailScreen() {
     );
   }
 
-  const numStr = String(info.chapter).padStart(2, "0");
-
   return (
-    <PageShell>
-      <View
-        style={[styles.topBand, { borderBottomColor: palette.rule }]}
-        {...(isWeb ? ({ role: "navigation", "aria-label": "Breadcrumb" } as Record<string, string>) : {})}
-      >
+    <PageShell activeTab="home">
+      {/* Top Bar matching Reference Screenshot 3 (no ads, no Remove Ads) */}
+      <View style={styles.topBar}>
         <Link
-          href="/chapters"
-          style={[styles.backLink, { color: palette.accent }]}
+          href="/"
           accessibilityRole="link"
-          accessibilityLabel="Back to 18 Chapters"
+          accessibilityLabel="Back to Chapters"
+          style={styles.iconBtn}
         >
-          {`← ${copy.headings.chapters}`}
+          <View style={styles.iconCenter}>
+            <BackArrowIcon color={palette.ink} />
+          </View>
         </Link>
-        <Text style={[styles.metaMono, { color: palette.muted }]}>
-          {`${info.verseCount} verses`}
-        </Text>
-      </View>
 
-      <View style={styles.header}>
-        <Text style={[styles.chapterEyebrow, { color: palette.accent }]}>
-          {`CHAPTER ${numStr}`}
-        </Text>
         <Text
           accessibilityRole="header"
-          style={[styles.titleSanskrit, { color: palette.ink }]}
-          {...(isWeb ? ({ "aria-level": 1, lang: "sa" } as Record<string, number | string>) : {})}
+          numberOfLines={1}
+          style={[styles.topTitle, { color: palette.ink }]}
+          {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
         >
-          {info.titleSanskrit}
+          {info.titleEn}
         </Text>
-        <Text style={[styles.titleEn, { color: palette.muted }]}>{info.titleEn}</Text>
 
         <Link
-          href={`/verse/${info.chapter}.1`}
-          style={[styles.startLink, { borderColor: palette.accent, color: palette.accent }]}
+          href="/"
           accessibilityRole="link"
-          accessibilityLabel={`Read from Verse 1 (Chapter ${info.chapter})`}
+          accessibilityLabel="All Chapters"
+          style={styles.iconBtn}
         >
-          Read from Verse 1 →
+          <View style={styles.iconCenter}>
+            <GridIcon color={palette.ink} size={20} />
+          </View>
         </Link>
       </View>
 
+      {/* Horizontal Chapter Strip */}
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        style={[styles.stripScroll, { flexGrow: 0, flexShrink: 0, height: 46, borderBottomColor: palette.rule }]}
+        contentContainerStyle={styles.stripContent}
+      >
+        {CHAPTERS.map((ch) => {
+          const active = ch.chapter === info.chapter;
+          return (
+            <Link
+              key={ch.chapter}
+              href={`/chapters/${ch.chapter}`}
+              accessibilityRole="link"
+              accessibilityLabel={`Chapter ${ch.chapter}`}
+              {...(isWeb && active ? ({ "aria-current": "page" } as Record<string, string>) : {})}
+              style={[
+                styles.stripTab,
+                {
+                  borderBottomColor: active ? palette.ink : "transparent",
+                },
+              ]}
+            >
+              <Text
+                style={[
+                  styles.stripLabel,
+                  {
+                    color: active ? palette.ink : palette.muted,
+                    fontWeight: active ? "600" : "400",
+                  },
+                ]}
+              >
+                {`Chapter ${ch.chapter}`}
+              </Text>
+            </Link>
+          );
+        })}
+      </ScrollView>
+
+      {/* Whole Chapter Reading Toggle Pill */}
+      <Pressable
+        accessibilityRole="button"
+        {...(isWeb ? ({ "aria-pressed": wholeChapterMode } as Record<string, boolean>) : {})}
+        onPress={() => setWholeChapterMode((prev) => !prev)}
+        style={[
+          styles.modePill,
+          {
+            backgroundColor: wholeChapterMode ? palette.pillBg : palette.surface,
+            borderColor: wholeChapterMode ? palette.accent : "transparent",
+          },
+        ]}
+      >
+        <Text
+          style={[
+            styles.modePillText,
+            { color: wholeChapterMode ? palette.accent : palette.ink },
+          ]}
+        >
+          {wholeChapterMode ? "Showing whole chapter · Switch to verse list" : "Whole chapter, English reading"}
+        </Text>
+      </Pressable>
+
       {errorMsg ? (
-        <View style={[styles.statusBox, { borderColor: palette.rule }]}>
+        <View style={[styles.statusCard, { backgroundColor: palette.surface }]}>
           <Text style={[styles.body, { color: palette.ink }]}>{errorMsg}</Text>
         </View>
       ) : verses === null ? (
-        <View style={styles.statusBox}>
+        <View style={[styles.statusCard, { backgroundColor: palette.surface }]}>
           <Text style={[styles.metaMono, { color: palette.muted }]}>Loading verses…</Text>
         </View>
-      ) : (
-        <View style={[styles.list, { borderTopColor: palette.rule }]}>
-          {verses.map((v) => {
-            const preview = v.translation_en.replace(/\n/g, " ");
-            return (
-              <Link
-                key={v.id}
-                href={`/verse/${v.id}`}
-                accessibilityRole="link"
-                accessibilityLabel={isWeb ? undefined : `Verse ${v.id}: ${preview}`}
-                style={[styles.row, { borderBottomColor: palette.rule }]}
-              >
-                <View style={styles.rowInner}>
-                  <Text style={[styles.verseRef, { color: palette.accent }]}>{v.id}</Text>
-                  <Text
-                    numberOfLines={2}
-                    style={[styles.versePreview, { color: palette.ink }]}
-                  >
-                    {preview}
+      ) : wholeChapterMode ? (
+        <View style={[styles.readingCard, { backgroundColor: palette.surface }]}>
+          {speakerGroups.map((group) => (
+            <View key={`${group.speaker}-${group.startVerse}`} style={styles.readingGroup}>
+              <Text style={[styles.speakerTitle, { color: palette.accent }]}>
+                {`${group.speaker} said`}
+              </Text>
+              {group.verses.map((v) => (
+                <Link
+                  key={v.id}
+                  href={`/verse/${v.id}`}
+                  accessibilityRole="link"
+                  style={styles.readingRow}
+                >
+                  <Text style={[styles.readingParagraph, { color: palette.ink }]}>
+                    <Text style={[styles.inlineNum, { color: palette.accent }]}>{`${v.verse}  `}</Text>
+                    {v.translation_en}
                   </Text>
+                </Link>
+              ))}
+            </View>
+          ))}
+        </View>
+      ) : (
+        <View style={styles.groupsList}>
+          {speakerGroups.map((group) => {
+            const rangeLabel =
+              group.startVerse === group.endVerse
+                ? `Verse ${group.startVerse}`
+                : `Verses ${group.startVerse}–${group.endVerse}`;
+
+            return (
+              <View key={`${group.speaker}-${group.startVerse}`} style={styles.groupBlock}>
+                <View style={styles.groupHeader}>
+                  <Text style={[styles.speakerTitle, { color: palette.accent }]}>
+                    {`${group.speaker} said`}
+                  </Text>
+                  <Text style={[styles.rangeLabel, { color: palette.muted }]}>{rangeLabel}</Text>
                 </View>
-              </Link>
+
+                <View style={[styles.groupCard, { backgroundColor: palette.surface }]}>
+                  {group.verses.map((v, idx) => {
+                    const preview = v.translation_en.replace(/\n/g, " ");
+                    const isLast = idx === group.verses.length - 1;
+                    return (
+                      <Link
+                        key={v.id}
+                        href={`/verse/${v.id}`}
+                        accessibilityRole="link"
+                        accessibilityLabel={isWeb ? undefined : `Verse ${v.verse}: ${preview}`}
+                        style={[
+                          styles.verseRow,
+                          !isLast ? { borderBottomWidth: 1, borderBottomColor: palette.rule } : undefined,
+                        ]}
+                      >
+                        <View style={styles.verseRowInner}>
+                          <Text style={[styles.verseNum, { color: palette.accent }]}>
+                            {String(v.verse)}
+                          </Text>
+                          <Text
+                            numberOfLines={2}
+                            style={[styles.versePreview, { color: palette.ink }]}
+                          >
+                            {preview}
+                          </Text>
+                        </View>
+                      </Link>
+                    );
+                  })}
+                </View>
+              </View>
             );
           })}
         </View>
@@ -157,89 +295,155 @@ export default function ChapterDetailScreen() {
 }
 
 const styles = StyleSheet.create({
-  topBand: {
+  topBar: {
     flexDirection: "row",
-    justifyContent: "space-between",
     alignItems: "center",
+    justifyContent: "space-between",
+    gap: 8,
+    minHeight: 48,
+    marginBottom: 4,
+  },
+  iconBtn: {
+    width: 44,
+    height: 44,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  iconCenter: {
+    width: 44,
+    height: 44,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  spacer: {
+    width: 44,
+  },
+  topTitle: {
+    flex: 1,
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 19,
+    fontWeight: "600",
+  },
+  stripScroll: {
     borderBottomWidth: 1,
-    paddingBottom: 8,
-    minHeight: 44,
+    marginHorizontal: -16,
+    paddingHorizontal: 16,
+    marginBottom: 16,
   },
-  backLink: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 13,
-    minHeight: 44,
-    paddingVertical: 12,
-    paddingRight: 12,
-  },
-  metaMono: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 12,
-  },
-  header: {
-    paddingTop: 24,
-    paddingBottom: 24,
+  stripContent: {
+    flexDirection: "row",
+    alignItems: "center",
     gap: 8,
   },
-  chapterEyebrow: {
-    fontFamily: FONT_FAMILIES.mono,
-    fontSize: 12,
-    letterSpacing: 1.2,
+  stripTab: {
+    minHeight: 44,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    borderBottomWidth: 2,
+    justifyContent: "center",
   },
-  titleSanskrit: {
-    fontFamily: FONT_FAMILIES.sanskrit,
-    fontSize: 28,
-    lineHeight: 42,
+  stripLabel: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 14,
   },
-  titleEn: {
-    fontFamily: FONT_FAMILIES.serif,
-    fontSize: 20,
-    lineHeight: 28,
+  modePill: {
+    borderRadius: 999,
+    borderWidth: 1,
+    minHeight: 46,
+    paddingHorizontal: 20,
+    paddingVertical: 12,
+    marginBottom: 20,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  modePillText: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 15,
+    fontWeight: "600",
+    textAlign: "center",
+  },
+  statusCard: {
+    borderRadius: 16,
+    padding: 20,
   },
   body: {
     fontFamily: FONT_FAMILIES.serif,
     fontSize: 17,
     lineHeight: 26,
   },
-  startLink: {
-    alignSelf: "flex-start",
-    marginTop: 12,
-    borderWidth: 1,
-    paddingHorizontal: 18,
-    paddingVertical: 12,
-    minHeight: 44,
+  metaMono: {
     fontFamily: FONT_FAMILIES.mono,
     fontSize: 13,
   },
-  statusBox: {
-    paddingVertical: 24,
-    borderTopWidth: 1,
+  groupsList: {
+    gap: 20,
   },
-  list: {
-    borderTopWidth: 1,
+  groupBlock: {
+    gap: 8,
   },
-  row: {
-    borderBottomWidth: 1,
+  groupHeader: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "baseline",
+    paddingHorizontal: 4,
+  },
+  speakerTitle: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 15,
+    fontWeight: "600",
+  },
+  rangeLabel: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 13,
+  },
+  groupCard: {
+    borderRadius: 16,
+    overflow: "hidden",
+  },
+  verseRow: {
+    paddingHorizontal: 16,
     paddingVertical: 14,
-    minHeight: 52,
+    minHeight: 62,
     justifyContent: "center",
   },
-  rowInner: {
+  verseRowInner: {
     flexDirection: "row",
     alignItems: "flex-start",
-    gap: 16,
+    gap: 14,
     width: "100%",
   },
-  verseRef: {
+  verseNum: {
     fontFamily: FONT_FAMILIES.mono,
-    fontSize: 13,
-    minWidth: 48,
+    fontSize: 14,
+    fontWeight: "600",
+    minWidth: 26,
     paddingTop: 2,
   },
   versePreview: {
     flex: 1,
-    fontFamily: FONT_FAMILIES.serif,
+    fontFamily: FONT_FAMILIES.ui,
     fontSize: 16,
-    lineHeight: 24,
+    lineHeight: 23,
+  },
+  readingCard: {
+    borderRadius: 18,
+    padding: 20,
+    gap: 22,
+  },
+  readingGroup: {
+    gap: 10,
+  },
+  readingRow: {
+    paddingVertical: 4,
+  },
+  readingParagraph: {
+    fontFamily: FONT_FAMILIES.serif,
+    fontSize: 18,
+    lineHeight: 29,
+  },
+  inlineNum: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 13,
+    fontWeight: "600",
   },
 });
