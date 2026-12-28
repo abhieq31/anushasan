@@ -1,0 +1,20 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|177}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः ।
+
+निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव ॥ ५५ ॥
+}} }} }}
+
+He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment without hatred of any being, he cometh unto Me, O Pândava. {{float right|{{larger|(55)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ विश्वरूपदर्शनयोगो नामैकादशोऽध्यायः ।
+}} }} }}
+ 
+{{fine block|Thus in the glorious Upanishads of the Bhagavad-Gita, the science of the Eternal, the scripture of Yoga, the dialogue between Shri Krishna and Arjuna, the eleventh discourse, entitled:}}
+
+{{c|THE YOGA OF THE VISION OF THE UNIVERSAL FORM.}}
+
+
+{{rule|3em}}<noinclude></noinclude>

@@ -1,0 +1,40 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|159}}</noinclude>{{block center|width=350px|<poem>
+Shining, a mass of splendour everywhere,
+With discus, mace, tiara, I behold:
+Blazing as fire, as sun dazzling the gaze,
+From all sides in the sky, immeasurable. {{float right|{{larger|(17)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+त्वमक्षरं परमं वेदितव्यम्
+
+त्वमस्य विश्वस्य परं निधानम् ।
+
+त्वमव्ययः शाश्वतधर्मगोप्ता
+
+सनातनस्त्वं पुरुषो मतो मे ॥ १८ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Lofty beyond all thought, unperishing,
+Thou treasure-house supreme, all-immanent;
+Eternal Dharma's changeless Guardian, Thou;
+As immemorial Man I think of Thee. {{float right|{{larger|(18)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अनादिमध्यान्तमनन्तवीर्य-
+
+मनन्तबाहुं शशिसूर्यनेत्रम् ।
+
+पश्यामि त्वां दीप्तहुताशवक्त्रम्
+
+स्वतेजसा विश्वमिदं तपन्तम् ॥ १९ ॥
+}} }} }}
+
+{{block center/s|width=350px}}<poem>
+Nor source, nor midst, nor end; infinite force,
+Unnumbered arms, the sun and moon Thine eyes
+</poem><noinclude>{{block center/e}}</noinclude>

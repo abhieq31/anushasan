@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|206|THE BHAGAVAD-GITA.|}}</noinclude>{{c|Arjuna said:}}
+
+What are the marks of him who hath crossed over the three qualities<ref name="p205Gunas" />, O Lord? How acteth he, and how doth he go beyond these three qualities<ref name="p205Gunas" />? {{float right|{{larger|(21)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+प्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव ।
+
+न द्वेष्टि संप्रवृत्तानि न निवृत्तानि काङ्क्षति ॥ २२ ॥
+}} }} }}
+ 
+{{c|The Blessed Lord said:}}
+
+He, O Pândava, who hateth not radiance, nor outgoing energy, nor even delusion, when present, nor longeth after them, absent; {{float right|{{larger|(22)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+उदासीनवदासीनो गुणैर्यो न विचाल्यते ।
+
+गुणा वर्तन्त इत्येव योऽवतिष्ठति नेङ्गते ॥ २३ ॥
+}} }} }}
+
+He who, seated as a neutral, is unshaken by the qualities<ref name="p205Gunas" />; who, saying, "The qualities<ref name="p205Gunas" /> revolve," standeth apart immovable. {{float right|{{larger|(23)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs|refx=<ref name="p205Gunas">Gunas.</ref>}}</noinclude>

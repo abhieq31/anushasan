@@ -1,0 +1,25 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||EIGHTH DISCOURSE.|117}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+अभ्यासयोगयुक्तेन चेतसा नान्यगामिना ।
+
+परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८ ॥
+}} }} }}
+
+With the mind<ref>Chetah.</ref> not wandering after aught else, harmonised by continual practice, constantly meditating, O Pârtha, one goeth to the Spirit supreme, divine. {{float right|{{larger|(8)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+कविं पुराणमनुशासितारमणोरणीयांसमनुस्मरेद्यः ।
+
+सर्वस्य धातारमचिन्त्यरूपमादित्यवर्णं तमसः परस्तात् ॥ ९ ॥
+}} }} }}
+
+He who thinketh upon the Ancient, the Omniscient, the All-Ruler, minuter than the minute, the supporter of all, of form unimaginable, refulgent as the sun beyond the darkness, {{float right|{{larger|(9)}}}}
+{{-}}
+{{dhr}}
+
+{{block center/s}}{{larger block/s}}{{lang block|sa|
+प्रयाणकाले मनसाऽचलेन भक्त्या युक्तो योगबलेन चैव ।
+}}<noinclude>{{larger block/e}}{{block center/e}}
+{{rule}}
+{{smallrefs}}</noinclude>

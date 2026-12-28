@@ -1,0 +1,27 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|EIGHTH DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+किं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम ।
+
+अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥ १ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+What is that {{sc|Eternal}},<ref>Brahman.</ref> what {{sc|Self}}-knowledge,<ref>Adhyâtma.</ref> what Action,<ref>Karma.</ref> O Purushottama? And what is declared to be the knowledge of the Elements,<ref>Adhibhûta.</ref> what is called the knowledge of the Shining Ones?<ref>Adhidaiva.</ref> {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन ।
+
+प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ २ ॥
+}} }} }}
+
+What is the knowledge of Sacrifice<ref>Adhiyajña.</ref> in this body, and how, O, Madhusûdana? And how, at the time of forthgoing art Thou known by the {{sc|Self}}-controlled? {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

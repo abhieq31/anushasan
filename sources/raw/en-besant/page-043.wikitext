@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|33}}</noinclude>O joy of the Kurus; many-branched and endless are the thoughts of the irresolute. {{float right|{{larger|(41)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः ।
+
+वेदवादरताः पार्थ नान्यदस्तीति वादिनः ॥ ४२ ॥
+}} }} }}
+
+Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas,<ref>The Hindu Scriptures.</ref> O Pârtha, saying: "There is naught but this"; {{float right|{{larger|(42)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+कामात्मानः स्वर्गपरा जन्मकर्मफलप्रदाम् ।
+
+क्रियाविशेषबहुलां भोगैश्वर्यगतिं प्रति ॥ ४३ ॥
+}} }} }}
+
+With desire for self<ref>Those whose very self is desire, Kâma, and who therefore act with a view to win heaven and also rebirth to wealth and rank.</ref>, with heaven for goal, they offer birth as the fruit of action, and prescribe many and various ceremonies for the attainment of pleasure and lordship. {{float right|{{larger|(43)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+भोगैश्वर्यप्रसक्तानां तयाऽपहृतचेतसाम् ।
+
+व्यवसायात्मिका बुद्धिः समाधौ न विधीयते ॥ ४४ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

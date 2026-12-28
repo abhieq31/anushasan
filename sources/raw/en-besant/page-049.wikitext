@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|39}}</noinclude>passion, fear and anger, is called a sage<ref>A Muni, ''i.e.'', a saint or ascetic: in its original meaning, one who observed the vow of silence.</ref> of stable mind.<ref>Dhî.</ref> {{float right|{{larger|(56)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम् ।
+
+नाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता ॥ ५७ ॥
+}} }} }}
+
+He who on every side is without attachments, whatever hap of fair and foul, who neither likes nor dislikes, of such a one the understanding<ref name="p39Prajna">Prajnâ.</ref> is well poised. {{float right|{{larger|(57)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः ।
+
+इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥ ५८ ॥
+}} }} }}
+
+When, again, as a tortoise draws in on all sides its limbs, he withdraws his senses from the objects of sense, then is his understanding<ref name="p39Prajna" /> well poised. {{float right|{{larger|(58)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+विषया विनिवर्तन्ते निराहारस्य देहिनः ।
+
+रसवर्जं रसोऽप्यस्य परं दृष्ट्वा निवर्तते ॥ ५९ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

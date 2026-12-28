@@ -1,0 +1,19 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|21}}
+{{block center/s}}{{larger block/s}}</noinclude>{{lang block|sa|
+यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम् ॥ ७ ॥
+}} {{larger block/e}} {{block center/e}}
+
+My heart is weighed down with the vice of faintness; my mind is confused as to duty.<ref>Dharma.</ref> I ask thee which may be the better—that tell me decisively. I am thy disciple, suppliant to Thee; teach me. {{float right|{{larger|(7)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+न हि प्रपश्यामि ममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम् ।
+
+अवाप्य भूमावसपत्नमृद्धं राज्यं सुराणामपि चाधिपत्यम् ॥ ८ ॥
+}} }} }}
+
+For I see not that it would drive away this anguish that withers up my senses, if I should attain unrivalled monarchy on earth, or even the sovereignty of the Shining Ones. {{float right|{{larger|(8)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

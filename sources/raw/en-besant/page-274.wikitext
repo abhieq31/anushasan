@@ -1,0 +1,35 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|264|THE BHAGAVAD-GITA.|}}</noinclude>is Pârtha, the archer, assured are there prosperity, victory and happiness. So I think.<ref>[[Author:Adi Shankara|Shri Shankaracharya's]] reading would run, translated: "There is prosperity, victory, happiness, and firm morality."</ref> {{float right|{{larger|(78)}}}}
+{{-}}
+{{dhr}}
+
+{{center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे
+
+श्रीकृष्णार्जुनसंवादे {{SIC|संन्यासयोगो|मोक्षसंन्यासयोगो}} नामाष्टादशोऽध्यायः ॥१८॥
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{sc|Eternal}}, the scripture of Yoga, the dialogue between Shrî Krishna and Arjuna, the eighteenth discourse, entitled:}}
+
+{{c|THE YOGA OF LIBERATION BY RENUNCIATION.}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+श्रीकृष्णार्पणमस्तु ॥ शुभं भवतु ॥
+}} }} }}
+
+{{center|
+Thus the {{sc|Bhagavad-Gita}} hath ending.
+
+{{larger|{{sc|Peace be to all Worlds.}}}}
+}}
+
+<noinclude>
+{{smallrefs}}
+</noinclude>
+
+{{rule|8em}}{{rule|8em}}
+
+
+{{c|Fourth Edition. 5000 Copies. November 1922.<br>
+G. A. Natesan & Co., Madras.}}
+{{dhr}}<noinclude></noinclude>

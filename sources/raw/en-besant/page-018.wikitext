@@ -1,0 +1,30 @@
+<noinclude><pagequality level="4" user="Kdbhalerao" />{{RunningHeader|8|THE BHAGAVAD-GITA.|}}</noinclude>That tumultuous uproar rent the hearts of the sons of Dhritarâshtra, filling the earth and sky with sound. {{float right|{{larger|(19)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः ।
+
+प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ॥ २० ॥
+}} }} }}
+
+Then, beholding the sons of Dhritarâshtra standing arrayed, and flight of missiles about to begin, he whose crest is an ape, the son of Pându, took up his bow, {{float right|{{larger|(20)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+हृषीकेशं तदा वाक्यमिदमाह महीपते ।
+
+{{c|अर्जुन उवाच ।}}
+
+सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥ २१ ॥
+}} }} }}
+
+And spake this word to Hrishîkesha, O Lord of Earth:
+
+{{c|Arjuna said:}}
+
+In the midst, between the two armies, stay my chariot, O Achyuta,<ref>The changeless, the immovable.</ref> {{float right|{{larger|(21)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

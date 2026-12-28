@@ -1,0 +1,36 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|170|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|width=350px|<poem>
+Thou art Vâyu and Yama, Agni, moon,
+Varuna, Father, Grandsire of all;
+Hail, hail to Thee! a thousand times all hail!
+Hail unto Thee! again, again all hail! {{float right|{{larger|(39)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+नमः पुरस्तादथ पृष्ठतस्ते
+
+नमोऽस्तु ते सर्वत एव सर्व ।
+
+अनन्तवीर्यामितविक्रमस्त्वम्
+
+सर्वं समाप्नोषि ततोऽसि सर्वः ॥ ४० ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Prostrate in front of Thee, prostrate behind;
+Prostrate on every side to Thee, O All.
+In power boundless, measureless in strength,
+Thou holdest all: then Thou Thyself art All. {{float right|{{larger|(40)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सखेति मत्वा प्रसभं यदुक्तम्
+
+हे कृष्ण हे यादव हे सखेति ।
+
+अजानता महिमानं तवेदम्
+
+मया प्रमादात्प्रणयेन वापि ॥ ४१ ॥
+}} }} }}
+{{nop}}<noinclude></noinclude>

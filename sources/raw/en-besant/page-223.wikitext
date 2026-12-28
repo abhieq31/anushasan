@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||FIFTEENTH DISCOURSE.|213}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+उत्क्रामन्तं स्थितं वापि भुञ्जानं वा गुणान्वितम् ।
+
+विमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः ॥ १० ॥
+}} }} }}
+
+The deluded do not perceive (Him) when He departeth or stayeth or enjoyeth, swayed by the qualities<ref>Gunas.</ref>; the wisdom-eyed perceive. {{float right|{{larger|(10)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यतन्तो योगिनश्चैनं पश्यन्त्यात्मन्यवस्थितम् ।
+
+यतन्तोऽप्यकृतात्मानो नैनं पश्यन्त्यचेतसः ॥ ११ ॥
+}} }} }}
+
+Yogîs also, struggling, perceive Him, established in the {{sc|Self}}; but though struggling, the unintelligent perceive Him not, their selves untrained. {{float right|{{larger|(11)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदादित्यगतं तेजो जगद्भासयतेऽखिलम् ।
+
+यच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम् ॥ १२ ॥
+}} }} }}
+
+That splendour issuing from the sun that enlighteneth the whole world, that which is in the moon and in fire, that splendour know as from Me. {{float right|{{larger|(12)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

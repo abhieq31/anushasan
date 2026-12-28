@@ -1,0 +1,10 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||FIFTEENTH DISCOURSE.|217}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ पुरुषोत्तमयोगो नाम पञ्चदशोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{sc|Eternal}}, the scripture of Yoga, the dialogue between Shrî Krishna and Arjuna, the fifteenth discourse, entitled:}}
+
+{{c|THE YOGA OF ATTAINING THE SUPREME SPIRIT.}}
+
+
+{{rule|3em}}<noinclude></noinclude>

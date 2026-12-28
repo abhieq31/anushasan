@@ -1,0 +1,24 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||EIGHTH DISCOURSE.|115}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते ।
+
+भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ३ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+The indestructible, the supreme is the {{sc|Eternal}};<ref>Brahman.</ref> His essential nature is called {{sc|Self}}-knowledge;<ref>Adhyâtma.</ref> the emanation that causes the birth of beings is named Action;<ref>Karma.</ref> {{float right|{{larger|(3)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम् ।
+
+अधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥ ४ ॥
+}} }} }}
+
+Knowledge of the Elements<ref>Adhibhûta.</ref> concerns My perishable nature, and knowledge of the Shining Ones<ref>Adhidaiva.</ref> concerns the life-giving energy<ref>Purusha, the male creative energy. The supreme {{SIC|Pursha|Purusha}} is the Divine Man, the manifested God.</ref>; the knowledge of Sacrifice<ref>Adhiyajña.</ref> tells of Me, as wearing the body, O best of living beings. {{float right|{{larger|(4)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

@@ -8,6 +8,14 @@ export interface GitaVerse {
   source: string;
 }
 
+export interface ChapterInfo {
+  chapter: number;
+  verseCount: number;
+  titleSanskrit: string;
+  titleIast: string;
+  titleEn: string;
+}
+
 export interface AttributeDefinition {
   key: string;
   title: string;
@@ -38,14 +46,14 @@ export interface SourcesLock {
   sanskritWikisource: {
     endpoint: string;
     license: string;
-    chapters: Array<LockedRevision & { chapter: number }>;
+    chapters: (LockedRevision & { chapter: number })[];
   };
   englishBesantWikisource: {
     endpoint: string;
     license: string;
     edition: string;
-    discourses: Array<LockedRevision & { chapter: number; pageStart: number; pageEnd: number }>;
-    pages: Array<LockedRevision & { page: number }>;
+    discourses: (LockedRevision & { chapter: number; pageStart: number; pageEnd: number })[];
+    pages: (LockedRevision & { page: number })[];
   };
   gretilWitness: {
     url: string;

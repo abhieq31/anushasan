@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|EIGHTEENTH DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+संन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम् ।
+
+त्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥ १ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+I desire, O mighty-armed, to know severally the essence of renunciation,<ref>Sannyâsa.</ref> O Hrishîkesha, and of relinquishment<ref>Tyâga.</ref>, O Keshinishûdana<ref>Slayer of Keshi, a demon.</ref>. {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+काम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः ।
+
+सर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः ॥ २ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+Sages have known as renunciation the renouncing of works with desire; the relinquishing of the fruit of all actions is called relinquishment by the wise. {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

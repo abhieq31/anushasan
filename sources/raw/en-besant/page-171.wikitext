@@ -1,0 +1,35 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|161}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+रुद्रादित्या वसवो ये च साध्याः
+
+विश्वेऽश्विनौ मरुतश्चोष्मपाश्च ।
+
+गन्धर्वयक्षासुरसिद्धसङ्घाः
+
+वीक्षन्ते त्वां विस्मिताश्चैव सर्वे ॥ २२ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Rudras, Vasus, Sâdhyas and Adityas,
+Vishvas, the Ashvins, Maruts, Ushmapas,
+Gandharvas, Yakshas, Siddhas, Asuras,<ref>Names of various grades of super-physical beings.</ref>
+In wondering multitudes beholding Thee. {{float right|{{larger|(22)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+रूपं महत्ते बहुवक्त्रनेत्रम्
+
+महाबाहो बहुबाहूरुपादम् ।
+
+बहूदरं बहुदंष्ट्राकरालम्
+
+दृष्ट्वा लोका प्रव्यथितास्तथाऽहम् ॥ २३ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Thy mighty Form, with many mouths and eyes,
+Long armed, with thighs and feet innumerate,
+Vast-bosomed, set with many fearful teeth,
+The worlds see terror-struck, as also I. {{float right|{{larger|(23)}}}}</poem>}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}{{smallrefs}}</noinclude>

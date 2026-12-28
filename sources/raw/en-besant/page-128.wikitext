@@ -1,0 +1,19 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|118|THE BHAGAVAD-GITA.|}}
+{{block center/s}}{{larger block/s}}</noinclude>{{lang block|sa|
+भ्रुवोर्मध्ये प्राणमावेश्य सम्यक् स तं परं पुरुषमुपैति दिव्यम् ॥ १० ॥
+}} {{larger block/e}} {{block center/e}}
+
+In the time of forthgoing, with unshaken mind,<ref>Manah.</ref> fixed in devotion, by the power of yoga drawing together his life-breath in the centre of the two eyebrows, he goeth to this Spirit, supreme, divine. {{float right|{{larger|(10)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदक्षरं वेदविदो वदन्ति विशन्ति यद्यतयो वीतरागाः ।
+
+यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण प्रवक्ष्ये ॥ ११ ॥
+}} }} }}
+
+That which is declared indestructible by the Veda-knowers, that which the controlled and passion-free enter, that desiring which Brahmacharya<ref>The vow of continence.</ref> is performed, that path I will declare to thee with brevity. {{float right|{{larger|(11)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||EIGHTEENTH DISCOURSE.|255}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+सिद्धिं प्राप्तो यथा ब्रह्म तथाऽऽप्नोति निबोध मे ।
+
+समासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा ॥ ५० ॥
+}} }} }}
+
+How he who hath attained perfection obtaineth the {{sc|Eternal}}, that highest state of wisdom, learn thou from Me only succinctly, O Kaunteya. {{float right|{{larger|(50)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+बुद्ध्या विशुद्धया युक्तो धृत्याऽऽत्मानं {{SIC|नियस्य|नियम्य}} च ।
+
+शब्दादीन्विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च ॥ ५१ ॥
+}} }} }}
+
+United to this Reason,<ref name="p254Buddhi" /> purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice, {{float right|{{larger|(51)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+विविक्तसेवी लघ्वाशी यतवाक्कायमानसः ।
+
+ध्यानयोगपरो नित्यं वैराग्यं समुपाश्रितः ॥ ५२ ॥
+}} }} }}
+
+Dwelling in solitude, abstemious, speech, body and mind<ref>Manah.</ref> subdued, constantly fixed in meditation and yoga<ref>Some read "dhyânayoga", Yoga of "meditation."</ref>, taking refuge in dispassion, {{float right|{{larger|(52)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs|refx=<ref name="p254Buddhi">Buddhi.</ref>}}</noinclude>

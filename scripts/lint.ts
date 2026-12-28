@@ -3,8 +3,11 @@ import path from "node:path";
 import ts from "typescript";
 
 const ROOT = process.cwd();
-const SCAN_DIRS = ["app", "lib", "scripts", "tests"];
-const RUNTIME_DIRS = new Set(["app", "lib"]);
+const SCAN_DIRS = ["app", "components", "lib", "scripts", "tests", "e2e"];
+const RUNTIME_DIRS = new Set(["app", "components", "lib"]);
+const ALLOWED_STATIC_ASSET_FETCH_FILE = "lib/gita-loader.web.ts";
+const ALLOWED_STATIC_ASSET_URL = "/data/gita.json";
+
 const FORBIDDEN_NETWORK_GLOBALS = new Set([
   "fetch",
   "XMLHttpRequest",
@@ -35,6 +38,21 @@ function collectSourceFiles(dirPath: string): string[] {
   return files;
 }
 
+function isAllowedSameOriginGitaFetch(rel: string, node: ts.Identifier): boolean {
+  if (rel !== ALLOWED_STATIC_ASSET_FETCH_FILE || node.text !== "fetch") {
+    return false;
+  }
+  const parent = node.parent;
+  if (!ts.isCallExpression(parent) || parent.expression !== node) {
+    return false;
+  }
+  if (parent.arguments.length !== 1) {
+    return false;
+  }
+  const firstArg = parent.arguments[0];
+  return firstArg !== undefined && ts.isStringLiteral(firstArg) && firstArg.text === ALLOWED_STATIC_ASSET_URL;
+}
+
 function checkFile(filePath: string, issues: LintIssue[]): void {
   const rel = path.relative(ROOT, filePath).split(path.sep).join("/");
   const topDir = rel.split("/")[0] ?? "";
@@ -43,7 +61,6 @@ function checkFile(filePath: string, issues: LintIssue[]): void {
   const scriptKind = filePath.endsWith(".tsx") ? ts.ScriptKind.TSX : ts.ScriptKind.TS;
   const sourceFile = ts.createSourceFile(rel, content, ts.ScriptTarget.Latest, true, scriptKind);
 
-  // Check forbidden suppression comments
   const lines = content.split(/\r?\n/);
   for (let i = 0; i < lines.length; i++) {
     const lineText = lines[i] ?? "";
@@ -70,17 +87,21 @@ function checkFile(filePath: string, issues: LintIssue[]): void {
 
     if (isRuntime && ts.isIdentifier(node) && FORBIDDEN_NETWORK_GLOBALS.has(node.text)) {
       const parent = node.parent;
-      const isPropertyName =
-        ts.isPropertyAccessExpression(parent) && parent.name === node;
-      const isPropertyAssignmentKey =
-        ts.isPropertyAssignment(parent) && parent.name === node;
-      const isPropertySignatureKey =
-        ts.isPropertySignature(parent) && parent.name === node;
+      const isPropertyName = ts.isPropertyAccessExpression(parent) && parent.name === node;
+      const isPropertyAssignmentKey = ts.isPropertyAssignment(parent) && parent.name === node;
+      const isPropertySignatureKey = ts.isPropertySignature(parent) && parent.name === node;
       const isImportSpecifier = ts.isImportSpecifier(parent);
       const isTypeReference = ts.isTypeReferenceNode(parent);
 
-      if (!isPropertyName && !isPropertyAssignmentKey && !isPropertySignatureKey && !isImportSpecifier && !isTypeReference) {
-        report(node, `Runtime network global "${node.text}" is forbidden in app/ and lib/`);
+      if (
+        !isPropertyName &&
+        !isPropertyAssignmentKey &&
+        !isPropertySignatureKey &&
+        !isImportSpecifier &&
+        !isTypeReference &&
+        !isAllowedSameOriginGitaFetch(rel, node)
+      ) {
+        report(node, `Runtime network global "${node.text}" is forbidden in app/, components/, and lib/`);
       }
     }
 
@@ -105,4 +126,4 @@ if (issues.length > 0) {
   process.exit(1);
 }
 
-console.log(`Lint passed: ${files.length} TypeScript file(s) checked, 0 issues.`);
+console.log(`AST lint passed: ${files.length} TypeScript file(s) checked, 0 issues.`);

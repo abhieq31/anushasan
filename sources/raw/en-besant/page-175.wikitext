@@ -1,0 +1,35 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|165}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+लेलिह्यसे ग्रसमानः समन्ता-
+
+ल्लोकान्समग्रान्वदनैर्ज्वलद्भिः ।
+
+तेजोभिरापूर्य जगत्समग्रम्
+
+भासस्तवोग्राः प्रतपन्ति विष्णो ॥ ३० ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+On every side, all-swallowing, fiery-tongued,
+Thou lickest up mankind, devouring all;
+The glory filleth space: the universe
+Is burning, Vishnu, with Thy blazing rays. {{float right|{{larger|(30)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+आख्याहि मे को भवानुग्ररूपो
+
+नमोऽस्तु ते देववर प्रसीद ।
+
+विज्ञातुमिच्छामि भवन्तमाद्यम्
+
+न हि प्रजानामि तव प्रवृत्तिम् ॥ ३१ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Reveal Thy {{sc|Self}}; what awful Form art Thou?
+I worship Thee! Have mercy, God supreme!
+Thine inner Being I am fain to know;
+This Thy forth-streaming Life bewilders me. {{float right|{{larger|(31)}}}}</poem>}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

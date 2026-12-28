@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|260|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज ।
+
+अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥ ६६ ॥
+}} }} }}
+
+Abandoning all duties<ref>Dharmas.</ref> come unto Me alone for shelter; sorrow not, I will liberate thee from all sins. {{float right|{{larger|(66)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इदं ते नातपस्काय नाभक्ताय कदाचन ।
+
+न चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥ ६७ ॥
+}} }} }}
+
+Never is this to be spoken by thee to anyone who is without asceticism, nor without devotion, nor to one who desireth not to listen, nor yet to him who speaketh evil of Me. {{float right|{{larger|(67)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति ।
+
+भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयम् ॥ ६८ ॥
+}} }} }}
+
+He who shall declare this supreme secret among My devotees, having shown the highest devotion for Me, without doubt he shall come to Me.<ref>Some read "asamsayah," which would mean "being freed from doubts."</ref> {{float right|{{larger|(68)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

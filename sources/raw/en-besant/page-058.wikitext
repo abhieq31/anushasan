@@ -1,0 +1,24 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|48|THE BHAGAVAD-GITA.|}}</noinclude>Who sitteth, controlling the organs of action, but dwelling in his mind<ref name="p48Manah">Manah.</ref> on the objects of the senses, that bewildered man is called a hypocrite. {{float right|{{larger|(6)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।
+
+कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ७ ॥
+}} }} }}
+
+But who, controlling the senses by the mind<ref name="p48Manah" />, O Arjuna, with the organs of action without attachment, performeth yoga by action<ref>Karma-Yoga is the consecration of physical energy on the divine Altar; ''i.e.'', the using of one's organs of action simply in service, in obedience to Law and Duty.</ref>, he is worthy. {{float right|{{larger|(7)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।
+
+शरीरयात्राऽपि च ते न {{SIC|प्रसिध्येदकर्मणः|प्रसिद्ध्येदकर्मणः}} ॥ ८ ॥
+}} }} }}
+
+Perform thou right<ref>Regulated, prescribed as a duty; or, regularly.</ref> action, for, action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible. {{float right|{{larger|(8)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

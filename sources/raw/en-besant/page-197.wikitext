@@ -1,0 +1,27 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||THIRTEENTH DISCOURSE.|187}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत ।{{parabr}}
+क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम ॥ ३ ॥
+}} }} }}
+
+Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the wisdom. {{float right|{{larger|(3)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तत्क्षेत्रं यच्च यादृक् च यद्विकारि यतश्च यत् ।{{parabr}}
+स च यो यत्प्रभावश्च तत्समासेन मे शृणु ॥ ४ ॥
+}} }} }}
+
+What that Field is and of what nature, how modified, and whence it is, and what He<ref>Kshetrajña, the Knower of the Field.</ref> is and what His powers, hear that now briefly from Me. {{float right|{{larger|(4)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक् ।{{parabr}}
+ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः ॥ ५ ॥
+}} }} }}
+
+Rishis have sung in manifold ways, in many various chants, and in decisive Brahma-sûtra verses<ref>Short terse sayings, concerning the {{sc|Eternal}}.</ref> full of reasonings. {{float right|{{larger|(5)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

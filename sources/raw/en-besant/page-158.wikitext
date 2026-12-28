@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|148|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+पवनः पवतामस्मि रामः शस्त्रभृतामहम् ।
+
+झषाणां मकरश्चास्मि स्रोतसामस्मि जाह्नवी ॥ ३१ ॥ 
+}} }} }}
+
+Of purifiers I am the wind; Rama of warriors I; and I am Makara of fishes; of streams the Gangâ am I. {{float right|{{larger|{{SIC|{{gap}}|(31)}}}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन ।
+
+अध्यात्मविद्या विद्यानां वादः प्रवदतामहम् ॥ ३२ ॥
+}} }} }}
+
+Of creations the beginning and the ending, and also the middle am I, O Arjuna. Of sciences the science concerning the {{sc|Self}}; the speech of orators I. {{float right|{{larger|(32)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अक्षराणामकारोऽस्मि द्वन्द्वः सामासिकस्य च ।
+
+अहमेवाक्षयः कालो धाताऽहं विश्वतोमुखः ॥ ३३ ॥
+}} }} }}
+
+Of letters the letter A I am, and the duality of a compound<ref>Dvanda.</ref>; I also everlasting Time; I the Supporter, whose face turns everywhere. {{float right|{{larger|(33)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

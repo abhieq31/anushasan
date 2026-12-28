@@ -4,6 +4,7 @@ import path from "node:path";
 import { devanagariToIast, normalizeIastForComparison } from "../lib/iast.ts";
 import type {
   AttributeDefinition,
+  ChapterInfo,
   GitaVerse,
   GretilVerse,
   LockedRevision,
@@ -12,8 +13,16 @@ import type {
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, "data");
+const PUBLIC_DATA_DIR = path.join(ROOT, "public", "data");
+const RAW_DIR = path.join(ROOT, "sources", "raw");
+const RAW_SA_DIR = path.join(RAW_DIR, "sa-wikisource");
+const RAW_EN_DIR = path.join(RAW_DIR, "en-besant");
+const RAW_GRETIL_PATH = path.join(RAW_DIR, "gretil", "bhagvg_u.htm");
 const LOCK_PATH = path.join(DATA_DIR, "sources.lock.json");
 const GITA_PATH = path.join(DATA_DIR, "gita.json");
+const PUBLIC_GITA_PATH = path.join(PUBLIC_DATA_DIR, "gita.json");
+const TODAY_POOL_PATH = path.join(DATA_DIR, "today-pool.json");
+const CHAPTERS_PATH = path.join(DATA_DIR, "chapters.json");
 const GRETIL_PATH = path.join(DATA_DIR, "gretil-witness.json");
 const AUDIT_PATH = path.join(DATA_DIR, "IAST_GRETIL_AUDIT.md");
 const CURATION_PATH = path.join(DATA_DIR, "CURATION.md");
@@ -28,7 +37,7 @@ export const EXPECTED_CHAPTER_COUNTS: readonly number[] = [
   47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 34, 27, 20, 24, 28, 78,
 ];
 
-const SANSKRIT_CHAPTERS: ReadonlyArray<{ chapter: number; title: string }> = [
+const SANSKRIT_CHAPTERS: readonly { chapter: number; title: string }[] = [
   { chapter: 1, title: "भगवद्गीता/अर्जुनविषादयोगः" },
   { chapter: 2, title: "भगवद्गीता/साङ्ख्ययोगः" },
   { chapter: 3, title: "भगवद्गीता/कर्मयोगः" },
@@ -49,12 +58,12 @@ const SANSKRIT_CHAPTERS: ReadonlyArray<{ chapter: number; title: string }> = [
   { chapter: 18, title: "भगवद्गीता/मोक्षसंन्यासयोगः" },
 ];
 
-const BESANT_DISCOURSES: ReadonlyArray<{
+const BESANT_DISCOURSES: readonly {
   chapter: number;
   title: string;
   pageStart: number;
   pageEnd: number;
-}> = [
+}[] = [
   { chapter: 1, title: "Bhagavad-Gita (Besant 4th)/Discourse 1", pageStart: 11, pageEnd: 27 },
   { chapter: 2, title: "Bhagavad-Gita (Besant 4th)/Discourse 2", pageStart: 28, pageEnd: 55 },
   { chapter: 3, title: "Bhagavad-Gita (Besant 4th)/Discourse 3", pageStart: 56, pageEnd: 70 },
@@ -99,7 +108,7 @@ interface MwPage {
 
 interface MwQueryResponse {
   query?: {
-    redirects?: Array<{ from: string; to: string }>;
+    redirects?: { from: string; to: string }[];
     pages?: MwPage[];
   };
 }
@@ -673,7 +682,7 @@ function parseGretilWitness(
     .map((ln) => ln.replace(/\s+/g, " ").trim())
     .filter((ln) => ln.length > 0);
 
-  const byChapter = new Map<number, Array<{ gretilNum: number; iast: string }>>();
+  const byChapter = new Map<number, { gretilNum: number; iast: string }[]>();
   let started = false;
   let buffer: string[] = [];
 
@@ -783,7 +792,7 @@ function buildIastAuditReport(verses: readonly GitaVerse[], gretilVerses: readon
 
   let strictMatches = 0;
   let orthoMatches = 0;
-  const orthoMismatches: Array<{
+  const orthoMismatches: {
     id: string;
     gretilId: string;
     ours: string;
@@ -791,12 +800,12 @@ function buildIastAuditReport(verses: readonly GitaVerse[], gretilVerses: readon
     oursNorm: string;
     gretilNorm: string;
     sim: number;
-  }> = [];
-  const strictOnlyDiffs: Array<{
+  }[] = [];
+  const strictOnlyDiffs: {
     id: string;
     oursNorm: string;
     gretilNorm: string;
-  }> = [];
+  }[] = [];
 
   for (const v of verses) {
     const g = gretilMap.get(v.id);
@@ -878,11 +887,65 @@ function buildIastAuditReport(verses: readonly GitaVerse[], gretilVerses: readon
   return lines.join("\n");
 }
 
+function extractBesantChapterTitle(
+  chapter: number,
+  pageEnd: number,
+  pageTextByNum: ReadonlyMap<number, string>
+): string {
+  const raw = pageTextByNum.get(pageEnd) ?? "";
+  const idx = raw.indexOf("entitled");
+  if (idx === -1) {
+    throw new Error(`Could not find Besant colophon title on DjVu p.${pageEnd} for Discourse ${chapter}`);
+  }
+  const tail = raw.slice(idx);
+  const cMatch = /\{\{c\|([^}]+)\}\}/.exec(tail);
+  if (!cMatch || !cMatch[1]) {
+    throw new Error(`Could not parse {{c|...}} title after colophon on p.${pageEnd} for Discourse ${chapter}`);
+  }
+  const upper = cMatch[1].replace(/\.$/, "").replace(/\s+/g, " ").trim();
+  const minor = new Set(["OF", "BY", "THE", "AND", "FROM", "BETWEEN", "TO", "IN"]);
+  return upper
+    .split(" ")
+    .map((word, i) => {
+      if (i > 0 && minor.has(word)) {
+        return word.toLowerCase();
+      }
+      return word
+        .split("-")
+        .map((part) => (part.length > 0 ? part[0] + part.slice(1).toLowerCase() : part))
+        .join("-");
+    })
+    .join(" ");
+}
+
+function saSnapshotPath(chapter: number): string {
+  return path.join(RAW_SA_DIR, `ch-${String(chapter).padStart(2, "0")}.wikitext`);
+}
+
+function enDiscourseSnapshotPath(chapter: number): string {
+  return path.join(RAW_EN_DIR, `discourse-${String(chapter).padStart(2, "0")}.wikitext`);
+}
+
+function enPageSnapshotPath(page: number): string {
+  return path.join(RAW_EN_DIR, `page-${String(page).padStart(3, "0")}.wikitext`);
+}
+
+function readAndVerifySnapshot(filePath: string, expectedSha256: string, label: string): string {
+  if (!fs.existsSync(filePath)) {
+    throw new Error(`Missing raw snapshot for ${label}: ${path.relative(ROOT, filePath)}`);
+  }
+  const content = fs.readFileSync(filePath, "utf8");
+  const digest = sha256(content);
+  if (digest !== expectedSha256) {
+    throw new Error(`Snapshot SHA-256 mismatch for ${label}: expected ${expectedSha256}, got ${digest}`);
+  }
+  return content;
+}
+
 function buildCurationMarkdown(
   attributes: readonly AttributeDefinition[],
   versesById: ReadonlyMap<string, GitaVerse>
 ): string {
-  // Count verse occurrences to flag shared seed verses
   const usage = new Map<string, string[]>();
   for (const attr of attributes) {
     for (const id of attr.verses) {
@@ -918,19 +981,9 @@ function buildCurationMarkdown(
       if (sharedWith.length > 0) {
         flags.push(`Verse \`${id}\` is also seeded under: ${sharedWith.join(", ")}.`);
       }
-      if (attr.key === "character" && id === "16.4") {
-        flags.push(
-          "Verse `16.4` lists negative/demoniacal traits (hypocrisy, arrogance, conceit, wrath, harshness, unwisdom) — contrast with `16.1–16.3` (fearlessness, purity, steadfastness, etc.), so confirm whether you intended `16.4` as a mirror/warning or meant `16.1–16.3`."
-        );
-      }
-      if (attr.key === "loyalty" && id === "3.11") {
-        flags.push(
-          "Verse `3.11` uses Besant's archaic phrasing \"Shining Ones\" (devatāḥ) for mutual nourishment between gods and humans — confirm it reads cleanly for your \"two-way loyalty\" attribute."
-        );
-      }
       if (attr.key === "self_confession" && id === "2.62") {
         flags.push(
-          "Verses `2.62` and `2.63` trace the downward chain from brooding/desire to ruin (self-examination of failure), rather than explicitly naming confession — confirm this fits."
+          "Verses `2.62` and `2.63` trace the downward chain from brooding/desire to ruin (self-examination of failure), rather than explicitly naming confession."
         );
       }
     }
@@ -959,7 +1012,10 @@ function buildCurationMarkdown(
 
 async function main(): Promise<void> {
   const writeLock = process.argv.includes("--write-lock");
+  const writeSnapshots = process.argv.includes("--write-snapshots");
+  const online = process.argv.includes("--online") || writeLock || writeSnapshots;
   fs.mkdirSync(DATA_DIR, { recursive: true });
+  fs.mkdirSync(PUBLIC_DATA_DIR, { recursive: true });
 
   let saRevsByChapter = new Map<number, FetchedRevision>();
   let enDiscourseRevsByChapter = new Map<number, FetchedRevision>();
@@ -972,7 +1028,7 @@ async function main(): Promise<void> {
     const saMap = await fetchByTitles(
       SA_API,
       SANSKRIT_CHAPTERS.map((c) => c.title),
-      9
+      4
     );
     const lockedSaChapters: SourcesLock["sanskritWikisource"]["chapters"] = [];
     for (const chInfo of SANSKRIT_CHAPTERS) {
@@ -985,7 +1041,7 @@ async function main(): Promise<void> {
     const enDiscMap = await fetchByTitles(
       EN_API,
       BESANT_DISCOURSES.map((d) => d.title),
-      9
+      18
     );
     const lockedDiscourses: SourcesLock["englishBesantWikisource"]["discourses"] = [];
     for (const dInfo of BESANT_DISCOURSES) {
@@ -1004,7 +1060,7 @@ async function main(): Promise<void> {
     for (let p = 11; p <= 274; p++) {
       pageTitles.push(`Page:Bhagavad Gita - Annie Besant 4th edition.djvu/${p}`);
     }
-    const enPageMap = await fetchByTitles(EN_API, pageTitles, 12);
+    const enPageMap = await fetchByTitles(EN_API, pageTitles, 45);
     const lockedPages: SourcesLock["englishBesantWikisource"]["pages"] = [];
     for (let p = 11; p <= 274; p++) {
       const title = `Page:Bhagavad Gita - Annie Besant 4th edition.djvu/${p}`;
@@ -1045,48 +1101,96 @@ async function main(): Promise<void> {
     }
     lock = JSON.parse(fs.readFileSync(LOCK_PATH, "utf8")) as SourcesLock;
 
-    console.log("Fetching pinned revisions and verifying SHA-256 against data/sources.lock.json...");
-    const saFetched = await fetchByLockedRevisions(
-      lock.sanskritWikisource.endpoint,
-      lock.sanskritWikisource.chapters,
-      4
-    );
-    for (const ch of lock.sanskritWikisource.chapters) {
-      const rev = saFetched.get(ch.revid);
-      if (!rev) throw new Error(`Missing locked Sanskrit rev ${ch.revid}`);
-      saRevsByChapter.set(ch.chapter, rev);
-    }
-
-    const discFetched = await fetchByLockedRevisions(
-      lock.englishBesantWikisource.endpoint,
-      lock.englishBesantWikisource.discourses,
-      18
-    );
-    for (const d of lock.englishBesantWikisource.discourses) {
-      const rev = discFetched.get(d.revid);
-      if (!rev) throw new Error(`Missing locked Besant discourse rev ${d.revid}`);
-      enDiscourseRevsByChapter.set(d.chapter, rev);
-    }
-
-    const pageFetched = await fetchByLockedRevisions(
-      lock.englishBesantWikisource.endpoint,
-      lock.englishBesantWikisource.pages,
-      45
-    );
-    for (const p of lock.englishBesantWikisource.pages) {
-      const rev = pageFetched.get(p.revid);
-      if (!rev) throw new Error(`Missing locked Besant page rev ${p.revid}`);
-      enPagesByNum.set(p.page, rev);
-    }
-
-    gretilBytes = await fetchWithRetry(lock.gretilWitness.url);
-    const gretilDigest = sha256(gretilBytes);
-    if (gretilDigest !== lock.gretilWitness.sha256) {
-      throw new Error(
-        `SHA-256 mismatch for GRETIL witness: expected ${lock.gretilWitness.sha256}, got ${gretilDigest}`
+    if (online) {
+      console.log("Fetching pinned revisions upstream and verifying SHA-256 against data/sources.lock.json...");
+      const saFetched = await fetchByLockedRevisions(
+        lock.sanskritWikisource.endpoint,
+        lock.sanskritWikisource.chapters,
+        4
       );
+      for (const ch of lock.sanskritWikisource.chapters) {
+        const rev = saFetched.get(ch.revid);
+        if (!rev) throw new Error(`Missing locked Sanskrit rev ${ch.revid}`);
+        saRevsByChapter.set(ch.chapter, rev);
+      }
+
+      const discFetched = await fetchByLockedRevisions(
+        lock.englishBesantWikisource.endpoint,
+        lock.englishBesantWikisource.discourses,
+        18
+      );
+      for (const d of lock.englishBesantWikisource.discourses) {
+        const rev = discFetched.get(d.revid);
+        if (!rev) throw new Error(`Missing locked Besant discourse rev ${d.revid}`);
+        enDiscourseRevsByChapter.set(d.chapter, rev);
+      }
+
+      const pageFetched = await fetchByLockedRevisions(
+        lock.englishBesantWikisource.endpoint,
+        lock.englishBesantWikisource.pages,
+        45
+      );
+      for (const p of lock.englishBesantWikisource.pages) {
+        const rev = pageFetched.get(p.revid);
+        if (!rev) throw new Error(`Missing locked Besant page rev ${p.revid}`);
+        enPagesByNum.set(p.page, rev);
+      }
+
+      gretilBytes = await fetchWithRetry(lock.gretilWitness.url);
+      const gretilDigest = sha256(gretilBytes);
+      if (gretilDigest !== lock.gretilWitness.sha256) {
+        throw new Error(
+          `SHA-256 mismatch for GRETIL witness: expected ${lock.gretilWitness.sha256}, got ${gretilDigest}`
+        );
+      }
+      console.log("All 301 upstream source digests verified against data/sources.lock.json.");
+    } else {
+      console.log("Reading 301 offline raw snapshots from sources/raw/ and verifying SHA-256...");
+      for (const ch of lock.sanskritWikisource.chapters) {
+        const content = readAndVerifySnapshot(saSnapshotPath(ch.chapter), ch.sha256, `sa ch.${ch.chapter}`);
+        saRevsByChapter.set(ch.chapter, { ...ch, content });
+      }
+      for (const d of lock.englishBesantWikisource.discourses) {
+        const content = readAndVerifySnapshot(
+          enDiscourseSnapshotPath(d.chapter),
+          d.sha256,
+          `en discourse ${d.chapter}`
+        );
+        enDiscourseRevsByChapter.set(d.chapter, { ...d, content });
+      }
+      for (const p of lock.englishBesantWikisource.pages) {
+        const content = readAndVerifySnapshot(enPageSnapshotPath(p.page), p.sha256, `en djvu p.${p.page}`);
+        enPagesByNum.set(p.page, { ...p, content });
+      }
+      if (!fs.existsSync(RAW_GRETIL_PATH)) {
+        throw new Error(`Missing raw GRETIL snapshot: ${path.relative(ROOT, RAW_GRETIL_PATH)}`);
+      }
+      gretilBytes = new Uint8Array(fs.readFileSync(RAW_GRETIL_PATH));
+      const gretilDigest = sha256(gretilBytes);
+      if (gretilDigest !== lock.gretilWitness.sha256) {
+        throw new Error(
+          `Snapshot SHA-256 mismatch for GRETIL witness: expected ${lock.gretilWitness.sha256}, got ${gretilDigest}`
+        );
+      }
+      console.log("All 301 offline snapshot digests verified against data/sources.lock.json.");
     }
-    console.log("All 301 source digests verified against data/sources.lock.json.");
+  }
+
+  if (writeSnapshots) {
+    fs.mkdirSync(RAW_SA_DIR, { recursive: true });
+    fs.mkdirSync(RAW_EN_DIR, { recursive: true });
+    fs.mkdirSync(path.dirname(RAW_GRETIL_PATH), { recursive: true });
+    for (const [ch, rev] of saRevsByChapter.entries()) {
+      fs.writeFileSync(saSnapshotPath(ch), rev.content, "utf8");
+    }
+    for (const [ch, rev] of enDiscourseRevsByChapter.entries()) {
+      fs.writeFileSync(enDiscourseSnapshotPath(ch), rev.content, "utf8");
+    }
+    for (const [p, rev] of enPagesByNum.entries()) {
+      fs.writeFileSync(enPageSnapshotPath(p), rev.content, "utf8");
+    }
+    fs.writeFileSync(RAW_GRETIL_PATH, gretilBytes);
+    console.log("Wrote 301 verified raw snapshots into sources/raw/.");
   }
 
   const pageTextByNum = new Map<number, string>();
@@ -1096,6 +1200,7 @@ async function main(): Promise<void> {
 
   const saVersesByChapter = new Map<number, SanskritVerseRaw[]>();
   const finalVerses: GitaVerse[] = [];
+  const chaptersInfo: ChapterInfo[] = [];
   const anomalies: string[] = [];
   let minSimilarity = 1;
   let minSimRef = "";
@@ -1109,6 +1214,17 @@ async function main(): Promise<void> {
     const saVerses = parseSanskritChapter(ch, saRev.content);
     saVersesByChapter.set(ch, saVerses);
     const besantEntries = parseBesantDiscourse(ch, dInfo.pageStart, dInfo.pageEnd, pageTextByNum);
+
+    const saTitleParts = saRev.title.split("/");
+    const titleSanskrit = (saTitleParts[1] ?? saRev.title).trim();
+    const titleEn = extractBesantChapterTitle(ch, dInfo.pageEnd, pageTextByNum);
+    chaptersInfo.push({
+      chapter: ch,
+      verseCount: saVerses.length,
+      titleSanskrit,
+      titleIast: devanagariToIast(titleSanskrit),
+      titleEn,
+    });
 
     const expectedBesantCount = ch === 13 ? 35 : (EXPECTED_CHAPTER_COUNTS[ch - 1] ?? 0);
     if (besantEntries.length !== expectedBesantCount) {
@@ -1203,12 +1319,27 @@ async function main(): Promise<void> {
   const versesById = new Map<string, GitaVerse>(finalVerses.map((v) => [v.id, v]));
   const attributes = JSON.parse(fs.readFileSync(ATTRIBUTES_PATH, "utf8")) as AttributeDefinition[];
 
-  fs.writeFileSync(GITA_PATH, `${JSON.stringify(finalVerses, null, 2)}\n`, "utf8");
+  // Build data/today-pool.json containing only the deduplicated verses referenced by attributes.json.
+  const poolIdSet = new Set<string>();
+  for (const attr of attributes) {
+    for (const id of attr.verses) {
+      poolIdSet.add(id);
+    }
+  }
+  const todayPool = finalVerses.filter((v) => poolIdSet.has(v.id));
+
+  const gitaSerialized = `${JSON.stringify(finalVerses, null, 2)}\n`;
+  fs.writeFileSync(GITA_PATH, gitaSerialized, "utf8");
+  fs.writeFileSync(PUBLIC_GITA_PATH, gitaSerialized, "utf8");
+  fs.writeFileSync(TODAY_POOL_PATH, `${JSON.stringify(todayPool, null, 2)}\n`, "utf8");
+  fs.writeFileSync(CHAPTERS_PATH, `${JSON.stringify(chaptersInfo, null, 2)}\n`, "utf8");
   fs.writeFileSync(GRETIL_PATH, `${JSON.stringify(gretilVerses, null, 2)}\n`, "utf8");
   fs.writeFileSync(AUDIT_PATH, buildIastAuditReport(finalVerses, gretilVerses), "utf8");
   fs.writeFileSync(CURATION_PATH, buildCurationMarkdown(attributes, versesById), "utf8");
 
-  console.log(`Built ${finalVerses.length} verses -> data/gita.json`);
+  console.log(`Built ${finalVerses.length} verses -> data/gita.json & public/data/gita.json`);
+  console.log(`Built ${todayPool.length} pooled verses -> data/today-pool.json`);
+  console.log(`Built ${chaptersInfo.length} chapters -> data/chapters.json`);
   console.log(`Lowest content-alignment similarity across all 700 verses: ${minSimilarity.toFixed(4)} at ${minSimRef}`);
   if (anomalies.length > 0) {
     console.log(`Non-13 Devanagari re-keys: ${anomalies.join("; ")}`);

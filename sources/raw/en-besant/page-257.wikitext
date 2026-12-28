@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||EIGHTEENTH DISCOURSE.|247}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+अयुक्तः प्राकृतः स्तब्धः शठो नैष्कृतिकोऽलसः ।
+
+विषादी दीर्घसूत्री च कर्ता तामस उच्यते ॥ २८ ॥
+}} }} }}
+
+Discordant, vulgar, stubborn, cheating, malicious, indolent, despairful, procrastinating, that actor is called dark. {{float right|{{larger|(28)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं शृणु ।
+
+प्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय ॥ २९ ॥
+}} }} }}
+
+The division of Reason<ref name="p247Buddhi">Buddhi.</ref> and of firmness also, threefold according to the qualities<ref>Gunas.</ref>, hear thou related, unreservedly and severally, O Dhananjaya. {{float right|{{larger|(29)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+प्रवृत्तिं च निवृत्तिं च कार्याकार्ये भयाभये ।
+
+बन्धं मोक्षं च या वेत्ति बुद्धिः सा पार्थ सात्त्विकी ॥ ३० ॥
+}} }} }}
+
+That which knoweth energy and abstinence, what ought to be done and what ought not to be done, fear and fearlessness, bondage and liberation, that Reason<ref name="p247Buddhi" /> is pure, O Pârtha. {{float right|{{larger|(30)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

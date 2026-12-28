@@ -6,6 +6,9 @@ import path from "node:path";
 const ROOT = process.cwd();
 const TRACKED_OUTPUTS = [
   "data/gita.json",
+  "public/data/gita.json",
+  "data/today-pool.json",
+  "data/chapters.json",
   "data/gretil-witness.json",
   "data/IAST_GRETIL_AUDIT.md",
   "data/CURATION.md",
@@ -15,6 +18,7 @@ function sha256(buf: Uint8Array): string {
   return crypto.createHash("sha256").update(buf).digest("hex");
 }
 
+const online = process.argv.includes("--online");
 const before = new Map<string, Buffer>();
 for (const rel of TRACKED_OUTPUTS) {
   const full = path.join(ROOT, rel);
@@ -24,14 +28,19 @@ for (const rel of TRACKED_OUTPUTS) {
   before.set(rel, fs.readFileSync(full));
 }
 
-execFileSync(process.execPath, ["--experimental-strip-types", "scripts/build-gita.ts"], {
-  cwd: ROOT,
-  stdio: "inherit",
-});
-execFileSync(process.execPath, ["--experimental-strip-types", "scripts/validate-gita.ts"], {
-  cwd: ROOT,
-  stdio: "inherit",
-});
+const buildArgs = [
+  "--disable-warning=MODULE_TYPELESS_PACKAGE_JSON",
+  "--experimental-strip-types",
+  "scripts/build-gita.ts",
+  ...(online ? ["--online"] : []),
+];
+
+execFileSync(process.execPath, buildArgs, { cwd: ROOT, stdio: "inherit" });
+execFileSync(
+  process.execPath,
+  ["--disable-warning=MODULE_TYPELESS_PACKAGE_JSON", "--experimental-strip-types", "scripts/validate-gita.ts"],
+  { cwd: ROOT, stdio: "inherit" }
+);
 
 for (const rel of TRACKED_OUTPUTS) {
   const prev = before.get(rel);

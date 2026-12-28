@@ -1,0 +1,36 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|56|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+मयि सर्वाणि कर्माणि संन्यस्याऽध्यात्मचेतसा ।
+
+निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३० ॥
+}} }} }}
+
+Surrendering all actions to Me, with thy thoughts resting on the supreme {{sc|Self}}, from hope and egoism freed, and of mental fever cured, engage in battle. {{float right|{{larger|(30)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः ।
+
+श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३१ ॥
+}} }} }}
+
+Who abide ever in this teaching of Mine full of faith and free from caviling, they too are released from actions. {{float right|{{larger|(31)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम् ।
+
+सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः ॥ ३२ ॥
+}} }} }}
+
+Who carp at My teaching and act not thereon, senseless, deluded in all knowledge, know thou these mindless ones as fated to be destroyed. {{float right|{{larger|(32)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि ।
+
+प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥ ३३ ॥
+}} }} }}
+{{nop}}<noinclude></noinclude>

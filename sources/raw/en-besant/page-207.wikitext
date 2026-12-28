@@ -1,0 +1,27 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||THIRTEENTH DISCOURSE.|197}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते ।{{parabr}}
+सर्वत्रावस्थितो देहे {{SIC|तथाऽऽमा|तथाऽऽत्मा}} नोपलिप्यते ॥ ३३ ॥
+}} }} }}
+
+As the omnipresent ether is not affected, by reason of its subtlety, so seated everywhere in the body the {{sc|Self}} is not affected. {{float right|{{larger|(33)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः ।{{parabr}}
+क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३४ ॥
+}} }} }}
+
+As the one sun illumineth the whole earth, so the Lord of the Field illumineth the whole Field, O Bhârata. {{float right|{{larger|(34)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा ।{{parabr}}
+भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् ॥ ३५ ॥
+}} }} }}
+
+They who by the eyes of Wisdom perceive this difference between the Field and the Knower of the Field, and the liberation of beings from Matter<ref>Prakriti</ref> they go to the Supreme. {{float right|{{larger|(35)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

@@ -1,0 +1,25 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|FIFTEENTH DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम् ।
+
+छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥ १ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+With roots above, branches below, the [[w:Ashvattha|Asvattha]] is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Veda-knower. {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अधश्चोर्ध्वं प्रसृतास्तस्य शाखाः गुणप्रवृद्धा विषयप्रवालाः ।
+
+अधश्च मूलान्यनुसन्ततानि कर्मानुबन्धीनि मनुष्यलोके ॥ २ ॥
+}} }} }}
+
+Downwards and upwards spread the branches of it, nourished by the qualities<ref>Gunas.</ref>; the objects of the senses its buds; and its roots grow<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

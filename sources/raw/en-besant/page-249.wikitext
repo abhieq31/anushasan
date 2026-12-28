@@ -1,0 +1,28 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||EIGHTEENTH DISCOURSE.|239}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+त्याज्यं दोषवदित्येके कर्म प्राहुर्मनीषिणः ।
+
+यज्ञदानतपः कर्म न त्याज्यमिति चापरे ॥  ३ ॥
+}} }} }}
+
+"Action should be relinquished as an evil,"<ref>Some read: "Because it is evil."</ref> declare some thoughtful men; "acts of sacrifice, gift and austerity should not be relinquished," say others. {{float right|{{larger|(3)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+निश्चयं शृणु मे तत्र त्यागे भरतसत्तम ।
+
+त्यागो हि पुरुषव्याघ्र त्रिविधः सम्प्रकीर्तितः ॥ ४ ॥
+}} }} }}
+
+Hear my conclusions as to that relinquishment, O best of the Bhâratas; since relinquishment, O tiger of men, has been explained as threefold. {{float right|{{larger|(4)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यज्ञदानतपः कर्म न त्याज्यं कार्यमेव तत् ।
+
+यज्ञो दानं तपश्चैव पावनानि मनीषिणाम् ॥ ५ ॥
+}} }} }}
+
+Acts of sacrifice, gift and austerity should not be relinquished, but should be performed;<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

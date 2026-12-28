@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|19}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+क्लैव्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।
+
+क्षुद्रं हृदयदौर्बल्यं {{SIC|त्यक्त्वोत्तिष्ट|त्यक्त्वोत्तिष्ठ}} परन्तप ॥ ३ ॥
+}} }} }}
+
+Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!<ref>Conqueror of foes.</ref> {{float right|{{larger|(3)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+कथं भीष्ममहं सङ्ख्ये द्रोणं च मधुसूदन ।
+
+इषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन ॥ ४ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+How, O Madhusûdana, shall I attack Bhîshma and Drona with arrows in battle, they who are worthy of reverence, O slayer of foes? {{float right|{{larger|(4)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+गुरूनहत्वा हि महानुभावान् श्रेयो भोक्तुं भैक्ष्यमपीह लोके ।
+
+हत्वाऽर्थकामांस्तु गुरूनिहैव भुञ्जीय भोगान्रुधिरप्रदिग्धान् ॥ ५ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

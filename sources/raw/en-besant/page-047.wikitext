@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|37}}</noinclude>renounce the fruit which action yieldeth, and, liberated from the bonds of birth, they go to the blissful seat. {{float right|{{larger|(51)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति ।
+
+तदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च ॥ ५२ ॥
+}} }} }}
+
+When thy mind<ref name="p37Buddhi">Buddhi.</ref> shall escape from this tangle of delusion, then thou shalt rise to indifference as to what has been heard and shall be heard. {{float right|{{larger|(52)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्चला ।
+
+समाधावचला बुद्धिस्तदा योगमवाप्स्यसि ॥ ५३ ॥
+}} }} }}
+
+When thy mind<ref name="p37Buddhi" />, bewildered by the Scriptures<ref>Sruti.</ref>, shall stand immovable, fixed in contemplation, then shalt thou attain unto yoga<ref>To union with Atma, the {{small-caps|Self}}; yoga implies harmony with the divine will. The word translated contemplation is, as before, Samâdhi.</ref>. {{float right|{{larger|(53)}}}}
+{{-}}
+{{dhr}}
+
+{{block center/s}}{{larger block/s}}{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव ।
+}}<noinclude>{{larger block/e}} {{block center/e}}
+{{rule}}
+{{smallrefs}}</noinclude>

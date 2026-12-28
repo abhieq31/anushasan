@@ -1,0 +1,40 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|171}}</noinclude>{{block center|width=350px|<poem>
+If, thinking Thee but friend, importunate,
+O Krishna! or O Yâdava! O friend!
+I cried, unknowing of Thy majesty,
+And careless in the fondness of my love; {{float right|{{larger|(41)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यच्चावहासार्थमसत्कृतोऽसि
+
+विहारशय्यासनभोजनेषु ।
+
+एकोऽथवाऽप्यच्युत तत्समक्षम्
+
+तत्क्षामये त्वामहमप्रमेयम् ॥ ४२ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+If jesting I irreverence showed to Thee,
+At play, reposing, sitting or at meals,
+Alone, O sinless One, or with my friends,
+Forgive my error, O Thou boundless One. {{float right|{{larger|(42)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+पिताऽसि लोकस्य चराचरस्य
+
+त्वमस्य पूज्यश्च गुरुर्गरीयान् ।
+
+न त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यो
+
+लोकत्रयेऽप्यप्रतिमप्रभावः ॥ ४३ ॥
+}} }} }}
+
+{{block center/s|width=350px}}<poem>
+Father of worlds, of all that moves and stands,
+Worthier of reverence than the Guru's self,
+</poem><noinclude>{{block center/e}}</noinclude>

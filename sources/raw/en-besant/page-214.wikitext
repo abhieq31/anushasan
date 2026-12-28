@@ -1,0 +1,29 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|204|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+कर्मणः सुकृतस्याहुः सात्त्विकं निर्मलं फलम् ।
+
+रजसस्तु फलं दुःखमज्ञानं तमसः फलम् ॥ १६ ॥
+}} }} }}
+
+It is said the fruit of a good action is harmonious and spotless; verily the fruit of Motion is pain, and the fruit of Inertia {{SIC|unwisdom|unwisdom.}} {{float right|{{larger|(16)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च ।
+
+प्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥ १७ ॥
+}} }} }}
+
+From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are of Inertia and also unwisdom. {{float right|{{larger|(17)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः ।
+
+जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः ॥ १८ ॥
+}} }} }}
+
+They rise upwards who are settled in Harmony; the Active dwell in the mid-most place: the Inert go downwards, enveloped in the {{SIC|vilest|vilest qualities.}} {{float right|{{larger|(18)}}}}
+{{-}}
+{{dhr}}<noinclude>{{red|proofread with input from https://archive.org/details/bhagavadgitawith00londiala/page/256/mode/2up}}</noinclude>

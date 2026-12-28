@@ -1,0 +1,22 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|60|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+एवं बुद्धेः परं {{SIC|बुध्वा|बुद्ध्वा}} संस्तभ्यात्मानमात्मना ।
+
+जहि शत्रुं महाबाहो कामरूपं दुरासदम् ॥ ४३ ॥
+}} }} }}
+
+Thus understanding Him as greater than the Reason,<ref>Buddhi.</ref> restraining the self by the {{sc|Self}}, slay thou, O mighty-armed, the enemy in the form of desire, difficult to overcome. {{float right|{{larger|(43)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीतासूप॰ कर्मयोगो नाम तृतीयोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{small-caps|Eternal}}, the scripture of Yoga, the dialogue between Sri Krishna and Arjuna, the third discourse, entitled:}}
+
+{{c|THE YOGA OF ACTION.}}
+{{dhr|5em}}
+{{rule|3em}}
+{{nop}}<noinclude>{{dhr}}
+{{rule}}
+{{smallrefs}}</noinclude>

@@ -1,0 +1,10 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|45}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ साङ्ख्ययोगो नाम द्वितीयोऽध्यायः ॥
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{small-caps|Eternal}}, the scripture of Yoga, the dialogue between Sri Krishna and Arjuna, the second discourse, entitled:}}
+
+{{c|YOGA BY THE SANKHYA.}}
+{{dhr|5em}}
+{{rule|3em}}
+{{nop}}<noinclude></noinclude>

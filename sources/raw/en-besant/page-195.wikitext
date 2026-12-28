@@ -1,0 +1,10 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||TWELFTH DISCOURSE.|185}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ भक्तियोगो नाम द्वादशोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the Bhagavad-Gita, the science of the {{sc|Eternal}}, the scripture of Yoga, the dialogue between Shri Krishna and Arjuna, the twelfth discourse, entitled:}}
+
+{{c|THE YOGA OF DEVOTION.}}
+
+
+{{rule|3em}}<noinclude></noinclude>

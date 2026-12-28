@@ -1,0 +1,35 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|62|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+अपरं भवतो जन्म परं जन्म विवस्वतः ।
+
+कथमेतद्विजानीयां त्वमादौ प्रोक्तवानिति ॥ ४ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+Later was Thy birth, earlier the birth of Vivasvân; how then am I to understand that Thou declaredst it in the beginning? {{float right|{{larger|(4)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+बहूनि मे व्यतीतानि जन्मानि तव चार्जुन ।
+
+तान्यहं वेद सर्वाणि न त्वं वेत्थ परन्तप ॥ ५ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+Many births have been left behind by Me and by thee, O Arjuna. I know them all, but thou knowest not thine, O Parantapa. {{float right|{{larger|(5)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अजोऽपि सन्नव्ययात्मा भूतानामीश्वरोऽपि सन् ।
+
+प्रकृतिं {{SIC|स्वामधिष्टाय|स्वामधिष्ठाय}} सम्भवाम्यात्ममायया ॥ ६ ॥
+}} }} }}
+
+Though unborn, the imperishable {{sc|Self}}, and also the Lord of all beings, brooding over nature<noinclude></noinclude>

@@ -1,0 +1,33 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|108|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन ।
+
+आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ ॥ १६ ॥
+}} }} }}
+
+Fourfold in division are the righteous ones who worship me, O Arjuna; the suffering, the seeker for knowledge, the self-interested and the wise, O Lord of the Bhâratas. {{float right|{{larger|(16)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
+
+प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥ १७ ॥
+}} }} }}
+
+Of these the wise, constantly harmonised, worshipping the One, is the best; I am supremely dear to the wise, and he is dear to Me. {{float right|{{larger|(17)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।
+
+आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥ १८ ॥
+}} }} }}
+
+Noble are all these, but I hold the wise as verily Myself; he, {{sc|Self}} united, is fixed on Me, the highest Path. {{float right|{{larger|(18)}}}}
+{{-}}
+{{dhr}}
+
+{{block center/s}}{{larger block/s}}{{lang block|sa|
+बहूनां जन्मनामन्ते ज्ञानवान्मां प्रपद्यते ।
+}}<noinclude>{{larger block/e}} {{block center/e}}</noinclude>

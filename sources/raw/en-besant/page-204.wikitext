@@ -1,0 +1,29 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|194|THE BHAGAVAD-GITA.|}}</noinclude>Supervisor and permitter, supporter, enjoyer, the great Lord, and also the supreme {{sc|Self}}; thus is styled in this body the supreme Spirit.{{SIC|<ref name="p193Prakriti" />|<ref name="p193Purusha" />}} {{float right|{{larger|(23)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह ।{{parabr}}
+सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते ॥ २४ ॥
+}} }} }}
+
+He who thus knoweth Spirit<ref name="p193Purusha" /> and Matter<ref name="p193Prakriti" /> with its qualities,<ref name="p193Gunas" /> in whatsoever condition he may be, he shall not be born again. {{float right|{{larger|(24)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना ।{{parabr}}
+अन्ये साङ्ख्येन योगेन कर्मयोगेन चापरे ॥ २५ ॥
+}} }} }}
+
+Some by meditation behold the {{sc|Self}} in the self by the {{sc|Self}}; others by the Sânkhya Yoga, and others by the Yoga of Action; {{float right|{{larger|(25)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अन्ये त्वेवमजानन्तः श्रुत्वाऽन्येभ्य उपासते ।{{parabr}}
+तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः ॥ २६ ॥
+}} }} }}
+
+Others also, ignorant of this, having heard of it<noinclude>{{rule}}
+{{smallrefs|refx=<ref name="p193Prakriti">Prakriti.</ref><ref name="p193Purusha">Purusha.</ref><ref name="p193Gunas">Gunas.</ref>}}</noinclude>

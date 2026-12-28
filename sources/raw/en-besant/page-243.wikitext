@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SEVENTEENTH DISCOURSE.|233}}</noinclude>This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure. {{float right|{{larger|(17)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सत्कारमानपूजार्थं तपो दम्भेन चैव यत् ।
+
+क्रियते तदिह प्रोक्तं राजसं चलमध्रुवम् ॥ १८ ॥
+}} }} }}
+
+The austerity which is practised with the object of gaining respect, honour and worship, and for ostentation, is said to be of passion, unstable and fleeting. {{float right|{{larger|(18)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+मूढग्राहेणात्मनो यत्पीडया क्रियते तपः ।
+
+परस्योत्सादनार्थं वा तत्तामसमुदाहृतम् ॥ १९ ॥
+}} }} }}
+
+That austerity done under a deluded understanding, with self-torture, or with the object of destroying another, that is declared of darkness. {{float right|{{larger|(20)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+दातव्यमिति यद्दानं दीयतेऽनुपकारिणे ।
+
+देशे काले च पात्रे च तद्दानं सात्त्विकं स्मृतम् ॥ २० ॥
+}} }} }}
+{{nop}}<noinclude></noinclude>

@@ -1,0 +1,32 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|262|THE BHAGAVAD-GITA.|}}</noinclude>Hath this been heard, O son of Prithâ, with one-pointed mind? Has thy delusion, caused by unwisdom, been destroyed, O Dhananjaya? {{float right|{{larger|(72)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+नष्टो मोहः {{SIC|स्मूतिर्लब्धा|स्मृतिर्लब्धा}} त्वत्प्रसादान्मयाऽच्युत ।
+
+स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव ॥ ७३ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+Destroyed is my delusion. I have gained knowledge<ref>Literally "memory".</ref> through Thy grace, O Immutable one. I am firm, my doubts have fled away. I will do according to Thy word. {{float right|{{larger|(73)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|सञ्जय उवाच ।}}
+
+इत्यहं वासुदेवस्य पार्थस्य च महात्मनः ।
+
+संवादमिममश्रौषमद्भुतं रोमहर्षणम् ॥ ७४ ॥
+}} }} }}
+
+{{c|Sanjaya said:}}
+
+I heard this marvellous dialogue of Vâsudeva, and of the great-souled Partha, causing my hair to stand on end. {{float right|{{larger|(74)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

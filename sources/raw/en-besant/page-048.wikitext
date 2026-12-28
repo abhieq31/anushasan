@@ -1,0 +1,33 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|38|THE BHAGAVAD-GITA.|}}
+{{block center/s}}{{larger block/s}}</noinclude>{{lang block|sa|
+स्थितधीः किं प्रभाषेत किमासीत व्रजेत किम् ॥ ५४ ॥
+}} {{larger block/e}} {{block center/e}}
+
+{{c|Arjuna said:}}
+
+What the mark, of him who is stable of mind,<ref name="p38Prajna">Prajnâ.</ref> steadfast in contemplation, O Keshava? How doth the stable-minded<ref>Dhî.</ref> talk, how doth he sit, how walk? {{float right|{{larger|(54)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् ।
+
+आत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ॥ ५५ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+When a man abandoneth, O Pârtha, all the desires of the heart<ref>Manah.</ref>, and is satisfied in the {{sc|Self}} by the {{sc|Self}}, then is he called stable in mind<ref>Prajnâ.</ref>. {{float right|{{larger|(55)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।
+
+वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥ ५६ ॥
+}} }} }}
+
+He whose mind<ref name="p38Prajna" /> is free from anxiety amid pains, indifferent amid pleasures, loosed from<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

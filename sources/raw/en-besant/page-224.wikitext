@@ -1,0 +1,27 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|214|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+गामाविश्य च भूतानि धारयाम्यहमोजसा ।
+
+पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः ॥ १३ ॥
+}} }} }}
+
+Permeating the soil, I support beings by my vital energy, and having become the delicious Soma<ref>"Having become the watery moon" is the accepted translation. Soma is a liquid, drawn from the Soma-plant. "Having become sap" is a probable translation.</ref> I nourish all plants. {{float right|{{larger|(13)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः ।
+
+प्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम् ॥ १४ ॥
+}} }} }}
+
+I, having become the Fire of Life<ref>Vaisvânara.</ref>, take possession of the bodies of breathing things, and united with the life-breaths<ref>Prâna and Apâna.</ref>, I digest the four kinds of food. {{float right|{{larger|(14)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ।
+
+वेदैश्च सर्वैरहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम् ॥ १५ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

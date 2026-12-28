@@ -1,0 +1,16 @@
+{{header
+ | title    = [[../|The Bhagavad-Gita]]
+ | author   = Krishna-Dwaipayana Vyasa
+ | translator = Annie Wood Besant
+ | year     = 
+ | section  = Discourse 14
+ | previous = [[../Discourse 13/]]
+ | next     = [[../Discourse 15/]]
+ | notes    = 
+}}
+{{default layout|Layout 2}}
+
+<pages index="Bhagavad Gita - Annie Besant 4th edition.djvu" from=209 to=218 />
+
+{{rule}}
+{{smallrefs}}

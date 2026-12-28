@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||FOURTEENTH DISCOURSE.|207}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः ।
+
+तुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुतिः ॥ २४ ॥
+}} }} }}
+
+Balanced in pleasure and pain, self-reliant, to whom a lump of earth, a rock and gold are alike, the same to loved and unloved, firm, the same in censure and in praise, {{float right|{{larger|(24)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+मानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः ।
+
+सर्वारंभपरित्यागी गुणातीतः स उच्यते ॥ २५ ॥
+}} }} }}
+
+The same in honour and ignominy, the same to friend and foe, abandoning all undertakings—he is said to have crossed over the qualities.<ref name="p205Gunas" /> {{float right|{{larger|(25)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+मां च योऽव्यभिचारेण भक्तियोगेन सेवते ।
+
+स गुणान्समतीत्यैतान् ब्रह्मभूयाय कल्पते ॥ २६ ॥
+}} }} }}
+
+And he who serveth Me exclusively by the Yoga of devotion, he, crossing beyond the qualities,<ref name="p205Gunas" /> he is fit to become the {{small-caps|Eternal}}. {{float right|{{larger|(26)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs|refx=<ref name="p205Gunas">Gunas.</ref>}}</noinclude>

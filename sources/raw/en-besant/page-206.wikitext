@@ -1,0 +1,27 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|196|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+प्रकृत्यैव च कर्माणि क्रियमाणानि सर्वशः ।{{parabr}}
+यः पश्यति तथाऽऽत्मानमकर्तारं स पश्यति ॥ ३० ॥
+}} }} }}
+
+He who seeth that Matter<ref name="p193Prakriti" /> verily performeth all actions, and that the {{sc|Self}} is actionless, he seeth. {{float right|{{larger|(30)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदा भूतपृथग्भावमेकस्थमनुपश्यति ।{{parabr}}
+तत एव च विस्तारं ब्रह्म संपद्यते तदा ॥ ३१ ॥
+}} }} }}
+
+When he perceiveth the diversified existence of beings as rooted in One, and spreading forth from it, then he reacheth the {{sc|Eternal}} {{float right|{{larger|(31)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अनादित्वान्निर्गुणत्वात्परमात्माऽयमव्ययः ।{{parabr}}
+शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥ ३२ ॥
+}} }} }}
+
+Being beginningless and without qualities<ref name="p193Gunas" />, the imperishable supreme {{sc|Self}}, though seated in the body, O Kaunteya, worketh not nor is affected. {{float right|{{larger|(32)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs|refx=<ref name="p193Prakriti">Prakriti.</ref><ref name="p193Gunas">Gunas.</ref>}}</noinclude>

@@ -1,0 +1,32 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|173}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+किरीटिनं गदिनं चक्रहस्तमिच्छामि त्वां द्रष्टुमहं तथैव ।
+
+तेनैव रूपेण चतुर्भुजेन सहस्रबाहो भव विश्वमूर्ते ॥ ४६ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Diademed, mace and discus in Thy hand.
+Again I fain would see Thee as before;
+Put on again Thy four-armed shape, O Lord,
+O thousand-armed, of forms innumerate. {{float right|{{larger|(46)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+मया प्रसन्नेन तवार्जुनेदम्
+
+रूपं परं दर्शितमात्मयोगात् ।
+
+तेजोमयं विश्वमनन्तमाद्यम्
+
+यन्मे त्वदन्येन न दृष्टपूर्वम् ॥ ४७ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+{{block center/s|width=350px}}<poem>
+Arjuna, by My favour thou hast seen,
+This loftiest Form by yoga's self revealed!
+</poem><noinclude>{{block center/e}}</noinclude>

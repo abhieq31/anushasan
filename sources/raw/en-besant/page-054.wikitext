@@ -1,0 +1,28 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|44|THE BHAGAVAD-GITA.|}}
+{{block center/s}}{{larger block/s}}</noinclude>{{lang block|sa|
+तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥ ७० ॥
+}} {{larger block/e}} {{block center/e}}
+
+He attaineth Peace, into whom all desires flow as rivers flow into the ocean, which is filled with water, but remaineth unmoved—not he who desireth desires. {{float right|{{larger|(70)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः ।
+
+निर्ममो निरहङ्कारः स शान्तिमधिगच्छति ॥ ७१ ॥
+}} }} }}
+
+Whoso forsaketh all desires and goeth onwards free from yearnings, selfless and without egoism—he goeth to Peace. {{float right|{{larger|(71)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति ।
+
+स्थित्वाऽस्यामन्तकालेऽपि ब्रह्म निर्वाणमृच्छति ॥ ७२ ॥
+}} }} }}
+
+This is the {{sc|Eternal}} state, O son of Prithâ. Having attained thereto, none is bewildered. Who, even at the death-hour, is established therein, he goeth to the Nirvâna of the {{sc|Eternal}}. {{float right|{{larger|(72)}}}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

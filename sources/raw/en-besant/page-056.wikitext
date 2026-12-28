@@ -1,0 +1,36 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|THIRD DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन ।
+
+तत्किं कर्मणि घोरे मां नियोजयसि केशव ॥ १ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+If it be thought by Thee that knowledge is superior to action, O Janârdana, why dost Thou, O Keshava, enjoin on me this terrible action? {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे ।
+
+तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम् ॥ २ ॥
+}} }} }}
+
+With these perplexing words Thou only confusest my understanding<ref>Buddhi.</ref>; therefore tell me with certainty the one way by which I may reach bliss. {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+लोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयाऽनघ ।
+
+ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् ॥ ३ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

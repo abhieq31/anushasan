@@ -1,0 +1,37 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|16|THE BHAGAVAD GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः ।
+
+उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥ ४३ ॥
+}} }} }}
+
+By these caste-confusing misdeeds of the slayers of the family, the everlasting caste customs<ref name="p16Dharma">Dharma.</ref> and family customs<ref name="p16Dharma" /> are abolished. {{float right|{{larger|(43)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।
+
+नरके नियतं वासो भवतीत्यनुशुश्रुम ॥ ४४ ॥
+}} }} }}
+
+The abode of the men whose family customs<ref name="p16Dharma" /> are extinguished, O Janârdana, is everlastingly in hell. Thus have we heard. {{float right|{{larger|(44)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अहो बत महत्पापं कर्तुं व्यवसिता वयम् ।
+
+यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥ ४५ ॥
+}} }} }}
+
+Alas! in committing a great sin are we engaged, we who are endeavouring to kill our kindred from greed of the pleasures of kingship. {{float right|{{larger|(45)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।
+
+धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥ ४६ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

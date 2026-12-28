@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|175}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+{{c|सञ्जय उवाच ।}}
+
+इत्यर्जुनं वासुदेवस्तथोक्त्वा
+
+स्वकं रूपं दर्शयामास भूयः ।
+
+आश्वासयामास च भीतमेनम्
+
+भूत्वा पुनः सौम्यवपुर्महात्मा ॥ ५० ॥
+}} }} }}
+
+{{c|Sanjaya said:}}
+
+Vâsudeva, having thus spoken to Arjuna, again manifested His own Form, and consoled the terrified one, the Mahâtman again assuming a gentle form. {{float right|{{larger|(50)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन ।
+
+इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः ॥ ५१ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+Beholding again Thy gentle human Form, O Janârdana, I am now collected, and am restored to my own nature. {{float right|{{larger|(51)}}}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

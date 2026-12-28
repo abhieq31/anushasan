@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||THIRTEENTH DISCOURSE.|193}}</noinclude>Know thou that Matter<ref name="p193Prakriti">Prakriti.</ref> and Spirit<ref name="p193Purusha">Purusha.</ref> are both without beginning; and know thou also that modifications and qualities<ref name="p193Gunas">Gunas.</ref> are all Matter<ref name="p193Prakriti" />-born. {{float right|{{larger|(20)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।{{parabr}}
+पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥ २१ ॥
+}} }} }}
+
+
+Matter<ref name="p193Prakriti" /> is called the cause of the generation of causes and effects; Spirit<ref name="p193Purusha" /> is called the cause of the enjoyment of pleasure and pain. {{float right|{{larger|(21)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+पुरुषः प्रकृतिस्थो हि भुङ्‌क्ते प्रकृतिजान्गुणान् ।{{parabr}}
+कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु ॥ २२ ॥
+}} }} }}
+
+
+Spirit<ref name="p193Purusha" /> seated in Matter<ref name="p193Prakriti" /> useth the qualities born of Matter<ref name="p193Prakriti" />; attachment to the qualities<ref name="p193Gunas" /> is the cause of his births in good and evil wombs. {{float right|{{larger|(22)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+उपद्रष्टाऽनुमन्ता च भर्ता भोक्ता महेश्वरः ।{{parabr}}
+परमात्मेति चाप्युक्तो देहेऽस्मिन्पुरुषः परः ॥ २३ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

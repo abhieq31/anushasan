@@ -1,0 +1,29 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|169}}</noinclude>{{block center|width=350px|<poem>
+How should they otherwise, O loftiest Self!
+First Cause! Brahmâ Himself less great than Thou.
+Infinite, God of Gods, home of all worlds,
+Unperishing, Sat, Asat,<ref>Being, Non-Being.</ref> {{sc|That}} supreme! {{float right|{{larger|(37)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+त्वमादिदेवः पुरुषः पुराणस्त्वमस्य विश्वस्य परं निधानम् ।
+
+वेत्ताऽसि वेद्यं च परं च धाम त्वया ततं विश्वमनन्तरूप ॥ ३८ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+First of the Gods, most ancient Man Thou art.
+Supreme receptacle of all that lives;
+Knower and known, the dwelling-place on high;
+In Thy vast Form the universe is spread. {{float right|{{larger|(38)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+वायुर्यमोऽग्निर्वरुणः शशाङ्कः प्रजापतिस्त्वं प्रपितामहश्च ।
+
+नमो नमस्तेऽस्तु सहस्रकृत्वः पुनश्च भूयोऽपि नमो नमस्ते ॥ ३९ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

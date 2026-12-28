@@ -1,0 +1,19 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|20|THE BHAGAVAD-GITA.|}}</noinclude>Better in this world to eat even the beggar's crust than to slay these most noble Gurus. Slaying these Gurus, our well-wishers,<ref>More often translated, "desirous of wealth," but the word is used elsewhere for well-wisher, "desirous of good," and the term is more in accordance with the tone of Arjuna's remarks.</ref> I should taste of blood-besprinkled feasts. {{float right|{{larger|(5)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः ।
+
+यानेव हत्वा न जिजीविषाम: तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः ॥ ६ ॥
+}} }} }}
+
+Nor know I which for us be the better, that we conquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhritarâshtra. {{float right|{{larger|(6)}}}}
+{{-}}
+{{dhr}}
+
+{{block center/s}}{{larger block/s}}{{lang block|sa|
+कार्पण्यदोषोपहतस्वभावः पृच्छामि त्वां धर्मसम्मूढचेताः ।
+}}<noinclude>{{larger block/e}}{{block center/e}}
+{{rule}}
+{{smallrefs}}</noinclude>

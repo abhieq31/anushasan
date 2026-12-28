@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||TENTH DISCOURSE.|145}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।
+
+इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥ २२ ॥
+}} }} }}
+
+Of the Vedas I am the Sâma-Veda; I am Vâsava of the Shining Ones; and of the senses I am the mind<ref>Manah.</ref>; I am of living beings the intelligence<ref>{{SIC|Chetana|Chetanâ}}.</ref>. {{float right|{{larger|(22)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम् ।
+
+वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३ ॥
+}} }} }}
+
+And of the Rudras<ref name="p145Celestial">Celestial beings.</ref> Shañkara am I; Vittesha of the Yakshas and Râkshasas<ref>Semi-human beings.</ref>; and of the Vasus<ref name="p145Celestial" /> I am Pâvaka; Meru of high mountains am I. {{float right|{{larger|(23)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।
+
+सेनानीनामहं स्कन्दः सरसामस्मि सागरः ॥ २४ ॥
+}} }} }}
+
+And know Me, O Pârtha, of household priests the chief, Brihaspati: of generals I am Skanda; of lakes I am the ocean. {{float right|{{larger|(24)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

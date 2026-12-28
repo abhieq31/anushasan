@@ -1,0 +1,35 @@
+<noinclude><pagequality level="4" user="Kdbhalerao" />{{RunningHeader|10|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।
+
+उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥ २५ ॥
+}} }} }}
+
+Over against Bhîshma, Drona and all the rulers of the world, said: "O Pârtha, behold these Kurus gathered together." {{float right|{{larger|(25)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।
+
+आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥ २६ ॥
+}} }} }} 
+
+Then saw Pârtha standing there, uncles and grandfathers, teachers, mother's brothers, cousins, sons and grandsons, comrades, {{float right|{{larger|(26)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि ।
+
+तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ॥ २७ ॥
+}} }} }}
+
+Fathers-in-law and benefactors also in both armies; seeing all these kinsmen thus standing arrayed, Kaunteya,<ref>The son of Kuntî, Arjuna.</ref> {{float right|{{larger|(27)}}}}
+{{-}}
+{{dhr}}
+
+{{block center/s}}{{larger block/s}}
+{{lang|sa|कृपया परयाऽऽविष्टो विषीदन्निदमब्रवीत् ।}}
+{{nop}}<noinclude>{{larger block/e}}{{block center/e}}
+{{rule}}
+{{smallrefs}}</noinclude>

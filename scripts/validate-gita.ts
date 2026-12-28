@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { devanagariToIast } from "../lib/iast.ts";
-import type { AttributeDefinition, GitaVerse, SourcesLock } from "../lib/types.ts";
+import type { AttributeDefinition, ChapterInfo, GitaVerse, SourcesLock } from "../lib/types.ts";
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, "data");
@@ -55,6 +55,7 @@ const MARKUP_RESIDUE_IAST = /[{}\[\]<>=]|&#|&nbsp;|'''/;
 export interface ValidationResult {
   verseCount: number;
   chapterCount: number;
+  todayPoolCount: number;
   spotChecksPassed: number;
   attributeCount: number;
 }
@@ -62,6 +63,9 @@ export interface ValidationResult {
 export function validateGitaData(rootDir: string = ROOT): ValidationResult {
   const dataDir = path.join(rootDir, "data");
   const gitaPath = path.join(dataDir, "gita.json");
+  const publicGitaPath = path.join(rootDir, "public", "data", "gita.json");
+  const todayPoolPath = path.join(dataDir, "today-pool.json");
+  const chaptersPath = path.join(dataDir, "chapters.json");
   const attributesPath = path.join(dataDir, "attributes.json");
   const lockPath = path.join(dataDir, "sources.lock.json");
 
@@ -78,9 +82,18 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
     throw new Error("data/sources.lock.json is incomplete or malformed");
   }
 
-  const verses = JSON.parse(fs.readFileSync(gitaPath, "utf8")) as GitaVerse[];
+  const gitaRaw = fs.readFileSync(gitaPath);
+  const verses = JSON.parse(gitaRaw.toString("utf8")) as GitaVerse[];
   if (!Array.isArray(verses) || verses.length !== 700) {
     throw new Error(`Expected 700 verses, got ${Array.isArray(verses) ? verses.length : "non-array"}`);
+  }
+
+  if (!fs.existsSync(publicGitaPath)) {
+    throw new Error("Missing public/data/gita.json");
+  }
+  const publicGitaRaw = fs.readFileSync(publicGitaPath);
+  if (Buffer.compare(gitaRaw, publicGitaRaw) !== 0) {
+    throw new Error("public/data/gita.json is not byte-identical to data/gita.json");
   }
 
   const seenIds = new Set<string>();
@@ -144,6 +157,29 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
     }
   }
 
+  // Validate data/chapters.json
+  const chapters = JSON.parse(fs.readFileSync(chaptersPath, "utf8")) as ChapterInfo[];
+  if (!Array.isArray(chapters) || chapters.length !== 18) {
+    throw new Error(`Expected 18 entries in data/chapters.json, got ${Array.isArray(chapters) ? chapters.length : "non-array"}`);
+  }
+  let chapterSum = 0;
+  for (let i = 0; i < 18; i++) {
+    const ci = chapters[i];
+    if (!ci || ci.chapter !== i + 1) {
+      throw new Error(`data/chapters.json broken at index ${i}`);
+    }
+    if (ci.verseCount !== EXPECTED_CHAPTER_COUNTS[i]) {
+      throw new Error(`data/chapters.json verseCount mismatch for chapter ${ci.chapter}`);
+    }
+    if (!ci.titleSanskrit.trim() || !ci.titleIast.trim() || !ci.titleEn.trim()) {
+      throw new Error(`Empty title in data/chapters.json for chapter ${ci.chapter}`);
+    }
+    chapterSum += ci.verseCount;
+  }
+  if (chapterSum !== 700) {
+    throw new Error(`data/chapters.json total verseCount ${chapterSum} !== 700`);
+  }
+
   // Mandatory Chapter 13 content spot-check (first, three middle, last)
   for (const check of CHAPTER_13_SPOT_CHECKS) {
     const v = byId.get(check.id);
@@ -173,6 +209,7 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
     throw new Error(`Expected 10 attributes in attributes.json, got ${Array.isArray(attributes) ? attributes.length : "non-array"}`);
   }
   const attrKeys = new Set<string>();
+  const expectedPoolIds = new Set<string>();
   for (const attr of attributes) {
     if (!attr.key.trim() || !attr.title.trim()) {
       throw new Error("Attribute missing key or title");
@@ -188,12 +225,33 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
       if (!byId.has(id)) {
         throw new Error(`Attribute "${attr.key}" references unknown verse "${id}"`);
       }
+      expectedPoolIds.add(id);
+    }
+  }
+
+  // Validate data/today-pool.json matches deduplicated union of attributes.json
+  const todayPool = JSON.parse(fs.readFileSync(todayPoolPath, "utf8")) as GitaVerse[];
+  if (!Array.isArray(todayPool) || todayPool.length !== expectedPoolIds.size) {
+    throw new Error(
+      `data/today-pool.json expected ${expectedPoolIds.size} verses, got ${Array.isArray(todayPool) ? todayPool.length : "non-array"}`
+    );
+  }
+  const poolSeen = new Set<string>();
+  for (const pv of todayPool) {
+    if (!expectedPoolIds.has(pv.id) || poolSeen.has(pv.id)) {
+      throw new Error(`Unexpected or duplicate verse "${pv.id}" in data/today-pool.json`);
+    }
+    poolSeen.add(pv.id);
+    const full = byId.get(pv.id);
+    if (!full || JSON.stringify(pv) !== JSON.stringify(full)) {
+      throw new Error(`data/today-pool.json entry "${pv.id}" does not match data/gita.json`);
     }
   }
 
   return {
     verseCount: verses.length,
     chapterCount: byChapter.size,
+    todayPoolCount: todayPool.length,
     spotChecksPassed: CHAPTER_13_SPOT_CHECKS.length,
     attributeCount: attributes.length,
   };
@@ -202,7 +260,7 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
 if (process.argv[1] !== undefined && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
   const result = validateGitaData();
   console.log(
-    `Validation passed: ${result.chapterCount} chapters, ${result.verseCount} verses, ${result.spotChecksPassed}/5 Ch.13 content spot-checks, ${result.attributeCount} attributes.`
+    `Validation passed: ${result.chapterCount} chapters, ${result.verseCount} verses, ${result.todayPoolCount} today-pool verses, ${result.spotChecksPassed}/5 Ch.13 content spot-checks, ${result.attributeCount} attributes.`
   );
-  console.log(`Files checked: ${path.relative(ROOT, GITA_PATH)}, ${path.relative(ROOT, ATTRIBUTES_PATH)}, ${path.relative(ROOT, LOCK_PATH)}`);
+  console.log(`Files checked: ${path.relative(ROOT, GITA_PATH)}, public/data/gita.json, data/today-pool.json, data/chapters.json, ${path.relative(ROOT, ATTRIBUTES_PATH)}, ${path.relative(ROOT, LOCK_PATH)}`);
 }

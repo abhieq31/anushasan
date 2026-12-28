@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|92|THE BHAGAVAD-GITA.|}}</noinclude>Brahmachâri,<ref>A Brahmachârî is a man who is keeping the vow of continence, a celibate.</ref> the mind<ref name="p92Manah">Manah.</ref> controlled, thinking on Me, harmonised, let him sit aspiring after Me. {{float right|{{larger|(14)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+युञ्जन्नेवं सदाऽऽत्मानं योगी नियतमानसः ।
+
+शान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ॥ १५ ॥
+}} }} }}
+
+The Yogî ever united thus with the {{sc|Self}}, with the mind<ref name="p92Manah" /> controlled, goeth to Peace, to the supreme Bliss<ref>Nirvana.</ref> that abideth in Me. {{float right|{{larger|(15)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः ।
+
+न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥ १६ ॥
+}} }} }}
+
+Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakefulness, O Arjuna. {{float right|{{larger|(16)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+युक्ताहारविहारस्य  युक्तचेष्टस्य कर्मसु ।
+
+युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥ १७ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

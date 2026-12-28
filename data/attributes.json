@@ -31,21 +31,21 @@
     "key": "physical_courage",
     "title": "Physical Courage",
     "one_line": "",
-    "verses": ["2.14", "2.56"],
+    "verses": ["2.14", "2.56", "16.1"],
     "orders": []
   },
   {
     "key": "loyalty",
     "title": "Loyalty",
     "one_line": "",
-    "verses": ["3.11"],
+    "verses": ["9.22"],
     "orders": []
   },
   {
     "key": "human_touch",
     "title": "Human Touch",
     "one_line": "",
-    "verses": ["12.13"],
+    "verses": ["12.13", "16.2"],
     "orders": []
   },
   {
@@ -59,14 +59,14 @@
     "key": "character",
     "title": "Character",
     "one_line": "",
-    "verses": ["6.5", "6.6", "16.4"],
+    "verses": ["6.5", "6.6", "16.1", "16.2", "16.3"],
     "orders": []
   },
   {
     "key": "self_confession",
     "title": "Self-Confession",
     "one_line": "",
-    "verses": ["6.5", "2.62", "2.63"],
+    "verses": ["2.62", "2.63", "18.63"],
     "orders": []
   }
 ]

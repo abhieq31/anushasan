@@ -1,0 +1,10 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SEVENTH DISCOURSE.|113}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ ज्ञानयोगो नाम सप्तमोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{small-caps|Eternal}}, the scripture of Yoga, the dialogue between Shrî Krishna and Arjuna, the seventh discourse, entitled:}}
+
+{{c|THE YOGA OF DISCRIMINATIVE KNOWLEDGE.}}
+{{dhr|3em}}
+{{rule|3em}}
+{{nop}}<noinclude></noinclude>

@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|TWELFTH DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+एवं सततयुक्ता ये भक्तास्त्वां पर्युपासते ।
+
+ये चाप्यक्षरमव्यक्तं तेषां के योगवित्तमाः ॥ १ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+Those devotees who ever harmonised worship Thee, and those also who worship the Indestructible, the Unmanifested, {{SIC|whether}} of these is the more learned in yoga? {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+मय्यावेश्य मनो ये मां नित्ययुक्ता उपासते ।
+
+श्रद्धया परयोपेतास्ते मे युक्ततमा मताः ॥ २ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+They who with mind<ref>Manah.</ref> fixed on Me ever harmonised worship Me, with faith supreme endowed, these, in My opinion, are best in yoga. {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

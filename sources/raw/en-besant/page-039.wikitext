@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|29}}</noinclude>As marvellous one regardeth him; as marvellous another speaketh thereof; as marvellous another heareth thereof; yet having heard none indeed understandeth. {{float right|{{larger|(29)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+देही नित्यमवध्योऽयं देहे सर्वस्य भारत ।
+
+तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि ॥ ३० ॥
+}} }} }}
+ 
+This dweller in the body of everyone is ever invulnerable, O Bhârata; therefore thou shouldst not grieve for any creature. {{float right|{{larger|(30)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि ।
+
+धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते ॥ ३१ ॥
+}} }} }}
+
+Further, looking to thine own duty<ref>Dharma.</ref> thou shouldst not tremble; for there is nothing more welcome to a Kshattriya<ref>A person of the second, the warrior, caste.</ref> than righteous war. {{float right|{{larger|(31)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम् ।
+
+सुखिनः क्षत्रियाः पार्थ लभन्ते युद्धमीदृशम् ॥ ३२ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

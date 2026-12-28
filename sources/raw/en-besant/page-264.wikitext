@@ -1,0 +1,24 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|254|THE BHAGAVAD-GITA.|}}</noinclude>He who doeth the duty<ref name="p252Karma" /> laid down by his own nature incurreth not sin. {{float right|{{larger|(47)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् ।
+
+सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः ॥ ४८ ॥
+}} }} }}
+
+Congenital duty<ref name="p252Karma" />, O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke. {{float right|{{larger|(48)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+असक्तबुद्धिः सर्वत्र जितात्मा विगतस्पृहः ।
+
+नैष्कर्म्यसिद्धिं परमां संन्यासेनाधिगच्छति ॥ ४९ ॥
+}} }} }}
+
+He whose Reason<ref name="p254Buddhi">Buddhi.</ref> is everywhere unattached, the self-subdued, dead to desires, he goeth by renunciation to the supreme perfection of freedom from obligation.<ref name="p252Karma" /> {{float right|{{larger|(49)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs|refx=<ref name="p252Karma">Karma.</ref>}}</noinclude>

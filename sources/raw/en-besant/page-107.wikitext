@@ -1,0 +1,32 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SIXTH DISCOURSE|97}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः ।
+
+सर्वथा वर्त्तमानोऽपि स योगी मयि वर्तते ॥ ३१ ॥
+}} }} }}
+
+He who, established in unity, worshippeth Me abiding in all beings, that Yogi liveth in Me, whatever his mode of living. {{float right|{{larger|(31)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन ।
+
+सुखं वा यदि वा दुःखं स योगी परमो मतः ॥ ३२ ॥
+}} }} }}
+
+He who, through the likeness of the {{sc|Self}}<ref>The same {{sc|Self}} shining in the heart of each.</ref>, O Arjuna, seeth equality in everything, whether pleasant or painful, he is considered a perfect Yogî. {{float right|{{larger|(32)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+योऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन ।
+
+एतस्याहं न पश्यामि चञ्चलत्वात्स्थितिं स्थिराम् ॥ ३३ ॥
+}} }} }}
+
+{{SIC|This yoga|Arjuna said: This yoga}} which Thou hast declared to be by equanimity, O Madhusûdana, I see not a stable foundation for it, owing to restlessness; {{float right|{{larger|(33)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

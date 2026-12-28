@@ -1,0 +1,35 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||ELEVENTH DISCOURSE.|163}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+अमी च त्वां धृतराष्ट्रस्य पुत्राः
+
+सर्वे सहैवावनिपालसङ्घैः ।
+
+भीष्मो द्रोणः सूतपुत्रस्तथाऽसौ
+
+सहास्मदीयैरपि योधमुख्यैः ॥ २६ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+The sons of Dhṛitarâshtra, and with them
+The multitude of all these kings of earth,
+Bhîshma, and Drona, Sûta's royal son,
+And all the noblest warriors of our hosts, {{float right|{{larger|(26)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+वक्त्राणि ते त्वरमाणा विशन्ति
+
+दंष्ट्राकरालानि भयानकानि ।
+
+केचिद्विलग्ना दशनान्तरेषु
+
+संदृश्यन्ते चूर्णितैरुत्तमाङ्गैः ॥ २७ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Into Thy gaping mouths they hurrying rush,
+Tremendous-toothed and terrible to see;
+Some caught within the gaps between Thy teeth
+Are seen, their heads to powder crushed and ground. {{float right|{{larger|(27)}}}}</poem>}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

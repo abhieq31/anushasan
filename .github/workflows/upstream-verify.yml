@@ -1,0 +1,24 @@
+name: Upstream Source Verification
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verify-upstream:
+    name: Verify pinned lockfile digests against live Wikisource & GRETIL
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify live upstream sources against data/sources.lock.json
+        run: npm run data:check:upstream

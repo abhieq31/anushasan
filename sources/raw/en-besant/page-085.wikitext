@@ -1,0 +1,32 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||FOURTH DISCOURSE.|75}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+योगसंन्यस्तकर्माणं ज्ञानसञ्छिन्नसंशयम् ।
+
+आत्मवन्तं न कर्माणि निबध्नन्ति धनञ्जय ॥ ४१ ॥
+}} }} }}
+
+He who hath renounced actions by yoga, who hath cloven asunder doubt by wisdom, who is ruled by the {{sc|Self}},<ref>Madhusûdana explains ''âtmavantam'' as "always watchful."</ref> actions do not bind him, O Dhananjaya. {{float right|{{larger|(41)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तस्मादज्ञानसम्भूतं हृत्स्थं ज्ञानासिनाऽऽत्मनः ।
+
+छित्त्वैनं संशयं योगमातिष्ठोत्तिष्ठ भारत ॥ ४२ ॥
+}} }} }}
+
+Therefore, with the sword of the wisdom of the {{sc|Self}} cleaving asunder this ignorance-born doubt dwelling in thy heart, be established in yoga. Stand up, O Bhârata. {{float right|{{larger|(42)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीतासूप॰ ज्ञानविभागयोगो नाम चतुर्थोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{sc|Eternal}}, the scripture of {{SIC|Yoga|Yoga,}} the dialogue between Shri Krishna and Arjuna, the fourth discourse, entitled:}}
+
+{{c|THE YOGA OF WISDOM.}}
+{{dhr|5em}}
+{{rule|3em}}
+{{nop}}<noinclude>{{dhr}}
+{{rule}}
+{{smallrefs}}</noinclude>

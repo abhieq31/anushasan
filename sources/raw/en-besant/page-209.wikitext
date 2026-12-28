@@ -1,0 +1,34 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|FOURTEENTH DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम् ।
+
+यज्ज्ञात्वा मुनयः सर्वे परां सिद्धिमितो गताः ॥ १ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+I will again proclaim that supreme Wisdom, of all wisdom the best, which having known, all the Sages<ref>Munis.</ref> have gone hence to the supreme Perfection. {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः ।
+
+सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥ २ ॥
+}} }} }}
+
+Having taken refuge in this Wisdom and being assimilated to My own nature, they are not re-born even in the emanation of a universe, nor are disquieted in the dissolution. {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+मम योनिर्महद्ब्रह्म तस्मिन् गर्भं दधाम्यहम् ।
+
+सम्भवः सर्वभूतानां ततो भवति भारत ॥ ३ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

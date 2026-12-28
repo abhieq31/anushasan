@@ -1,0 +1,27 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|SIXTH DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+अनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।
+
+स संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥ १ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+He that performeth such action as his duty, independently of the fruit of action, he is an ascetic,<ref>The ascetic, the Sannyâsî, lights no sacrificial fire and performs no sacrifices nor ceremonies; but merely to omit these, without true renunciation, is not to be a real ascetic.</ref> he is a Yogî, not he that is without fire, and without rites. {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।
+
+न ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन ॥ २ ॥
+}} }} }}
+
+That which is called renunciation, know thou that as yoga, O Pândava; nor doth any one become a Yogî with the formative will<ref>Sankalpa, the imaginative faculty that makes plans for the future.</ref> unrenounced. {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

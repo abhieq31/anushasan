@@ -1,0 +1,33 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|52|THE BHAGAVAD-GITA.|}}</noinclude>the {{sc|Self}} is satisfied, and is content in the {{sc|Self}}, for him verily there is nothing to do; {{float right|{{larger|(17)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन ।
+
+न चास्य सर्वभूतेषु कश्चिदर्थव्यपाश्रयः ॥ १८ ॥
+}} }} }}
+
+For him there is no interest in things done, in this world, nor any in things not done, nor doth any object of his depend on any being. {{float right|{{larger|(18)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तस्मादसक्तः सततं कार्यं कर्म समाचर ।
+
+असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥ १९ ॥
+}} }} }}
+
+Therefore, without attachment, constantly perform action which is duty, for, by performing action without attachment, man verily reacheth the Supreme. {{float right|{{larger|(19)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।
+
+लोकसङ्ग्रहमेवापि सम्पश्यन्कर्तुमर्हसि ॥ २० ॥
+}} }} }}
+
+Janaka and others indeed attained to perfection by action: then having an eye to the welfare of {{SIC|he|the}} world also, thou shouldst perform action. {{float right|{{larger|(20)}}}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

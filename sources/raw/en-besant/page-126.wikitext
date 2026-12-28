@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|116|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् ।
+
+यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥ ५ ॥
+}} }} }}
+
+And he who, casting off the body, goeth forth thinking upon Me only at the time of the end, he entereth into My being: there is no doubt of that. {{float right|{{larger|(5)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् ।
+
+तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥ ६ ॥
+}} }} }}
+
+Whosoever at the end abandoneth the body, thinking upon any being, to that being only he goeth, O Kaunteya, ever to that conformed in nature. {{float right|{{larger|(6)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च ।
+
+मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम् ॥ ७ ॥
+}} }} }}
+
+Therefore at all times think upon Me only and fight. With mind<ref>Manah.</ref> and Reason<ref>Buddhi.</ref> set on Me, without doubt thou shalt come to Me. {{float right|{{larger|(7)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

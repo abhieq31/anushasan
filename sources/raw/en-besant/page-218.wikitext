@@ -1,0 +1,20 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|208|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+ब्रह्मणो हि प्रतिष्ठाऽहममृतस्याव्ययस्य च ।
+
+शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च ॥ २७ ॥
+}} }} }}
+
+For I am the abode of the {{small-caps|Eternal}}, and of the indestructible nectar of immortality, of immemorial righteousness,<ref>Dharma.</ref> and of unending bliss. {{float right|{{larger|(27)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ गुणत्रयविभागयोगो नाम चतुर्दशोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{sc|Eternal}}, the scripture of Yoga, the dialogue between Shri Krishna and Arjuna, the fourteenth discourse entitled:}}
+
+{{c|THE YOGA OF SEPARATION FROM THE THREE QUALITIES.}}
+
+{{custom rule|sp|40|d|10|sp|40}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

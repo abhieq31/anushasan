@@ -2,28 +2,49 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { describe, it } from "node:test";
-import type { AttributeDefinition, GitaVerse } from "../lib/types.ts";
+import type { AttributeDefinition, ChapterInfo, GitaVerse } from "../lib/types.ts";
 import { CHAPTER_13_SPOT_CHECKS, validateGitaData } from "../scripts/validate-gita.ts";
 
 const ROOT = process.cwd();
 
-describe("gita.json, attributes.json, and sources.lock.json validation", () => {
-  it("passes full schema, 18-chapter/700-verse count, markup, IAST, and Ch.13 spot-checks", () => {
+describe("gita.json, today-pool.json, chapters.json, attributes.json, and sources.lock.json validation", () => {
+  it("passes full schema, 18-chapter/700-verse count, today-pool, public copy, markup, IAST, and Ch.13 spot-checks", () => {
     const res = validateGitaData(ROOT);
     assert.equal(res.chapterCount, 18);
     assert.equal(res.verseCount, 700);
+    assert.equal(res.todayPoolCount, 29);
     assert.equal(res.spotChecksPassed, CHAPTER_13_SPOT_CHECKS.length);
     assert.equal(res.attributeCount, 10);
   });
 
-  it("keeps one_line and orders strictly empty in data/attributes.json for user curation", () => {
+  it("keeps one_line and orders strictly empty in data/attributes.json and applies updated seed verses", () => {
     const attrs = JSON.parse(
       fs.readFileSync(path.join(ROOT, "data/attributes.json"), "utf8")
     ) as AttributeDefinition[];
+    const byKey = new Map<string, AttributeDefinition>(attrs.map((a) => [a.key, a]));
     for (const attr of attrs) {
       assert.equal(attr.one_line, "", `Expected empty one_line for ${attr.key}`);
       assert.deepEqual(attr.orders, [], `Expected empty orders for ${attr.key}`);
     }
+    assert.deepEqual(byKey.get("loyalty")?.verses, ["9.22"]);
+    assert.deepEqual(byKey.get("human_touch")?.verses, ["12.13", "16.2"]);
+    assert.deepEqual(byKey.get("character")?.verses, ["6.5", "6.6", "16.1", "16.2", "16.3"]);
+    assert.deepEqual(byKey.get("physical_courage")?.verses, ["2.14", "2.56", "16.1"]);
+    assert.deepEqual(byKey.get("self_confession")?.verses, ["2.62", "2.63", "18.63"]);
+  });
+
+  it("generates 18 chapter entries summing to 700 verses with Sanskrit, IAST, and Besant English titles", () => {
+    const chapters = JSON.parse(
+      fs.readFileSync(path.join(ROOT, "data/chapters.json"), "utf8")
+    ) as ChapterInfo[];
+    assert.equal(chapters.length, 18);
+    assert.equal(
+      chapters.reduce((sum, c) => sum + c.verseCount, 0),
+      700
+    );
+    assert.equal(chapters[0]?.titleEn, "The Despondency of Arjuna");
+    assert.equal(chapters[1]?.titleEn, "Yoga by the Sankhya");
+    assert.equal(chapters[17]?.titleEn, "The Yoga of Liberation by Renunciation");
   });
 
   it("re-keys Chapter 13 from Besant (2)..(35) to 13.1..13.34 and omits variant (1)", () => {

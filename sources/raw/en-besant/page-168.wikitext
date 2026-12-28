@@ -1,0 +1,34 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|158|THE BHAGAVAD-GITA.|}}</noinclude>{{c|Arjuna said:}}
+
+{{block center|width=350px|<poem>
+Within Thy Form, O God, the Gods I see,
+All grades of beings with distinctive marks;
+Brahma, the Lord, upon His lotus-throne,
+The Rishis all, and Serpents, the Divine. {{float right|{{larger|(15)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अनेकबाहूदरवक्त्रनेत्रम्
+
+पश्यामि त्वां सर्वतोऽनन्तरूपम् ।
+
+नान्तं न मध्यं न पुनस्तवादिम्
+
+पश्यामि विश्वेश्वर विश्वरूप ॥ १६ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+With mouths, eyes, arms, breasts multitudinous,
+I see Thee everywhere, unbounded Form.
+Beginning, middle, end, nor source of Thee,
+Infinite Lord, infinite Form, I find; {{float right|{{larger|(16)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+किरीटिनं गदिनं चक्रिणं च तेजोराशिं सर्वतो दीप्तिमन्तम् ।
+
+पश्यामि त्वां दुर्निरीक्ष्यं समन्ताद् दीप्तानलार्कद्युतिमप्रमेयम् ॥ १७ ॥
+}} }} }}
+{{nop}}<noinclude></noinclude>

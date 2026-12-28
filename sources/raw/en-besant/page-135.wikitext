@@ -1,0 +1,10 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||EIGHTH DISCOURSE.|125}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ योगशास्त्रेऽक्षरब्रह्मयोगो नामाष्टमोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{small-caps|Eternal}}, the scripture of Yoga, the dialogue between Shrî Krishna and Arjuna, the eighth discourse, entitled:}}
+
+{{c|THE YOGA OF THE INDESCTRUCTIBLE SUPREME ETERNAL.}}
+{{dhr|3em}}
+{{rule|3em}}
+{{nop}}<noinclude></noinclude>

@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{c|{{larger|SECOND DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|सञ्जय उवाच ।}}
+
+तं तथा कृपयाऽऽविष्टमश्रुपूर्णाकुलेक्षणम् ।
+
+विषीदन्तमिदं वाक्यमुवाच मधुसूदनः ॥ १ ॥
+}} }} }}
+
+{{c|Sanjaya said:}}
+
+To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words: {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}} 
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+कुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् ।
+
+अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन ॥ २ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+Whence hath this dejection befallen thee in this perilous strait, ignoble<ref>Literally, un-âryan.</ref>, heaven-closing<ref>Literally, non-svargan: cowardice in the warrior closed on him the door of svarga, heaven.</ref>, infamous, O Arjuna? {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

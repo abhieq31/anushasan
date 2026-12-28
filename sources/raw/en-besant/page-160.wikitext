@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|150|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनञ्जयः ।
+
+मुनीनामप्यहं व्यासः कवीनामुशना कविः ॥ ३७ ॥
+}} }} }}
+
+Of the Vṛishnis<ref name="p150family">A family, or clan, among the Hindus.</ref> Vâsudeva am I; of the Pândavas<ref name="p150family" /> Dhananjaya; of the Sages<ref>Munis.</ref> also I am Vyâsa; of poets Ushanâ the Bard. {{float right|{{larger|(37)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम् ।
+
+मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम् ॥ ३८ ॥
+}} }} }}
+
+Of rulers I am the sceptre; of those that seek victory I am statesmanship; and of secrets I am also silence; the knowledge of knowers am I. {{float right|{{larger|(38)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यच्चापि सर्वभूतानां बीजं तदहमर्जुन ।
+
+न तदस्ति विना यत्स्यान्मया भूतं चराचरम् ॥ ३९ ॥
+}} }} }}
+ 
+And whatsoever is the seed of all beings, that am I, O Arjuna; nor is there aught, moving or unmoving, that may exist bereft of Me. {{float right|{{larger|(39)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

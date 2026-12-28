@@ -109,7 +109,21 @@ Every editorial transformation is deterministic, verified in [`scripts/build-git
   - Named template parameters (e.g. `width=350px` in Chapter 11 stanzas `11.15–11.49`) stripped before rendering verse text.
   - Opening chapter headings inside Sanskrit `<poem>` tags (`अथ श्रीमद्भगवद्गीता`, `प्रथमोऽध्यायः`, `अथ द्वितीयोऽध्यायः`, `अथ चतुर्थोऽध्यायः`) stripped.
 
-### 4.3 GRETIL Audit Witness Quirks
+### 4.3 Committed Offline Snapshots (`sources/raw/`)
+All **301 pinned raw source files** are committed under `sources/raw/` so CI runs **100% offline** with zero runtime dependency on Wikimedia or GRETIL:
+- `sources/raw/sa-wikisource/ch-01.wikitext` .. `ch-18.wikitext` (CC BY-SA 4.0)
+- `sources/raw/en-besant/discourse-01.wikitext` .. `discourse-18.wikitext` (public domain / CC BY-SA 4.0)
+- `sources/raw/en-besant/page-011.wikitext` .. `page-274.wikitext` (public domain / CC BY-SA 4.0)
+- `sources/raw/gretil/bhagvg_u.htm` (test-only audit witness)
+
+Normal `npm run data:check` verifies every single file's SHA-256 against `data/sources.lock.json` offline. Upstream re-verification against live Wikimedia/GRETIL endpoints lives in the manual `workflow_dispatch`-only workflow (`.github/workflows/upstream-verify.yml`).
+
+### 4.4 Chapter Titles (`data/chapters.json`)
+- `titleSanskrit` is extracted from each pinned Sanskrit Wikisource page title after `/`; `titleIast` is generated deterministically via `lib/iast.ts`.
+- `titleEn` is extracted verbatim from each Besant 4th DjVu colophon (`entitled:}} ... {{c|...}}`) converted from ALL CAPS to Title Case without substituting wording.
+- Note: Besant Discourse 8 colophon on DjVu p.135 prints the OCR spelling `INDESCTRUCTIBLE` (`The Yoga of the Indesctructible Supreme Eternal`). Preserved verbatim from the pinned witness and noted transparently here.
+
+### 4.5 GRETIL Audit Witness Quirks
 When parsing `bhagvg_u.htm` strictly for the offline `node:test` IAST audit (never shown in the app):
 - GRETIL prints `2.22` (`vāsāṃsi jīrṇāni yathā vihāya...`) with a typo label `2.20` (recorded in `data/gretil-witness.json` as `2.20 (misprinted, seq 22)`).
 - GRETIL prints trailing periods on verse labels `2.66.` and `7.11.`.

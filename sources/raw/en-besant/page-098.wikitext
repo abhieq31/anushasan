@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|88|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते ।
+
+योगारूढस्य तस्यैव शमः कारणमुच्यते ॥ ३ ॥
+}} }} }}
+
+For a Sage who is seeking Yoga, action is called the means; for the same Sage, when he is enthroned in yoga, serenity is called the means. {{float right|{{larger|(3)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते ।
+
+सर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते ॥ ४ ॥
+}} }} }}
+
+When a man feeleth no attachment either for the objects of sense or for actions, renouncing the formative will,<ref>Sankalpa.</ref> then, he is said to be enthroned in yoga. {{float right|{{larger|(4)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत् ।
+
+आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥ ५ ॥
+}} }} }}
+
+Let him raise the self by the {{sc|Self}} and not let the self become depressed; for verily is the {{sc|Self}} the friend of the self, and also the {{sc|Self}} the self's enemy; {{float right|{{larger|(5)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

@@ -1,0 +1,14 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|86|THE BHAGAVAD-GITA.|}}</noinclude>worlds, and the Lover of all beings, he goeth to Peace. {{float right|{{larger|(29)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीतासूप॰ संन्यासयोगो नाम पञ्चमोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{small-caps|Eternal}}, the scripture of Yoga, in the dialogue between Shrî Krishna and Arjuna, the fifth discourse, entitled:}}
+
+{{c|THE YOGA OF THE RENUNCIATION OF ACTION.}}
+{{dhr|5em}}
+{{rule|3em}}
+{{nop}}<noinclude></noinclude>

@@ -1,0 +1,43 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|160|THE BHAGAVAD-GITA.|}}
+{{block center/s|width=350px}}</noinclude><poem>
+I see Thy face, as sacrificial fire
+Blazing, its splendour burneth up the worlds. {{float right|{{larger|(19)}}}}</poem>
+{{block center/e}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+द्यावापृथिव्योरिदमन्तरं हि
+
+व्याप्तं त्वयैकेन दिशश्च सर्वाः ।
+
+दृष्ट्वाऽद्भुतं रूपमुग्रं तवेदम्
+
+लोकत्रयं प्रव्यथितं महात्मन् ॥ २० ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+By Thee alone are filled the earth, the heavens,
+And all the regions that are stretched between;
+The triple worlds sink down, O mighty One,
+Before Thine awful manifested Form. {{float right|{{larger|(20)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अमी हि त्वां सुरसङ्घा विशन्ति
+
+केचिद्भीताः प्राञ्जलयो गृणन्ति ।
+
+स्वस्तीत्युक्त्वा महर्षिसिद्धसङ्घाः
+
+स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः ॥ २१ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+To Thee the troops of Suras enter in,
+Some with joined palms in awe invoking Thee;
+Banded Maharshis, Siddhas, cry: "All hail"!
+Chanting Thy praises with resounding songs. {{float right|{{larger|(21)}}}}</poem>}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

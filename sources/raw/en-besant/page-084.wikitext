@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|74|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+न हि ज्ञानेन सदृशं पवित्रमिह विद्यते ।
+
+तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति ॥ ३८ ॥
+}} }} }}
+
+Verily there is no purifier in this world like wisdom; he that is perfected in yoga finds it in the {{sc|Self}} in due season. {{float right|{{larger|(38)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः ।
+
+ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति ॥ ३९ ॥
+}} }} }}
+
+The man who is full of faith<ref>Who is intent upon faith.</ref> obtaineth wisdom, and he also who hath mastery over his senses; and, having obtained wisdom, he goeth swiftly to the supreme Peace. {{float right|{{larger|(39)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति ।
+
+नायं लोकोऽस्ति न परो न सुखं संशयात्मनः ॥ ४० ॥
+}} }} }}
+
+But the ignorant, faithless, doubting self goeth to destruction; nor this world, nor that beyond, nor happiness, is there for the doubting self. {{float right|{{larger|(40)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

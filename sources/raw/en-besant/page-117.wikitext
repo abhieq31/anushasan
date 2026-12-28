@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SEVENTH DISCOURSE.|107}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+त्रिभिर्गुणमयैर्भावैरेभिः सर्वमिदं जगत् ।
+
+मोहितं नाभिजानाति मामेभ्यः परमव्ययम् ॥ १३ ॥
+}} }} }}
+
+All this world, deluded by these natures made by the three qualities,<ref name="p107Gunas">Gunas.</ref> knoweth not Me, above these, imperishable. {{float right|{{larger|(13)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+दैवी ह्येषा गुणमयी मम माया दुरत्यया ।
+
+मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते ॥ १४ ॥
+}} }} }}
+
+This divine illusion<ref name="p107Maya">Mâyâ.</ref> of Mine, caused by the qualities,<ref name="p107Gunas" /> is hard to pierce; they who come to Me, they cross over this illusion.<ref name="p107Maya" />{{float right|{{larger|(14)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः ।
+
+माययाऽपहृतज्ञाना आसुरं भावमाश्रिताः ॥ १५॥
+}} }} }}
+
+The evil-doing, the deluded, the vilest men, they come not to Me, they whose wisdom is destroyed by illusion,<ref name="p107Maya" /> who have embraced the nature of demons.<ref>Asuras, the opponents of the Suras or gods.</ref>{{float right|{{larger|(15)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

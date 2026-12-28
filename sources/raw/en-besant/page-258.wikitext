@@ -1,0 +1,28 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|248|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+यया धर्ममधर्मं च कार्यं चाकार्यमेव च ।
+
+अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी ॥ ३१ ॥
+}} }} }}
+
+That by which one understandeth away Right and Wrong<ref>Dharma and Adharma, Right and Wrong in the widest sense, law and lawlessness.</ref> and also what ought to be done and what ought not to be done, that Reason,<ref name="p248Buddhi">Buddhi.</ref> O Pârtha, is passionate. {{float right|{{larger|(31)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अधर्मं धर्ममिति या मन्यते तमसा वृता ।
+
+सर्वार्थान् विपरीतांश्च बुद्धिः सा पार्थ तामसी ॥ ३२ ॥
+}} }} }}
+
+That which, enwrapped in darkness, thinketh wrong<ref>Adharma.</ref> to be right<ref>Dharma.</ref> and seeth all things subverted, that Reason<ref name="p248Buddhi" />, O Pârtha, is of darkness. {{float right|{{larger|32)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+धृत्या यया धारयते मनःप्राणेन्द्रियक्रियाः ।
+
+योगेनाव्यभिचारिण्या धृतिः सा पार्थ सात्त्विकी ॥ ३३ ॥
+}} }} }}
+
+The unwavering firmness by which, through Yoga, one restraineth the activity of the mind<ref>Manah.</ref>,<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

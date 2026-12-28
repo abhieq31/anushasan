@@ -1,0 +1,29 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|64|THE BHAGAVAD-GITA.|}}
+{{block center/s}}{{larger block/s}}</noinclude>{{lang block|sa|
+त्यक्त्वा देहं पुनर्जन्म नैति मामेति सोऽर्जुन ॥ ९ ॥
+}} {{larger block/e}} {{block center/e}}
+
+He who thus knoweth My divine birth and action, in its essence, having abandoned the body, cometh not to birth again, but cometh unto Me, O Arjuna. {{float right|{{larger|(9)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+वीतरागभयक्रोधा मन्मया मामुपाश्रिताः ।
+
+बहवो ज्ञानतपसा पूता मद्भावमागताः ॥ १० ॥
+}} }} }}
+
+Freed from passion, fear and anger, filled with Me, taking refuge in Me, purified in the fire<ref>Tapas, from tap, blazing like fire.</ref> of wisdom, many have entered into My Being. {{float right|{{larger|(10)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम् ।
+
+मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ ११ ॥
+}} }} }}
+
+However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Pârtha. {{float right|{{larger|(11)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

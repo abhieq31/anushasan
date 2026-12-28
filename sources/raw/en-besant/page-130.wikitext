@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|120|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।
+
+नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥ १५ ॥
+}} }} }}
+
+Having come to Me, these Mahâtmâs come not again to birth, the place of pain, non-eternal; they have gone to the highest bliss. {{float right|{{larger|(15)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।
+
+मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥ १६ ॥
+}} }} }}
+
+The worlds, beginning with the world of Brahmâ, they come and go, O Arjuna; but he who cometh unto Me, O Kaunteya, he knoweth birth no more. {{float right|{{larger|(16)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः ।
+
+रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥ १७ ॥
+}} }} }}
+
+The people who know the day of Brahmâ, a thousand ages<ref>Yugas.</ref> in duration, and the night a thousand ages in ending, they know day and night. {{float right|{{larger|(17)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

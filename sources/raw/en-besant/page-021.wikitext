@@ -1,0 +1,40 @@
+<noinclude><pagequality level="4" user="Kdbhalerao" />{{RunningHeader||FIRST DISCOURSE.|11}}
+{{block center/s}}{{larger block/s}}</noinclude>{{lang block|sa|{{c|अर्जुन उवाच ।}}
+
+दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ॥ २८ ॥
+}} {{larger block/e}} {{block center/e}}
+
+Deeply moved to pity, thus uttered in sadness:
+
+{{c|Arjuna said:}}
+
+Seeing these my kinsmen, O Krishna, arrayed, eager to fight, {{float right|{{larger|(28)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सीदन्ति मम गात्राणि मुखं च परिशुष्यति ।
+
+वेपथुश्च शरीरे मे रोमहर्षश्च जायते ॥ २९ ॥
+}} }} }}
+
+My limbs fail and my mouth is parched, my body quivers, and my hair stands on end, {{float right|{{larger|(29)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते ।
+
+न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ॥ ३० ॥
+}} }} }}
+
+Gândîva slips from my hand, and my skin burns all over, I am not able to stand, my mind is whirling, {{float right|{{larger|(30)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+निमित्तानि च पश्यामि विपरीतानि केशव ।
+
+न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ॥ ३१ ॥
+}} }} }}
+{{nop}}<noinclude></noinclude>

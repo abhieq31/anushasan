@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|212|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+ममैवांशो जीवलोके जीवभूतः सनातनः ।
+
+मनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति ॥ ७ ॥
+}} }} }}
+
+A portion of Mine own Self, transformed in the world of life into an immortal Spirit,<ref>Jîva, a life, individualised from the Universal Spirit.</ref> draweth round itself the senses of which the mind<ref name="p212Manah">Manah.</ref> is the sixth, veiled in matter<ref>Prakriti.</ref>. {{float right|{{larger|(7)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+शरीरं यदवाप्नोति यच्चाप्युत्क्रामतीश्वरः ।
+
+गृहित्वैतानि संयाति वायुर्गन्धानिवाशयात् ॥ ८ ॥
+}} }} }}
+
+When the Lord acquireth a body and when He abandoneth it, He seizeth these<ref>The senses and the mind.</ref> and goeth with them, as the wind takes fragrances from their {{SIC|retreats|retreats.}} {{float right|{{larger|(8)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+श्रोत्रं चक्षुः स्पर्शनं च रसनं घ्राणमेव च ।
+
+अधिष्ठाय मनश्चायं विषयानुपसेवते ॥ ९ ॥
+}} }} }}
+
+Enshrined in the ear, the eye, the touch, the taste and the smell, and in the mind<ref name="p212Manah" /> also, He enjoyeth the objects of the {{SIC|senses|senses.}} {{float right|{{larger|(9)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

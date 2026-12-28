@@ -1,0 +1,31 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SEVENTEENTH DISCOURSE.|231}}</noinclude>The sacrifice which is offered by men without desire for fruit, as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure. {{float right|{{larger|(11)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अभिसन्धाय तु फलं दम्भार्थमपि चैव यत् ।
+
+इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ॥ १२ ॥
+}} }} }}
+
+The sacrifice offered with a view verily to fruit, and also indeed for self-glorification, O best of the Bhâratas; know thou that to be of passion. {{float right|{{larger|(12)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+विधिहीनमसृष्टान्नं मन्त्रहीनमदक्षिणम् ।
+
+श्रद्धाविरहितं यज्ञं तामसं परिचक्षते ॥ १३ ॥
+}} }} }}
+
+The sacrifice contrary to the ordinances, without distributing food, devoid of words of power<ref>Mantras.</ref> and without gifts<ref>To the officiating priests.</ref>, empty of faith, is said to be of darkness. {{float right|{{larger|(13)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+देवद्विजगुरुप्राज्ञपूजनं शौचमार्जवम् ।
+
+ब्रह्मचर्यमहिंसा च शारीरं तप उच्यते ॥ १४ ॥
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

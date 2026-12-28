@@ -1,0 +1,34 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|102|THE BHAGAVAD-GITA.|}}</noinclude>from sin, fully perfected through manifold births, he reacheth the supreme goal. {{float right|{{larger|(45)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः ।
+
+कर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ॥ ४६ ॥
+}} }} }}
+
+The Yogî is greater than the ascetics; he is thought to be greater than even the wise; the Yogî is greater than the men of action; therefore become thou a Yogî, O Arjuna! {{float right|{{larger|(46)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+योगिनामपि सर्वेषां मद्गतेनान्तरात्मना ।
+
+श्रद्धावान्भजते यो मां स मे युक्ततमो मतः ॥ ४७ ॥
+}} }} }}
+
+And among all Yogîs, he who, full of faith, with the inner {{sc|Self}} abiding in Me, adoreth Me, he is considered by Me to be the most completely harmonised. {{float right|{{larger|(47)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ अध्यात्मयोगो नाम षष्ठोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the {{sc|Bhagavad-Gita}}, the science of the {{small-caps|Eternal}}, the scripture of Yoga, in the dialogue between Shrî Krishna and Arjuna, the sixth discourse, entitled:}}
+
+{{c|THE YOGA OF SELF-SUBDUAL.}}
+
+{{rule|3em}}
+{{nop}}<noinclude></noinclude>

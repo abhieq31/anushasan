@@ -1,0 +1,29 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||SECOND DISCOURSE.|43}}</noinclude>as the gale hurries away a ship upon the waters. {{float right|{{larger|(67)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तस्माद्यस्य महाबाहो निगृहीतानि सर्वशः ।
+
+इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥ ६८ ॥
+}} }} }}
+
+Therefore, O mighty-armed, whose senses are all completely restrained from the objects of sense, of him the understanding is well poised. {{float right|{{larger|(68)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+या निशा सर्वभूतानां तस्यां जागर्ति संयमी ।
+
+यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः ॥ ६९ ॥
+}} }} }}
+ 
+That which is the night of all beings, for the disciplined man is the time of waking; when other beings are waking, then is it night for the sage who seeth<ref>The sage is awake to things over which the ordinary man sleeps and the eyes of the sage are open to truths shut out from the common vision, while ''vice versa'' that which is real for the masses is illusion for the sage.</ref>. {{float right|{{larger|(69)}}}}
+{{-}}
+{{dhr}}
+
+{{block center/s}}{{larger block/s}}{{lang block|sa|
+आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् ।
+}}<noinclude>{{larger block/e}} {{block center/e}}
+{{rule}}
+{{smallrefs}}</noinclude>

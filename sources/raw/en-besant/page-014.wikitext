@@ -1,0 +1,24 @@
+<noinclude><pagequality level="4" user="Kdbhalerao" />{{RunningHeader|4|THE BHAGAVAD-GITA.|}}</noinclude>Thou, Lord, and Bhîshma, and Karna and Kripa, conquering in battle; Ashvatthâmâ, Vikarna, and Saumadatti<ref>The son of Somadatta.</ref> also; {{float right|{{larger|(8)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः ।
+
+नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः  ॥ ९ ॥
+}} }} }}
+
+And many others, heroes, for my sake renouncing their lives, with {{SIC|divers|diverse}} weapons and missiles, and all well-skilled in war. {{float right|{{larger|(9)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम् ।
+
+पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्  ॥ १० ॥
+}} }} }}
+
+Yet insufficient seems this army of ours, though marshalled by Bhîshma, while that army of theirs seems sufficient, though marshalled by Bhîma;<ref>The commentators differ in their interpretation of this verse; Anandagiri takes it to mean just the reverse of Shridhara Svâmi, "aparyâptam" being taken by the one as "insufficient," by the other as "unlimited." </ref> {{float right|{{larger|(10)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

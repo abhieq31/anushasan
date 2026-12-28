@@ -1,0 +1,28 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|32|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+एषा तेऽभिहिता साङ्ख्ये बुद्धिर्योगे त्विमां शृणु ।
+
+बुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ॥ ३९ ॥
+}} }} }}
+
+This teaching set forth to thee is in accordance with the [[w:Samkhya|Sâñkhya]]<ref>One of the six systems of Indian philosophy dealing with evolution.</ref>; hear it now according to the Yoga<ref>Another of the same systems, dealing with meditation.</ref>, imbued with which teaching, O Pârtha, thou shalt cast away the bonds of action. {{float right|{{larger|(39)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते ।
+
+स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥ ४० ॥
+}} }} }}
+
+In this there is no loss of effort, nor is there transgression. Even a little of this knowledge<ref>Dharma.</ref> protects from great fear. {{float right|{{larger|(40)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{SIC|व्ययसायात्मिका|व्यवसायात्मिका}} बुद्धिरेकेह कुरुनन्दन ।
+
+बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥ ४१ ॥
+}} }} }}
+
+The determinate Reason<ref>Buddhi.</ref> is but one-pointed,<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

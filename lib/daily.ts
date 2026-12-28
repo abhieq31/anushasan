@@ -201,24 +201,17 @@ export function getCyclePermutation(
   return perm;
 }
 
-/**
- * Deterministic daily assignment from local calendar date.
- * - Attributes rotate 1 -> 10 strictly by local day index.
- * - Verses (and orders, if populated) cycle through a fixed-seed shuffle
- *   with no repeats until the list cycles.
- */
-export function getDailyAssignment(
-  date: Date,
+export function getDailyAssignmentForDateKey(
+  dateKey: string,
   attributes: readonly AttributeDefinition[],
-  versesById: ReadonlyMap<string, GitaVerse>,
-  timeZone?: string
+  versesById: ReadonlyMap<string, GitaVerse>
 ): DailyAssignment {
   if (attributes.length === 0) {
     throw new Error("attributes list must not be empty");
   }
 
-  const local = getLocalDateParts(date, timeZone);
-  const dayIndex = getDayIndexFromLocalDate(local.year, local.month, local.day);
+  const { year, month, day } = parseDateKey(dateKey);
+  const dayIndex = getDayIndexFromLocalDate(year, month, day);
   const attrCount = attributes.length;
   const attributeIndex = positiveMod(dayIndex, attrCount);
   const occurrenceIndex = Math.floor(dayIndex / attrCount);
@@ -255,7 +248,7 @@ export function getDailyAssignment(
   }
 
   return {
-    dateKey: local.dateKey,
+    dateKey,
     dayIndex,
     attributeIndex,
     occurrenceIndex,
@@ -263,6 +256,22 @@ export function getDailyAssignment(
     verse,
     order,
   };
+}
+
+/**
+ * Deterministic daily assignment from local calendar date.
+ * - Attributes rotate 1 -> 10 strictly by local day index.
+ * - Verses (and orders, if populated) cycle through a fixed-seed shuffle
+ *   with no repeats until the list cycles.
+ */
+export function getDailyAssignment(
+  date: Date,
+  attributes: readonly AttributeDefinition[],
+  versesById: ReadonlyMap<string, GitaVerse>,
+  timeZone?: string
+): DailyAssignment {
+  const local = getLocalDateParts(date, timeZone);
+  return getDailyAssignmentForDateKey(local.dateKey, attributes, versesById);
 }
 
 /** Report unlocks at 19:00 (7 PM) local time. */

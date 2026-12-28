@@ -1,0 +1,39 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|174|THE BHAGAVAD-GITA.|}}
+{{block center/s|width=350px}}</noinclude><poem>
+Radiant, all-penetrating, endless, first,
+That none except thyself hath ever seen. {{float right|{{larger|(47)}}}}</poem>
+{{block center/e}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+न वेदयज्ञाध्ययनैर्न दानैर्न च क्रियाभिर्न तपोभिरुग्रैः ।
+
+एवंरूपः शक्य अहं नृलोके द्रष्टुं त्वदन्येन कुरुप्रवीर ॥ ४८ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Nor sacrifice, nor Vedas, alms, nor works,
+Nor sharp austerity, nor study deep,
+Can win the vision of this Form for man,
+Foremost of Kurus, thou alone hast seen. {{float right|{{larger|(48)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+मा ते व्यथा मा च विमूढभावो
+
+दृष्ट्वा रूपं घोरमीदृङ्ममेदम् ।
+
+व्यपेतभीः प्रीतमनाः पुनस्त्वम्
+
+तदेव मे रूपमिदं प्रपश्य ॥ ४९ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Be not bewildered, be thou not afraid,
+Because thou hast beheld this awful Form;
+Cast fear away, and let thy heart rejoice;
+Behold again Mine own familiar shape. {{float right|{{larger|(49)}}}}</poem>}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

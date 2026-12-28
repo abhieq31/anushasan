@@ -1,0 +1,10 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|198|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ क्षेत्रक्षेत्रज्ञविभागयोगो नाम त्रयोदशोऽध्यायः ।
+}} }} }}
+
+{{fine block|Thus in the glorious Upanishads of the Bhagavad-Gita, the science of the {{sc|Eternal}}, the scripture of Yoga, the dialogue between Shrî Krishna and Arjuna, the thirteenth discourse entitled:}}
+
+{{c|THE YOGA OF THE DISTINCTION BETWEEN THE FIELD AND THE KNOWER OF THE FIELD.}}
+
+
+{{rule|3em}}<noinclude></noinclude>

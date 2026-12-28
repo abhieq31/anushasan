@@ -1,0 +1,29 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|236|THE BHAGAVAD-GITA.|}}</noinclude>goodness; likewise, O Pârtha, the word "{{sc|Sat}}" is used in the sense of a good work. {{float right|{{larger|(26)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यज्ञे तपसि दाने च स्थितिः सदिति चोच्यते ।
+
+कर्म चैव तदर्थीयं सदित्येवाभिधीयते ॥ २७ ॥
+}} }} }}
+
+Steadfastness in sacrifice, austerity and gift is also called "{{sc|Sat}}", and action for the sake of the Supreme<ref>{{sc|Tat}}.</ref> is also named "{{sc|Sat}}." {{float right|{{larger|(27)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अश्रद्धया हुतं दत्तं तपस्तप्तं कृतं च यत् ।
+
+असदित्युच्यते पार्थ न च तत्प्रेत्य नो इह ॥ २८ ॥
+}} }} }}
+
+Whatsoever is wrought without faith, oblation, gift, austerity, or other deed, "Asat" it is called, O Pârtha; it is nought, here or hereafter. {{float right|{{larger|(28)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इति श्रीमद्भगवद्गीता॰ श्रद्धात्रयविभागयोगो नाम सप्तदशोऽध्यायः ।
+}} }} }}
+{{nop}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

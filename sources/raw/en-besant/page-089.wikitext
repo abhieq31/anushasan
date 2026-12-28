@@ -1,0 +1,32 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||FIFTH DISCOURSE.|79}}</noinclude>the eyes, he holdeth: "The senses move among the objects of the senses." {{float right|{{larger|(9)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।
+
+लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥ १० ॥
+}} }} }}
+
+He who acteth, placing all actions in the {{sc|Eternal}}, abandoning attachment, is unaffected by sin as a lotus leaf by the waters. {{float right|{{larger|(10)}}}}
+{{-}}
+{{dhr}} 
+
+{{block center|{{larger block|{{lang block|sa|
+कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि ।
+
+योगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वाऽऽत्मशुद्धये ॥ ११ ॥
+}} }} }}
+
+{{SIC|Yogis}}, having abandoned attachment, perform action only by the body, by the mind<ref>Manah.</ref>, by the Reason<ref>Buddhi.</ref>, and even by the senses, for the purification of the self. {{float right|{{larger|(11)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् ।
+
+अयुक्तः कामकारेण फले सक्तो निबध्यते ॥ १२ ॥
+}} }} }}
+
+The harmonised man, having abandoned the fruit of action, attaineth to the eternal Peace;<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

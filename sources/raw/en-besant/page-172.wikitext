@@ -1,0 +1,35 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|162|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+नभः स्पृशं दीप्तमनेकवर्णम्
+
+व्यात्ताननं दीप्तविशालनेत्रम् ।
+
+दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा
+
+धृतिं न विन्दामि शमं च विष्णो ॥ २४ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Radiant, Thou touchest heaven, rainbow-hued,
+With opened mouths and shining vast-orbed eyes.
+My inmost self is quaking, having seen,
+My strength is withered, Vishnu, and my peace. {{float right|{{larger|(24)}}}}</poem>}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+दंष्ट्राकरालानि च ते मुखानि
+
+दृष्ट्वैव कालानलसन्निभानि ।
+
+दिशो न जाने न लभे च शर्म
+
+प्रसीद देवेश जगन्निवास ॥ २५ ॥
+}} }} }}
+
+{{block center|width=350px|<poem>
+Like Time's destroying flames I see Thy teeth,
+Upstanding, spread within expanded jaws;
+Nought know I anywhere, no shelter find;
+Mercy, O God! {{SIC|re{{gap|1em}}|refuge}} of all the worlds! {{float right|{{larger|(25)}}}}</poem>}}
+{{-}}
+{{dhr}}<noinclude></noinclude>

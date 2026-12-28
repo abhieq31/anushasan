@@ -1,0 +1,36 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader||THIRD DISCOURSE.|57}}</noinclude>Even the man of knowledge behaves in conformity with his own nature; beings follow nature; what shall restraint avail? {{float right|{{larger|(33)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।
+
+तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥
+}} }} }}
+
+Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two; they are obstructors of the path. {{float right|{{larger|(34)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।
+
+स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥ ३५ ॥
+}} }} }}
+
+Better one's own duty,<ref name="p57Dharma">Dharma.</ref> though destitute of merit, than the duty<ref name="p57Dharma" /> of another, well discharged. Better death in the discharge of one's own duty;<ref name="p57Dharma" /> the duty<ref name="p57Dharma" /> of another is full of danger. {{float right|{{larger|(35)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|अर्जुन उवाच ।}}
+
+अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः ।
+
+अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः ॥ ३६ ॥
+}} }} }}
+
+{{c|Arjuna said:}}
+
+But dragged on by what does a man commit<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

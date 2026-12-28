@@ -50,10 +50,14 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 - **one_line:** TODO (empty — write in `data/attributes.json`)
 - **orders:** TODO (empty — add daily small actions in `data/attributes.json`)
 
+**Review flags (kept unchanged — your call):**
+- Verse `16.1` is also seeded under: Character.
+
 ### Seed Verses
 
 - **2.14** — The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata.
 - **2.56** — He whose mind is free from anxiety amid pains, indifferent amid pleasures, loosed from passion, fear and anger, is called a sage of stable mind.
+- **16.1** — The Blessed Lord said: Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,
 
 ## 6. Loyalty (`loyalty`)
 
@@ -61,12 +65,11 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 - **orders:** TODO (empty — add daily small actions in `data/attributes.json`)
 
 **Review flags (kept unchanged — your call):**
-- Single-verse pool (3.11) — repeats every 10 days until you add more verses.
-- Verse `3.11` uses Besant's archaic phrasing "Shining Ones" (devatāḥ) for mutual nourishment between gods and humans — confirm it reads cleanly for your "two-way loyalty" attribute.
+- Single-verse pool (9.22) — repeats every 10 days until you add more verses.
 
 ### Seed Verses
 
-- **3.11** — "With this nourish ye the Shining Ones, and may the Shining Ones nourish you; thus nourishing one another ye shall reap the supremest good.
+- **9.22** — To those men who worship Me alone thinking of no other, to those ever harmonious, I bring full security.
 
 ## 7. Human Touch (`human_touch`)
 
@@ -74,11 +77,12 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 - **orders:** TODO (empty — add daily small actions in `data/attributes.json`)
 
 **Review flags (kept unchanged — your call):**
-- Single-verse pool (12.13) — repeats every 10 days until you add more verses.
+- Verse `16.2` is also seeded under: Character.
 
 ### Seed Verses
 
 - **12.13** — He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving,
+- **16.2** — Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,
 
 ## 8. Discipline (`discipline`)
 
@@ -102,14 +106,16 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 - **orders:** TODO (empty — add daily small actions in `data/attributes.json`)
 
 **Review flags (kept unchanged — your call):**
-- Verse `6.5` is also seeded under: Self-Confession.
-- Verse `16.4` lists negative/demoniacal traits (hypocrisy, arrogance, conceit, wrath, harshness, unwisdom) — contrast with `16.1–16.3` (fearlessness, purity, steadfastness, etc.), so confirm whether you intended `16.4` as a mirror/warning or meant `16.1–16.3`.
+- Verse `16.1` is also seeded under: Physical Courage.
+- Verse `16.2` is also seeded under: Human Touch.
 
 ### Seed Verses
 
 - **6.5** — Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;
 - **6.6** — The Self is the friend of the self of him in whom the self by the Self is vanquished; but to the unsubdued self the Self verily becometh hostile as an enemy.
-- **16.4** — Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his who is born, O Pârtha, with demoniacal properties.
+- **16.1** — The Blessed Lord said: Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,
+- **16.2** — Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,
+- **16.3** — Vigour, forgiveness, fortitude, purity, absence of envy and pride—these are his who is born with the divine properties, O Bhârata.
 
 ## 10. Self-Confession (`self_confession`)
 
@@ -117,11 +123,10 @@ Seed verses are reproduced verbatim from Annie Wood Besant (4th ed., 1922, publi
 - **orders:** TODO (empty — add daily small actions in `data/attributes.json`)
 
 **Review flags (kept unchanged — your call):**
-- Verse `6.5` is also seeded under: Character.
-- Verses `2.62` and `2.63` trace the downward chain from brooding/desire to ruin (self-examination of failure), rather than explicitly naming confession — confirm this fits.
+- Verses `2.62` and `2.63` trace the downward chain from brooding/desire to ruin (self-examination of failure), rather than explicitly naming confession.
 
 ### Seed Verses
 
-- **6.5** — Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;
 - **2.62** — Man, musing on the objects of sense, conceiveth an attachment to these; from attachment ariseth desire; from desire anger cometh forth;
 - **2.63** — From anger proceedeth delusion; from delusion confused memory; from confused memory the destruction of Reason; from destruction of Reason he perishes.
+- **18.63** — Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.

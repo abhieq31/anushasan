@@ -1,0 +1,33 @@
+<noinclude><pagequality level="3" user="Hrishikes" /></noinclude>{{dhr}}
+{{center|{{larger|SIXTEENTH DISCOURSE.}}}}
+
+{{block center|{{larger block|{{lang block|sa|
+{{c|श्रीभगवानुवाच ।}}
+
+अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।
+
+दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥ १ ॥
+}} }} }}
+
+{{c|The Blessed Lord said:}}
+
+Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness, {{float right|{{larger|(1)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम् ।
+
+दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ॥ २ ॥
+}} }} }}
+
+Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness, {{float right|{{larger|(2)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता ।
+
+भवन्ति सम्पदं दैवीमभिजातस्य भारत ॥ ३ ॥
+}} }} }}
+{{nop}}<noinclude></noinclude>

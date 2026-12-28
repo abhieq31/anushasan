@@ -1,0 +1,38 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|128|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् ।
+
+कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम् ॥ ७ ॥
+}} }} }}
+
+All beings, O Kaunteya, enter my lower nature<ref name="p128Nature">Prakriti.</ref> at the end of a world-age;<ref name="p128WorldAge">Kalpa, a period of activity, of manifestation.</ref> at the beginning of a world-age<ref name="p128WorldAge" /> again I emanate them. {{float right|{{larger|(7)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः ।
+
+भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात् ॥ ८ ॥
+}} }} }}
+
+Hidden in Nature,<ref name="p128Nature" /> which is mine own, I emanate again and again all this multitude of beings, helpless, by the force of Nature<ref name="p128Nature" />. {{float right|{{larger|(8)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+न च मां तानि कर्माणि निबध्नन्ति धनञ्जय ।
+
+उदासीनवदासीनमसक्तं तेषु कर्मसु ॥ ९ ॥
+}} }} }}
+
+Nor do these works bind me, O Dhananjaya, enthroned on high unattached to actions. {{float right|{{larger|(9)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+मयाऽध्यक्षेण प्रकृतिः सूयते सचराचरम् ।
+
+हेतुनाऽनेन कौन्तेय जगद्विपरिवर्तते ॥ १० ॥
+}} }} }}
+
+Under Me as supervisor, Nature<ref name="p128Nature" /> sends forth<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

@@ -1,0 +1,30 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|94|THE BHAGAVAD-GITA.|}}</noinclude>{{block center|{{larger block|{{lang block|sa|
+सुखमात्यन्तिकं यत्तद् बुद्धिग्राह्यमतीन्द्रियम् ।
+
+वेत्ति यत्र न चैवाऽयं स्थितश्चलति तत्त्वतः ॥ २१ ॥
+}} }} }}
+
+That in which he findeth the supreme delight which the Reason<ref>Buddhi.</ref> can grasp beyond the senses, wherein established he moveth not from the Reality; {{float right|{{larger|(21)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।
+
+यस्मिन्स्थितो न दुःखेन गुरुणाऽपि विचाल्यते ॥ २२ ॥
+}} }} }}
+
+Which, having obtained, he thinketh there is no greater gain beyond it; wherein, established, he is not shaken even by heavy sorrow; {{float right|{{larger|(22)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+तं विद्याद्‌ दुःखसंयोगवियोगं योगसंज्ञितम् ।
+
+स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥ २३ ॥
+}} }} }}
+
+That should be known by the name of yoga, this disconnection from the union with pain. This yoga must be clung to with a firm conviction and with undesponding mind.<ref>Chetah.</ref>  {{float right|{{larger|{{SIC|(23|(23)}}}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>

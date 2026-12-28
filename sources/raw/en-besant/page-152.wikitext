@@ -1,0 +1,26 @@
+<noinclude><pagequality level="3" user="Hrishikes" />{{RunningHeader|142|THE BHAGAVAD-GITA.|}}</noinclude>{{c|Arjuna said:}}
+
+Thou art the supreme {{sc|Eternal}}, the supreme Abode, the supreme Purity, eternal divine man, primeval Deity, unborn, the Lord! {{float right|{{larger|(12)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस्तथा ।
+
+असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे ॥ १३ ॥
+}} }} }}
+
+All the Rishis have thus acclaimed Thee, as also the divine Rishi, Nârada; so Asita, Devala, and Vyâsa; and now Thou Thyself tellest it me. {{float right|{{larger|(13)}}}}
+{{-}}
+{{dhr}}
+
+{{block center|{{larger block|{{lang block|sa|
+सर्वमेतदृतं मन्ये यन्मां वदसि केशव ।
+
+न हि ते भगवन्व्यक्तिं विदुर्देवा न दानवाः ॥ १४ ॥
+}} }} }}
+
+All this I believe true that Thou sayest to me, O Keshava. Thy manifestation, O Blessed Lord, neither Shining Ones nor Dânavas<ref>Demigods, in the Greek sense.</ref> comprehend. {{float right|{{larger|(14)}}}}
+{{-}}
+{{dhr}}<noinclude>{{rule}}
+{{smallrefs}}</noinclude>
