@@ -47,7 +47,7 @@ html[data-theme="light"] {
   --bg-ink: #111315;
   --bg-muted: #525860;
   --bg-rule: #DDE3EA;
-  --bg-accent: #026AA2;
+  --bg-accent: #035E91;
   --bg-on-accent: #FFFFFF;
 }
 html[data-theme="dark"] {
@@ -79,7 +79,7 @@ a {
   text-decoration: none;
 }
 a, button, [role="button"], input, textarea {
-  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  transition: opacity 150ms ease;
 }
 a:hover, button:hover, [role="button"]:hover {
   opacity: 0.9;

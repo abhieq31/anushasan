@@ -214,15 +214,23 @@ test.describe("English Bhagavad Gita reader — Chapters, Daily, offline PWA, an
       const context = await browser.newContext({ colorScheme: scheme });
       const page = await context.newPage();
       await page.clock.install({ time: new Date("2026-12-28T06:30:00Z") });
+      if (scheme === "light") {
+        await page.addInitScript(() => {
+          localStorage.setItem(
+            "anushasan.state.v1",
+            JSON.stringify({ schemaVersion: 1, settings: { themePreference: "light" } })
+          );
+          const apply = (): void => {
+            document.documentElement.dataset.theme = "light";
+          };
+          if (document.documentElement) apply();
+          document.addEventListener("DOMContentLoaded", apply);
+        });
+      }
 
       const routes = ["/", "/daily", "/chapters/4", "/verse/2.47", "/search", "/saved"];
       for (const route of routes) {
         await page.goto(route, { waitUntil: "networkidle" });
-        if (scheme === "light") {
-          await page.evaluate(() => {
-            document.documentElement.dataset.theme = "light";
-          });
-        }
         const text = await page.locator("body").innerText();
         expect(DEVANAGARI_RE.test(text), `Unexpected Devanagari on ${route}`).toBe(false);
 

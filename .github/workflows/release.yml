@@ -96,12 +96,16 @@ jobs:
       - name: Expo prebuild Android
         run: |
           CI=1 npx expo prebuild --platform android --clean
-          echo "" >> android/gradle.properties
-          echo "reactNativeArchitectures=arm64-v8a" >> android/gradle.properties
+          cat >> android/gradle.properties <<EOF
+
+          reactNativeArchitectures=arm64-v8a
+          android.enableMinifyInReleaseBuilds=true
+          android.enableShrinkResourcesInReleaseBuilds=true
+          EOF
 
       - name: Build Android release APK
         working-directory: android
-        run: ./gradlew assembleRelease --no-daemon
+        run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a --no-daemon
 
       - name: Sign and verify release APK
         run: |
@@ -178,12 +182,9 @@ jobs:
             echo "ERROR: No .xcworkspace found in ios/"
             exit 1
           fi
-          SCHEME="$(xcodebuild -list -json -workspace "$WORKSPACE" | node -e 'const fs=require("fs"); const j=JSON.parse(fs.readFileSync(0,"utf8")); const schemes=j.workspace?.schemes||[]; console.log(schemes[0]||"");')"
-          if [ -z "$SCHEME" ]; then
-            echo "ERROR: Could not detect Xcode scheme"
-            exit 1
-          fi
-          echo "Building workspace=$WORKSPACE scheme=$SCHEME"
+          SCHEME="$(basename "$WORKSPACE" .xcworkspace)"
+          export NODE_BINARY="$(which node)"
+          echo "Building workspace=$WORKSPACE scheme=$SCHEME node=$NODE_BINARY"
           xcodebuild \
             -workspace "$WORKSPACE" \
             -scheme "$SCHEME" \
@@ -193,6 +194,7 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
             build
           APP_PATH="$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name '*.app' | head -n 1)"
           if [ -z "$APP_PATH" ]; then

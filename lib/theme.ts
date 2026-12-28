@@ -39,7 +39,7 @@ export const LIGHT_PALETTE: Palette = {
   ink: "#111315",
   muted: "#525860",
   rule: "#DDE3EA",
-  accent: "#026AA2",
+  accent: "#035E91",
   onAccent: "#FFFFFF",
 };
 
