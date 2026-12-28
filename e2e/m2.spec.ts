@@ -190,7 +190,7 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
     await expect(page.getByText(/Report filed · 2026-12-27/)).toBeVisible();
 
     // Verify Record screen shows counts (1, 1, 1) and entries
-    await page.getByRole("link", { name: "Record" }).click();
+    await page.getByRole("navigation", { name: "Quick jump" }).getByRole("link", { name: "Record" }).click();
     await expect(page).toHaveURL(/\/record$/);
     await expect(page.getByText("Chapter 2 Sankhya Yoga")).toBeVisible();
     await expect(page.getByText("Delayed morning review")).toBeVisible();
@@ -207,22 +207,22 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
     expect(exportedJson).toContain("anushasan-record");
 
     // Clear data via Settings confirmation
-    await page.getByRole("link", { name: "Settings" }).click();
+    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Settings" }).click();
     await expect(page).toHaveURL(/\/settings$/);
     await page.getByRole("button", { name: "Clear data" }).click();
     await page.getByRole("button", { name: "Confirm clear all data" }).click();
     await expect(page.getByText("All local data cleared.")).toBeVisible();
 
-    await page.getByRole("link", { name: "Record" }).click();
+    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Record" }).click();
     await expect(page.getByText("No entries recorded yet.")).toBeVisible();
 
     // Import exported JSON back and verify full restoration
-    await page.getByRole("link", { name: "Settings" }).click();
+    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Settings" }).click();
     await page.getByLabel("JSON backup payload").fill(exportedJson);
     await page.getByRole("button", { name: "Import JSON" }).click();
     await expect(page.getByText("Backup imported.")).toBeVisible();
 
-    await page.getByRole("link", { name: "Record" }).click();
+    await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Record" }).click();
     await expect(page.getByText("Chapter 2 Sankhya Yoga")).toBeVisible();
     await expect(page.getByText("Delayed morning review")).toBeVisible();
     await expect(page.getByText(/Publish architecture note/)).toBeVisible();
@@ -295,14 +295,17 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
 
       const routes = [
         "/",
-        "/record",
-        "/settings",
         "/chapters",
         "/chapters/2",
         "/verse/2.47",
-        "/saved",
         "/search",
+        "/saved",
         "/sandesh",
+        "/attributes",
+        "/attributes/discipline",
+        "/record",
+        "/review",
+        "/settings",
       ];
       for (const route of routes) {
         await page.goto(route, { waitUntil: "networkidle" });

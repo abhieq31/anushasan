@@ -15,22 +15,22 @@ export interface Palette {
 export const LIGHT_PALETTE: Palette = {
   mode: "light",
   bg: "#F5F2EA",
-  surface: "#EFECE2",
+  surface: "#EAE5D8",
   ink: "#1B1B18",
-  muted: "#54534B",
+  muted: "#525048",
   rule: "#D6D1C4",
-  accent: "#3D4F2F",
+  accent: "#384B2A",
   onAccent: "#F5F2EA",
 };
 
 export const DARK_PALETTE: Palette = {
   mode: "dark",
   bg: "#0F100D",
-  surface: "#161814",
+  surface: "#171915",
   ink: "#EFECE4",
-  muted: "#A5A296",
+  muted: "#A8A599",
   rule: "#2A2D26",
-  accent: "#8FA67A",
+  accent: "#95AD80",
   onAccent: "#0F100D",
 };
 

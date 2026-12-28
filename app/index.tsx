@@ -10,15 +10,12 @@ import {
   getPendingDays,
   isReportUnlocked,
 } from "../lib/daily";
+import { shareVerseCard } from "../lib/share-card";
 import { getServerExportDateKey } from "../lib/ssr-date";
 import { useAppState } from "../lib/state";
 import { isValidDateKey } from "../lib/storage";
 import { FONT_FAMILIES, useTheme } from "../lib/theme";
 import { ATTRIBUTES, TODAY_POOL_BY_ID } from "../lib/today-catalog";
-
-const QUICK_JUMP_PLANNED: readonly { label: string; milestone: string }[] = [
-  { label: copy.headings.attributes, milestone: "P4" },
-];
 
 const emptySubscribe = (): (() => void) => () => {};
 const DATE_KEY_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -218,6 +215,24 @@ export default function HomeScreen() {
               >
                 {isBookmarked ? "Saved" : "Save"}
               </Text>
+            </Pressable>
+            <Pressable
+              accessibilityRole="button"
+              onPress={() => {
+                void shareVerseCard({
+                  verse: assignment.verse,
+                  eyebrow: `${attrNumber} · ${assignment.attribute.title}`,
+                  dark:
+                    state.settings.themePreference === "dark" ||
+                    (isWeb &&
+                      typeof window !== "undefined" &&
+                      state.settings.themePreference === "system" &&
+                      window.matchMedia("(prefers-color-scheme: dark)").matches),
+                }).catch(() => {});
+              }}
+              style={[styles.saveButton, { borderColor: palette.rule }]}
+            >
+              <Text style={[styles.saveButtonText, { color: palette.ink }]}>Share</Text>
             </Pressable>
             <Link
               href={`/verse/${assignment.verse.id}`}
@@ -576,20 +591,28 @@ export default function HomeScreen() {
           </Link>
 
           <Link
+            href="/attributes"
+            style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
+            accessibilityRole="link"
+          >
+            {copy.headings.attributes}
+          </Link>
+
+          <Link
+            href="/review"
+            style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
+            accessibilityRole="link"
+          >
+            {copy.headings.fairReview}
+          </Link>
+
+          <Link
             href="/settings"
             style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
             accessibilityRole="link"
           >
             {copy.headings.settings}
           </Link>
-
-          {QUICK_JUMP_PLANNED.map((item) => (
-            <View key={item.label} style={[styles.navItemMuted, { borderColor: palette.rule }]}>
-              <Text style={[styles.navItemMutedText, { color: palette.muted }]}>
-                {`${item.label} · ${item.milestone}`}
-              </Text>
-            </View>
-          ))}
         </View>
       </View>
     </PageShell>
@@ -659,11 +682,13 @@ const styles = StyleSheet.create({
   },
   refRow: {
     flexDirection: "row",
+    flexWrap: "wrap",
     justifyContent: "space-between",
     alignItems: "center",
     borderTopWidth: 1,
-    paddingTop: 8,
+    paddingTop: 10,
     minHeight: 44,
+    gap: 8,
   },
   refText: {
     fontFamily: FONT_FAMILIES.mono,
@@ -672,8 +697,9 @@ const styles = StyleSheet.create({
   },
   refActions: {
     flexDirection: "row",
+    flexWrap: "wrap",
     alignItems: "center",
-    gap: 10,
+    gap: 8,
   },
   saveButton: {
     borderWidth: 1,

@@ -6,6 +6,7 @@ import { VerseDisplay } from "../../components/VerseDisplay";
 import copy from "../../data/copy.json";
 import { CHAPTERS_BY_NUMBER, getAdjacentVerseId, parseVerseId } from "../../lib/gita-catalog";
 import { getBundledVerseSync, loadVerseById, loadWordForWordById } from "../../lib/gita-loader";
+import { shareVerseCard } from "../../lib/share-card";
 import { useAppState } from "../../lib/state";
 import { FONT_FAMILIES, useTheme } from "../../lib/theme";
 import type { FontScale, GitaVerse } from "../../lib/types";
@@ -252,6 +253,27 @@ export default function VerseReaderScreen() {
           >
             <Text style={[styles.toolButtonText, { color: palette.ink }]}>Devanagari</Text>
           </Pressable>
+
+          {verse ? (
+            <Pressable
+              accessibilityRole="button"
+              onPress={() => {
+                void shareVerseCard({
+                  verse,
+                  eyebrow: `Chapter ${chPadded} · ${chapterInfo.titleEn}`,
+                  dark:
+                    state.settings.themePreference === "dark" ||
+                    (isWeb &&
+                      typeof window !== "undefined" &&
+                      state.settings.themePreference === "system" &&
+                      window.matchMedia("(prefers-color-scheme: dark)").matches),
+                }).catch(() => {});
+              }}
+              style={[styles.toolButton, { borderColor: palette.rule }]}
+            >
+              <Text style={[styles.toolButtonText, { color: palette.ink }]}>Share</Text>
+            </Pressable>
+          ) : null}
 
           <View style={styles.fontGroup}>
             {FONT_OPTIONS.map((opt) => {
