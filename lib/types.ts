@@ -72,6 +72,13 @@ export interface SourcesLock {
     sha256: string;
     edition: string;
   };
+  sandeshModel?: {
+    repo: string;
+    revision: string;
+    license: string;
+    runtimePackage: string;
+    files: Record<string, string>;
+  };
 }
 
 export interface CopyData {

@@ -560,6 +560,14 @@ export default function HomeScreen() {
           </Link>
 
           <Link
+            href="/sandesh"
+            style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
+            accessibilityRole="link"
+          >
+            Gita Sandesh
+          </Link>
+
+          <Link
             href="/record"
             style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
             accessibilityRole="link"

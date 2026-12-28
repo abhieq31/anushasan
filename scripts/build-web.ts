@@ -76,6 +76,30 @@ for (const entry of FONT_COPIES) {
   fs.copyFileSync(srcPath, destPath);
 }
 
+// 2c. Copy Sandesh lazy assets (NOT precached in sw.js so initial load stays fast)
+const SRC_EMB = path.join(ROOT, "public", "data", "sandesh-embeddings.i8");
+if (fs.existsSync(SRC_EMB)) {
+  const destEmb = path.join(DIST_DIR, "data", "sandesh-embeddings.i8");
+  fs.mkdirSync(path.dirname(destEmb), { recursive: true });
+  fs.copyFileSync(SRC_EMB, destEmb);
+}
+const VENDOR_DEST = path.join(DIST_DIR, "vendor", "transformers");
+fs.mkdirSync(VENDOR_DEST, { recursive: true });
+const VENDOR_COPIES: readonly string[] = [
+  "node_modules/@huggingface/transformers/dist/transformers.web.min.js",
+  "node_modules/@huggingface/transformers/dist/ort-wasm-simd-threaded.jsep.mjs",
+  "node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.wasm",
+  "node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.mjs",
+  "node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.wasm",
+];
+for (const srcRel of VENDOR_COPIES) {
+  const srcPath = path.join(ROOT, srcRel);
+  if (!fs.existsSync(srcPath)) {
+    throw new Error(`Missing Sandesh vendor asset: ${srcRel}`);
+  }
+  fs.copyFileSync(srcPath, path.join(VENDOR_DEST, path.basename(srcRel)));
+}
+
 // 3. Build deterministic precache manifest & Service Worker
 const allFiles = walk(DIST_DIR).sort();
 const precacheUrls = new Set<string>(["/"]);
@@ -83,7 +107,15 @@ const hashParts: string[] = [];
 
 for (const full of allFiles) {
   const rel = path.relative(DIST_DIR, full).split(path.sep).join("/");
-  if (rel === "sw.js" || rel.endsWith(".map") || rel === "_expo/.routes.json") {
+  if (
+    rel === "sw.js" ||
+    rel === "sandesh-worker.mjs" ||
+    rel.startsWith("vendor/") ||
+    rel.startsWith("models/") ||
+    rel === "data/sandesh-embeddings.i8" ||
+    rel.endsWith(".map") ||
+    rel === "_expo/.routes.json"
+  ) {
     continue;
   }
   const url = `/${rel}`;

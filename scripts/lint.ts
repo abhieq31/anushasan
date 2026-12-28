@@ -7,6 +7,7 @@ const SCAN_DIRS = ["app", "components", "lib", "scripts", "tests", "e2e"];
 const RUNTIME_DIRS = new Set(["app", "components", "lib"]);
 const ALLOWED_STATIC_ASSET_FETCHES = new Map<string, ReadonlySet<string>>([
   ["lib/gita-loader.web.ts", new Set(["/data/gita.json", "/data/word-for-word.json"])],
+  ["lib/sandesh-embedder.web.ts", new Set(["/data/sandesh-embeddings.i8"])],
 ]);
 
 const FORBIDDEN_NETWORK_GLOBALS = new Set([

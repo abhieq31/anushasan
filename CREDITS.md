@@ -149,3 +149,14 @@ All three bundled web/mobile font families are licensed under the [SIL Open Font
 - **Committed snapshot:** `sources/raw/bhagavan-das-1905/bhagavadgita-word-by-word-1905.pdf` (SHA-1 `aa9d91b260f7a0a718b1878837a8de5dddd3c8f4`, SHA-256 `6bca69f244da67a9a81f6c3e959dc6fd3f921c3c314824eca86a31080f11dc13`, locked in `data/sources.lock.json`).
 - **Extraction:** Parsed deterministically offline from native PDF ToUnicode CMaps and `/ActualText` UTF-16BE Devanagari spans by [`scripts/parse-bhagavan-das.ts`](scripts/parse-bhagavan-das.ts) into `data/word-for-word.json` and `public/data/word-for-word.json` (700/700 verses, loaded lazily outside the initial Home JS bundle).
 - **Audio:** Intentionally skipped. Public-domain LibriVox audio (`bhagavad_gita_0803_librivox`) reads Sir Edwin Arnold's poetic paraphrase (not Besant or Sanskrit), and modern Sanskrit chanting uploads checked on Archive.org lacked an unambiguous public-domain or Creative Commons license.
+
+---
+
+## 7. Gita Sandesh On-Device Retrieval (No Generation, No APIs)
+
+- **Concern Map:** [`data/sandesh-concerns.json`](data/sandesh-concerns.json) maps 40 real-world concerns strictly to verified Bhagavad Gita verse IDs with concise factual rationales grounded in the Besant English text.
+- **Lexical Retrieval:** Pure TypeScript BM25 index (`lib/sandesh.ts`) running fully offline in `< 5 ms`.
+- **Optional Web Semantic Embeddings (lazy-loaded on `/sandesh` only):**
+  - Model: [`TaylorAI/bge-micro-v2`](https://huggingface.co/TaylorAI/bge-micro-v2) (revision `3edf6d7de0faa426b09780416fe61009f26ae589`), quantized ONNX (`onnx/model_quantized.onnx`), **MIT License**.
+  - Runtime: [`@huggingface/transformers`](https://www.npmjs.com/package/@huggingface/transformers), **Apache License 2.0**.
+  - All SHA-256 digests are locked in `data/sources.lock.json` (`sandeshModel`); zero remote model fetches or API calls occur at runtime (`allowRemoteModels = false`).

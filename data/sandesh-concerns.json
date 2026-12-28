@@ -1,0 +1,402 @@
+[
+  {
+    "id": "procrastination",
+    "title": "Procrastination & Delaying Action",
+    "keywords": ["procrastinate", "procrastination", "delay", "putting off", "postpone", "lazy", "sluggish", "inaction", "start", "avoiding"],
+    "verses": [
+      { "id": "3.8", "why": "States that right action is superior to inaction and even bodily upkeep requires action." },
+      { "id": "2.47", "why": "Instructs not to be attached to inaction while focusing on action rather than its fruits." },
+      { "id": "3.4", "why": "States freedom from action is not won merely by abstaining from work." }
+    ]
+  },
+  {
+    "id": "indecision",
+    "title": "Indecision & Paralysis",
+    "keywords": ["indecisive", "indecision", "decide", "decision", "hesitate", "hesitating", "unsure", "stuck", "confused", "overthinking", "paralyzed"],
+    "verses": [
+      { "id": "2.41", "why": "Contrasts one-pointed determinate reason with the endless branches of an irresolute mind." },
+      { "id": "18.63", "why": "Directs reflecting fully on counsel and then acting by one's own deliberate judgment." },
+      { "id": "18.73", "why": "Shows delusion destroyed, doubts gone, and firm resolve to carry out what is required." }
+    ]
+  },
+  {
+    "id": "anger",
+    "title": "Anger & Losing Temper",
+    "keywords": ["anger", "angry", "temper", "rage", "fury", "wrath", "irritable", "snapped", "shouted", "furious", "annoyed"],
+    "verses": [
+      { "id": "2.62", "why": "Traces anger directly to attachment and craving born of dwelling on sense objects." },
+      { "id": "2.63", "why": "Traces the chain from anger to delusion, confused memory, loss of reason, and ruin." },
+      { "id": "16.21", "why": "Names lust, wrath, and greed as the triple gate destructive of the self." }
+    ]
+  },
+  {
+    "id": "fear",
+    "title": "Fear & Cowardice",
+    "keywords": ["fear", "afraid", "scared", "frightened", "coward", "terrified", "nervous", "dread", "panic", "timid"],
+    "verses": [
+      { "id": "2.3", "why": "Commands casting off petty weakness of heart and standing up to face the crisis." },
+      { "id": "16.1", "why": "Lists fearlessness first among the qualities of a disciplined, noble character." },
+      { "id": "2.40", "why": "States that even a little practice of this teaching protects from great fear." }
+    ]
+  },
+  {
+    "id": "anxiety_results",
+    "title": "Anxiety About Outcomes",
+    "keywords": ["anxiety", "anxious", "worry", "worried", "outcome", "results", "fruit", "future", "stressed", "nervous about", "obsessing"],
+    "verses": [
+      { "id": "2.47", "why": "Limits your business strictly to the action itself, never to its fruits or outcomes." },
+      { "id": "2.48", "why": "Defines equilibrium in success and failure as yoga while performing duty without attachment." },
+      { "id": "2.56", "why": "Describes the steady mind as free from anxiety amid pain and unshaken by fear or anger." }
+    ]
+  },
+  {
+    "id": "restless_mind",
+    "title": "Restless Mind & Distraction",
+    "keywords": ["distracted", "distraction", "focus", "concentrate", "concentration", "restless", "wandering", "mind", "scattered", "attention"],
+    "verses": [
+      { "id": "6.26", "why": "Directs reining the wandering mind back under self-control every single time it strays." },
+      { "id": "6.35", "why": "Acknowledges the mind is hard to curb, yet states constant practice and dispassion master it." },
+      { "id": "6.34", "why": "Articulates candidly that the mind is impetuous and as hard to curb as the wind." }
+    ]
+  },
+  {
+    "id": "self_doubt",
+    "title": "Self-Doubt & Skepticism",
+    "keywords": ["doubt", "doubting", "uncertain", "skeptical", "believe in myself", "imposter", "questioning", "lost faith", "second guessing"],
+    "verses": [
+      { "id": "4.40", "why": "Warns that the ignorant, faithless, doubting self loses peace and purpose." },
+      { "id": "4.42", "why": "Calls to cut down ignorance-born doubt with knowledge and stand up." },
+      { "id": "18.73", "why": "Marks the point where doubts disperse and one stands firm ready to act." }
+    ]
+  },
+  {
+    "id": "low_self_esteem",
+    "title": "Discouragement & Self-Sabotage",
+    "keywords": ["depressed", "discouraged", "hopeless", "worthless", "hate myself", "defeated", "down", "self-sabotage", "sabotaging", "giving up"],
+    "verses": [
+      { "id": "6.5", "why": "Commands raising the self by the Self and warns the self can be its own friend or foe." },
+      { "id": "6.6", "why": "Explains the conquered self acts as a friend, while the unsubdued self becomes hostile." },
+      { "id": "6.40", "why": "Assures that no one who works righteousness comes to ruin." }
+    ]
+  },
+  {
+    "id": "duty_vs_comfort",
+    "title": "Avoiding Hard Duty",
+    "keywords": ["duty", "responsibility", "obligation", "avoiding hard", "uncomfortable", "cowardly", "shirk", "excuse", "difficult task", "ought"],
+    "verses": [
+      { "id": "2.31", "why": "Reminds that one must not waver from one's own righteous duty." },
+      { "id": "2.33", "why": "States refusing one's lawful duty abandons honour and incurs fault." },
+      { "id": "3.19", "why": "Instructs constantly performing prescribed duty without attachment." }
+    ]
+  },
+  {
+    "id": "comparison_envy",
+    "title": "Comparing Yourself & Envy",
+    "keywords": ["compare", "comparing", "comparison", "jealous", "jealousy", "envy", "envious", "someone else", "better than me", "status", "resentment"],
+    "verses": [
+      { "id": "3.35", "why": "Holds that one's own duty imperfectly done is better than another's well executed." },
+      { "id": "18.47", "why": "States one incurs no fault when doing the duty aligned to one's own nature." },
+      { "id": "16.3", "why": "Names absence of envy and pride among divine traits of character." }
+    ]
+  },
+  {
+    "id": "sleep_diet_habits",
+    "title": "Sleep, Diet & Physical Moderation",
+    "keywords": ["sleep", "oversleep", "insomnia", "eat", "overeating", "diet", "food", "fasting", "routine", "habits", "health", "exhausted", "moderation"],
+    "verses": [
+      { "id": "6.16", "why": "States discipline is not for those who eat or sleep too much or too little." },
+      { "id": "6.17", "why": "Links freedom from pain to regulated eating, rest, recreation, and work." },
+      { "id": "17.8", "why": "Describes pure food as that which builds vitality, vigour, health, and steadiness." }
+    ]
+  },
+  {
+    "id": "temptation_craving",
+    "title": "Temptation, Lust & Addictive Craving",
+    "keywords": ["craving", "temptation", "tempted", "lust", "addiction", "addicted", "desire", "urge", "impulses", "binge", "scroll", "habit loop"],
+    "verses": [
+      { "id": "3.37", "why": "Identifies insatiable desire and wrath as the all-consuming inner enemy." },
+      { "id": "3.41", "why": "Directs mastering the senses first to strike down destructive craving." },
+      { "id": "2.58", "why": "Compares disciplined restraint to a tortoise withdrawing its limbs from sense objects." }
+    ]
+  },
+  {
+    "id": "grief_loss",
+    "title": "Grief, Loss & Bereavement",
+    "keywords": ["grief", "grieving", "loss", "died", "death", "mourning", "heartbroken", "sorrow", "sadness", "bereaved", "losing someone"],
+    "verses": [
+      { "id": "2.11", "why": "States the wise grieve neither for the living nor for the dead." },
+      { "id": "2.27", "why": "Points out birth is certain for the dead and death for the born, urging against grief over the inevitable." },
+      { "id": "2.22", "why": "Compares leaving the body to casting off worn-out garments for new ones." }
+    ]
+  },
+  {
+    "id": "failure_setback",
+    "title": "Failure & Setbacks",
+    "keywords": ["fail", "failed", "failure", "setback", "lost", "defeat", "rejected", "rejection", "messed up", "ruined", "disappointed"],
+    "verses": [
+      { "id": "2.38", "why": "Commands treating gain and loss, victory and defeat equally before entering action." },
+      { "id": "18.26", "why": "Defines the pure actor as firm, confident, and unchanged by success or failure." },
+      { "id": "2.48", "why": "Frames balance amid success and failure as the mark of disciplined action." }
+    ]
+  },
+  {
+    "id": "criticism_praise",
+    "title": "Criticism, Praise & Flatterers",
+    "keywords": ["criticism", "criticized", "insult", "praise", "flattery", "flatterers", "reputation", "opinion", "disrespect", "validation", "approval"],
+    "verses": [
+      { "id": "14.24", "why": "Describes the steady person as self-reliant and equal in censure and in praise." },
+      { "id": "12.19", "why": "Counts taking praise and reproach equally as a sign of a firm mind." },
+      { "id": "14.25", "why": "Describes remaining the same in honour and ignominy, to friend and foe." }
+    ]
+  },
+  {
+    "id": "speech_gossip",
+    "title": "Harsh Speech & Gossip",
+    "keywords": ["speech", "words", "speak", "speaking", "gossip", "lie", "lying", "honest", "rude", "harsh", "silent", "silence", "argument"],
+    "verses": [
+      { "id": "17.15", "why": "Defines discipline of speech as non-annoying, truthful, pleasant, beneficial, and studious." },
+      { "id": "12.19", "why": "Pairs silence and steadiness of mind with freedom from reactive speech." },
+      { "id": "16.2", "why": "Includes truth, harmlessness, absence of crookedness, and mildness as core virtues." }
+    ]
+  },
+  {
+    "id": "ego_arrogance",
+    "title": "Ego, Pride & Arrogance",
+    "keywords": ["ego", "pride", "proud", "arrogant", "arrogance", "conceit", "selfish", "vanity", "boast", "stubborn", "superior"],
+    "verses": [
+      { "id": "16.4", "why": "Identifies hypocrisy, arrogance, conceit, wrath, and harshness as corrupted traits." },
+      { "id": "13.7", "why": "Lists humility and unpretentiousness at the start of true knowledge." },
+      { "id": "18.58", "why": "Warns that refusing to listen out of egoism leads to utter ruin." }
+    ]
+  },
+  {
+    "id": "leadership_example",
+    "title": "Leading Others by Example",
+    "keywords": ["leader", "leadership", "team", "manage", "manager", "example", "standard", "authority", "mentor", "command", "influence"],
+    "verses": [
+      { "id": "3.21", "why": "Declares that others follow whatever standard a leader sets in action." },
+      { "id": "3.25", "why": "Calls on the wise to act without selfish attachment for the welfare of the world." },
+      { "id": "17.14", "why": "Grounds bodily discipline in respect, purity, straightforwardness, and harmlessness." }
+    ]
+  },
+  {
+    "id": "impartiality_fairness",
+    "title": "Fairness, Bias & Impartiality",
+    "keywords": ["fair", "fairness", "impartial", "justice", "bias", "unfair", "favorite", "favoritism", "prejudice", "equal", "neutral"],
+    "verses": [
+      { "id": "6.9", "why": "Praises viewing lovers, friends, foes, strangers, neutrals, and rivals impartially." },
+      { "id": "5.18", "why": "Describes the wise as looking with equal regard upon all beings regardless of rank." },
+      { "id": "13.28", "why": "States seeing the same reality equally everywhere prevents harming oneself or others." }
+    ]
+  },
+  {
+    "id": "compassion_kindness",
+    "title": "Compassion & Human Touch",
+    "keywords": ["compassion", "kind", "kindness", "empathy", "mercy", "gentle", "humane", "forgive", "forgiveness", "ill-will", "cruel"],
+    "verses": [
+      { "id": "12.13", "why": "Celebrates bearing no ill-will, being friendly, compassionate, balanced, and forgiving." },
+      { "id": "16.2", "why": "Marks harmlessness, compassion to living beings, mildness, and modesty as virtues." },
+      { "id": "12.15", "why": "Describes the steady person from whom the world does not shrink in fear or hostility." }
+    ]
+  },
+  {
+    "id": "learning_study",
+    "title": "Study, Ignorance & Lifelong Learning",
+    "keywords": ["study", "learn", "learning", "knowledge", "wisdom", "ignorance", "ignorant", "skill", "teacher", "mentor", "book", "mastery"],
+    "verses": [
+      { "id": "4.38", "why": "States nothing in this world purifies like wisdom gained through disciplined practice." },
+      { "id": "4.39", "why": "Links obtaining wisdom swiftly to faith and mastery over the senses." },
+      { "id": "4.34", "why": "Prescribes learning through discipleship, honest investigation, and service." }
+    ]
+  },
+  {
+    "id": "greed_wealth",
+    "title": "Greed, Money & Material Obsession",
+    "keywords": ["greed", "greedy", "money", "wealth", "rich", "material", "possessions", "covet", "hoard", "expense", "debt"],
+    "verses": [
+      { "id": "16.21", "why": "Lists greed alongside lust and wrath as destructive of the self." },
+      { "id": "14.24", "why": "Describes remaining self-reliant whether facing earth, stone, or gold." },
+      { "id": "16.2", "why": "Values uncovetousness and renunciation among sound qualities of character." }
+    ]
+  },
+  {
+    "id": "stress_peace",
+    "title": "Stress & Seeking Peace of Mind",
+    "keywords": ["stress", "peace", "calm", "tranquil", "overwhelmed", "burned out", "burnout", "tension", "serenity", "quiet", "mind peace"],
+    "verses": [
+      { "id": "2.66", "why": "Explains that without harmony and concentration there can be no peace or happiness." },
+      { "id": "2.70", "why": "Compares the peaceful mind to an ocean that receives rivers yet stays unmoved." },
+      { "id": "2.64", "why": "Shows peace comes to the disciplined self moving free of attraction and repulsion." }
+    ]
+  },
+  {
+    "id": "enduring_pain",
+    "title": "Enduring Pain, Heat, Cold & Hardship",
+    "keywords": ["pain", "hardship", "suffering", "endure", "endurance", "tough", "discomfort", "cold", "heat", "hurts", "resilience"],
+    "verses": [
+      { "id": "2.14", "why": "States sensory contacts of heat, cold, pleasure, and pain are transient and must be endured." },
+      { "id": "2.15", "why": "Calls the person unmoved by pain and pleasure fit for steadiness and endurance." },
+      { "id": "6.7", "why": "Marks uniform composure in cold and heat, honour and dishonour." }
+    ]
+  },
+  {
+    "id": "cleanliness_purity",
+    "title": "Cleanliness, Order & Purity of Life",
+    "keywords": ["clean", "cleanliness", "purity", "pure", "tidy", "orderly", "hygiene", "sloppy", "mess", "clutter", "integrity"],
+    "verses": [
+      { "id": "16.1", "why": "Pairs cleanness of life with fearlessness, self-restraint, and straightforwardness." },
+      { "id": "17.14", "why": "Includes purity and straightforwardness in austerity of the body." },
+      { "id": "17.16", "why": "Includes purity of nature and self-control in austerity of the mind." }
+    ]
+  },
+  {
+    "id": "perfectionism_flaws",
+    "title": "Perfectionism & Imperfect Work",
+    "keywords": ["perfect", "perfectionism", "flaw", "flaws", "defect", "imperfect", "mistake", "smoke", "good enough", "standards"],
+    "verses": [
+      { "id": "18.48", "why": "Reminds that every undertaking is clouded by defects as fire by smoke, so do not abandon duty." },
+      { "id": "18.45", "why": "States one reaches perfection through steadfast intent on one's own duty." },
+      { "id": "2.50", "why": "Defines yoga simply as skill in action carried out with pure reason." }
+    ]
+  },
+  {
+    "id": "discipline_willpower",
+    "title": "Building Daily Willpower & Self-Control",
+    "keywords": ["discipline", "self-control", "willpower", "control", "restraint", "consistency", "consistent", "practice", "steady", "character"],
+    "verses": [
+      { "id": "6.36", "why": "States self-control is attained through properly directed energy by the disciplined self." },
+      { "id": "18.33", "why": "Describes pure firmness as unwavering restraint of mind, breath, and senses." },
+      { "id": "18.37", "why": "Distinguishes lasting discipline as tasting bitter at first and sweet in the end." }
+    ]
+  },
+  {
+    "id": "self_honesty_confession",
+    "title": "Admitting Wrongdoing & Guilt",
+    "keywords": ["guilt", "guilty", "wrong", "mistake", "confess", "confession", "honest with myself", "sin", "regret", "repent", "accountability"],
+    "verses": [
+      { "id": "9.30", "why": "States that even one who acted wrongly is accounted righteous upon rightly resolving." },
+      { "id": "2.63", "why": "Traces how unchecked lapses cloud memory and judgment, prompting honest correction." },
+      { "id": "16.23", "why": "Notes casting aside sound principles for mere impulse blocks both peace and perfection." }
+    ]
+  },
+  {
+    "id": "short_term_pleasure",
+    "title": "Chasing Short-Term Pleasure",
+    "keywords": ["pleasure", "dopamine", "indulgence", "hedonism", "instant gratification", "comfort zone", "fun", "entertainment", "luxury"],
+    "verses": [
+      { "id": "5.22", "why": "Calls contact-born delights wombs of pain because they have a beginning and an end." },
+      { "id": "18.37", "why": "Contrasts poison-first nectar-end discipline against fleeting sensory thrill." },
+      { "id": "5.23", "why": "Names endurance of desire and passion here on earth as true steadiness." }
+    ]
+  },
+  {
+    "id": "loyalty_trust",
+    "title": "Loyalty, Fidelity & Keeping Commitments",
+    "keywords": ["loyal", "loyalty", "trust", "betrayal", "betrayed", "commitment", "promise", "faithful", "stick with", "two-way", "devotion"],
+    "verses": [
+      { "id": "9.22", "why": "Pledges unfailing security to those steadfastly devoted without wavering." },
+      { "id": "3.35", "why": "Holds holding fast to one's own sworn duty superior to abandoning it for another's." },
+      { "id": "12.14", "why": "Values being resolute, harmonious, and steady in commitment." }
+    ]
+  },
+  {
+    "id": "moral_courage",
+    "title": "Moral Courage & Not Being a Yes-Man",
+    "keywords": ["yes-man", "stand up", "speak up", "integrity", "principle", "principles", "corrupt", "pressure", "peer pressure", "cowardice", "courage"],
+    "verses": [
+      { "id": "2.33", "why": "Warns that shrinking from righteous action sacrifices duty and honour." },
+      { "id": "3.35", "why": "States holding to one's own right duty outweighs adopting an easier foreign path." },
+      { "id": "4.7", "why": "Affirms rising to restore righteousness when it decays and unrighteousness rises." }
+    ]
+  },
+  {
+    "id": "right_wrong_discernment",
+    "title": "Knowing Right From Wrong",
+    "keywords": ["right and wrong", "ethics", "ethical", "moral", "dilemma", "judgment", "discernment", "clarity", "decide right", "conscience"],
+    "verses": [
+      { "id": "18.30", "why": "Defines pure reason as knowing what ought to be done and what ought not to be done." },
+      { "id": "2.7", "why": "Models asking plainly and humbly for clear guidance when duty is confused." },
+      { "id": "18.9", "why": "Marks pure action as doing what ought to be done without craving reward." }
+    ]
+  },
+  {
+    "id": "loneliness_solitude",
+    "title": "Loneliness & Working Alone",
+    "keywords": ["lonely", "loneliness", "alone", "isolated", "solitude", "no support", "nobody understands", "friendless"],
+    "verses": [
+      { "id": "5.21", "why": "Points to finding steady joy within rather than depending solely on external contacts." },
+      { "id": "13.10", "why": "Notes the value of quiet, sequestered spaces over noisy crowds." },
+      { "id": "6.5", "why": "Reminds that the Self itself is your closest ally when mastered." }
+    ]
+  },
+  {
+    "id": "generosity_giving",
+    "title": "Charity & Giving Without Expectation",
+    "keywords": ["give", "giving", "charity", "generous", "generosity", "alms", "donate", "help others", "expecting return", "selfishness"],
+    "verses": [
+      { "id": "17.20", "why": "Defines pure giving as offering in fit time and place with no expectation of return." },
+      { "id": "9.26", "why": "Values even a humble offering when given sincerely from a striving self." },
+      { "id": "16.1", "why": "Counts almsgiving and self-restraint among noble virtues." }
+    ]
+  },
+  {
+    "id": "apathy_burnout_energy",
+    "title": "Apathy, Lethargy & Low Energy",
+    "keywords": ["apathy", "lazy", "lethargy", "tired", "fatigue", "no energy", "unmotivated", "motivation", "bored", "dull", "inert"],
+    "verses": [
+      { "id": "18.35", "why": "Identifies clinging stupidly to excessive sleep, fear, grief, and despair as dark stubbornness." },
+      { "id": "11.33", "why": "Calls briskly to stand up, act decisively, and take up the work before you." },
+      { "id": "3.5", "why": "Observes no being remains truly actionless, urging intentional direction of energy." }
+    ]
+  },
+  {
+    "id": "gratitude_contentment",
+    "title": "Discontent & Wanting More",
+    "keywords": ["content", "contentment", "gratitude", "grateful", "never enough", "dissatisfied", "restless desire", "wanting more", "ungrateful"],
+    "verses": [
+      { "id": "12.14", "why": "Counts ever-contentment alongside resolution and self-control." },
+      { "id": "2.71", "why": "States peace follows releasing endless yearnings and possessiveness." },
+      { "id": "12.16", "why": "Values wanting nothing extra while remaining pure, expert, and untroubled." }
+    ]
+  },
+  {
+    "id": "patience_slow_progress",
+    "title": "Impatience & Slow Progress",
+    "keywords": ["impatient", "impatience", "patience", "slow", "taking too long", "rush", "hurry", "steady progress", "little by little"],
+    "verses": [
+      { "id": "6.25", "why": "Directs gaining tranquility little by little through reason held firm by steadiness." },
+      { "id": "12.13", "why": "Includes forgiveness and even-mindedness among qualities of disciplined conduct." },
+      { "id": "6.35", "why": "Emphasizes steady, repeated practice over overnight change." }
+    ]
+  },
+  {
+    "id": "mental_noise_overthinking",
+    "title": "Overthinking & Mental Chatter",
+    "keywords": ["overthinking", "rumination", "ruminating", "racing thoughts", "chatter", "obsessive", "loop", "spiral", "can't stop thinking"],
+    "verses": [
+      { "id": "2.52", "why": "Describes stepping clear of the tangle of mental delusion into quiet poise." },
+      { "id": "17.16", "why": "Defines austerity of mind as cheerfulness, equilibrium, silence, and self-control." },
+      { "id": "6.26", "why": "Gives the plain method: each time thought drifts, bring it back." }
+    ]
+  },
+  {
+    "id": "ego_credit_recognition",
+    "title": "Credit, Ownership & Doing Work Quietly",
+    "keywords": ["credit", "recognition", "unappreciated", "unseen", "thankless", "spotlight", "ego doer", "who gets credit"],
+    "verses": [
+      { "id": "3.27", "why": "Observes that egoism misleads a person into claiming sole doership over nature's work." },
+      { "id": "18.23", "why": "Praises ordained action done without longing for reward, love, or hate." },
+      { "id": "5.10", "why": "Compares acting without attachment to a lotus leaf untouched by water." }
+    ]
+  },
+  {
+    "id": "fear_of_death_change",
+    "title": "Fear of Change, Aging & Mortality",
+    "keywords": ["change", "aging", "old age", "mortality", "impermanence", "everything ends", "sickness", "scared of getting old", "transition"],
+    "verses": [
+      { "id": "2.20", "why": "States the true Self is never born and never dies, unaltered by bodily change." },
+      { "id": "13.8", "why": "Includes clear insight into birth, death, old age, and sickness as knowledge." },
+      { "id": "2.27", "why": "Notes the certainty of passing and return so one faces transition calmly." }
+    ]
+  }
+]

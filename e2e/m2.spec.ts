@@ -274,6 +274,17 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
     await expect(page.getByText("BG 1.1", { exact: true })).toBeVisible();
   });
 
+  test("verifies P3 Gita Sandesh instant offline retrieval and grounded why lines", async ({
+    page,
+  }) => {
+    await page.goto("/sandesh", { waitUntil: "networkidle" });
+    await page.getByLabel("Your concern").fill("I keep postponing hard decisions");
+    await page.getByRole("button", { name: "Find verses" }).click();
+    await expect(page.getByText(/Mode: Offline BM25/)).toBeVisible();
+    await expect(page.getByText(/01 · BG/)).toBeVisible();
+    await expect(page.getByText(/03 · BG/)).toBeVisible();
+  });
+
   for (const scheme of ["light", "dark"] as const) {
     test(`axe-core reports 0 serious/critical violations on every screen (${scheme})`, async ({
       browser,
@@ -291,6 +302,7 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
         "/verse/2.47",
         "/saved",
         "/search",
+        "/sandesh",
       ];
       for (const route of routes) {
         await page.goto(route, { waitUntil: "networkidle" });
