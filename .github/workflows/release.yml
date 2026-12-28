@@ -75,7 +75,7 @@ jobs:
           cache: "npm"
 
       - name: Setup Java 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: "temurin"
           java-version: "21"
@@ -92,6 +92,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Patch expo-modules-core WORKLETS_STABLE_API_TARGET
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/patch-expo-worklets.ts
 
       - name: Expo prebuild Android
         run: |
@@ -143,7 +146,7 @@ jobs:
 
   build-ios:
     name: Build iOS IPA (unsigned device build)
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -166,6 +169,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Patch expo-modules-core WORKLETS_STABLE_API_TARGET
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/patch-expo-worklets.ts
 
       - name: Expo prebuild iOS
         run: CI=1 npx expo prebuild --platform ios --clean
