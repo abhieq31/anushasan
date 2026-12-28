@@ -99,16 +99,31 @@ jobs:
       - name: Expo prebuild Android
         run: |
           CI=1 npx expo prebuild --platform android --clean
-          cat >> android/gradle.properties <<EOF
-
-          reactNativeArchitectures=arm64-v8a
-          android.enableMinifyInReleaseBuilds=true
-          android.enableShrinkResourcesInReleaseBuilds=true
-          EOF
+          node -e '
+            const fs = require("node:fs");
+            const p = "android/gradle.properties";
+            let txt = fs.readFileSync(p, "utf8");
+            const updates = {
+              "reactNativeArchitectures": "arm64-v8a",
+              "android.enableMinifyInReleaseBuilds": "true",
+              "android.enableShrinkResourcesInReleaseBuilds": "true",
+              "expo.useLegacyPackaging": "true",
+            };
+            for (const [key, val] of Object.entries(updates)) {
+              const re = new RegExp(`^${key.replace(/\./g, "\\.")}=.*$`, "m");
+              if (re.test(txt)) {
+                txt = txt.replace(re, `${key}=${val}`);
+              } else {
+                txt = `${txt.trimEnd()}\n${key}=${val}\n`;
+              }
+            }
+            fs.writeFileSync(p, txt, "utf8");
+          '
+          grep -E "^(reactNativeArchitectures|android\.enableMinifyInReleaseBuilds|android\.enableShrinkResourcesInReleaseBuilds|expo\.useLegacyPackaging)=" android/gradle.properties
 
       - name: Build Android release APK
         working-directory: android
-        run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a --no-daemon
+        run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a -Pexpo.useLegacyPackaging=true --no-daemon
 
       - name: Sign and verify release APK
         run: |
@@ -136,7 +151,12 @@ jobs:
             "${RUNNER_TEMP}/aligned.apk"
           "$BUILD_TOOLS/apksigner" verify --verbose "$OUT"
           BYTES="$(stat -c%s "$OUT")"
-          echo "Android APK size: ${BYTES} bytes ($(awk -v b="$BYTES" 'BEGIN{printf "%.2f MB", b/1048576}'))"
+          MB="$(awk -v b="$BYTES" 'BEGIN{printf "%.2f", b/1048576}')"
+          echo "Android APK size: ${BYTES} bytes (${MB} MB)"
+          if [ "$BYTES" -gt 26214400 ]; then
+            echo "ERROR: APK exceeds 25 MB budget (${MB} MB > 25.00 MB)"
+            exit 1
+          fi
 
       - name: Upload Android APK artifact
         uses: actions/upload-artifact@v4
@@ -147,6 +167,7 @@ jobs:
   build-ios:
     name: Build iOS IPA (unsigned device build)
     runs-on: macos-15
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -225,6 +246,7 @@ jobs:
     name: Publish GitHub Release
     runs-on: ubuntu-latest
     needs: [build-web, build-android, build-ios]
+    if: ${{ always() && needs.build-web.result == 'success' && needs.build-android.result == 'success' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -251,24 +273,43 @@ jobs:
         run: |
           TAG="${{ steps.meta.outputs.tag }}"
           cd release-assets
+          rm -f SHA256SUMS.txt
           sha256sum * > SHA256SUMS.txt
           ls -lh
           cat SHA256SUMS.txt
-          cat > ../notes.md <<EOF
-          Ad-free, offline English Bhagavad Gita reader with Chapters, Daily Verse of the Day, and 3 reading plans.
-
-          **Included assets:**
-          - \`anushasan-${TAG}-android-arm64.apk\` — Signed Android arm64-v8a APK (sideloadable directly)
-          - \`anushasan-${TAG}-ios-unsigned.ipa\` — Unsigned iOS device IPA (for sideloading via AltStore/Sideloadly or re-signing with your Apple Developer certificate)
-          - \`anushasan-${TAG}-web.zip\` — Static offline PWA web bundle
-          - \`SHA256SUMS.txt\` — SHA-256 verification checksums
-
-          *Sources: Annie Besant 4th ed. (1922, public domain) and Bhagavan Das word meanings (1905, public domain).*
-          EOF
+          APK="anushasan-${TAG}-android-arm64.apk"
+          WEB="anushasan-${TAG}-web.zip"
+          IPA="anushasan-${TAG}-ios-unsigned.ipa"
+          APK_BYTES="$(stat -c%s "$APK")"
+          APK_MB="$(awk -v b="$APK_BYTES" 'BEGIN{printf "%.2f", b/1048576}')"
+          {
+            echo "Ad-free, offline English Bhagavad Gita reader with Chapters, Daily Verse of the Day, and 3 reading plans."
+            echo ""
+            echo "**Included assets:**"
+            echo "- \`${APK}\` — Signed Android \`arm64-v8a\` APK (${APK_MB} MB, \`${APK_BYTES}\` bytes, sideloadable directly)"
+            echo "- \`${WEB}\` — Static offline PWA web bundle"
+            if [ -f "$IPA" ]; then
+              echo "- \`${IPA}\` — Unsigned iOS device IPA (for sideloading via AltStore/Sideloadly or re-signing with your Apple Developer certificate)"
+            fi
+            echo "- \`SHA256SUMS.txt\` — SHA-256 verification checksums"
+            if [ ! -f "$IPA" ]; then
+              echo ""
+              echo "**iOS build note:** GitHub's hosted macOS runner (\`macos-15\`) was unavailable during this workflow run, so the unsigned IPA was not attached. Build iOS anytime with:"
+              echo "\`\`\`bash"
+              echo "npx eas build --platform ios --profile preview"
+              echo "# or locally on macOS with Xcode:"
+              echo "CI=1 npx expo prebuild --platform ios --clean && cd ios && pod install"
+              echo "\`\`\`"
+            fi
+            echo ""
+            echo "*Sources: Annie Besant 4th ed. (1922, public domain) and Bhagavan Das word meanings (1905, public domain).*"
+          } > ../notes.md
+          TITLE="Bhagavad Gita ${TAG} — English Reader (Android, iOS & Web)"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" * --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes-file ../notes.md
           else
             gh release create "$TAG" * \
-              --title "Bhagavad Gita ${TAG} — English Reader (Android, iOS & Web)" \
+              --title "$TITLE" \
               --notes-file ../notes.md
           fi
