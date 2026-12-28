@@ -4,6 +4,7 @@ import type { FontScale, GitaVerse } from "../lib/types";
 
 interface VerseDisplayProps {
   verse: GitaVerse;
+  showSpeaker?: boolean;
   showSource?: boolean;
   showSanskrit?: boolean;
   showTransliteration?: boolean;
@@ -12,6 +13,7 @@ interface VerseDisplayProps {
 
 export function VerseDisplay({
   verse,
+  showSpeaker = true,
   showSource = false,
   showSanskrit = true,
   showTransliteration = true,
@@ -23,6 +25,12 @@ export function VerseDisplay({
 
   return (
     <View style={styles.block}>
+      {showSpeaker ? (
+        <Text style={[styles.speaker, { color: palette.accent }]}>
+          {`${verse.speaker.toUpperCase()} SPEAKS`}
+        </Text>
+      ) : null}
+
       {showSanskrit ? (
         <Text
           selectable
@@ -68,7 +76,12 @@ export function VerseDisplay({
 
 const styles = StyleSheet.create({
   block: {
-    gap: 18,
+    gap: 16,
+  },
+  speaker: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 11,
+    letterSpacing: 1.2,
   },
   sanskrit: {
     fontFamily: FONT_FAMILIES.sanskrit,

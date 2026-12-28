@@ -228,6 +228,52 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
     await expect(page.getByText(/Publish architecture note/)).toBeVisible();
   });
 
+  test("verifies P2 reader speaker, word-for-word, bookmarks, last-read resume, /saved, and /search", async ({
+    page,
+  }) => {
+    await page.clock.install({ time: new Date(2026, 11, 27, 8, 0, 0) });
+    await page.goto("/verse/2.47", { waitUntil: "networkidle" });
+
+    // Speaker eyebrow & Bhagavan Das 1905 word-for-word gloss
+    await expect(page.getByText("KRISHNA SPEAKS")).toBeVisible();
+    await expect(page.getByText("WORD-FOR-WORD · BHAGAVAN DAS (1905)")).toBeVisible();
+    await expect(page.getByText(/कर्मफलहेतुः/)).toBeVisible();
+
+    // Bookmark toggle & Devanagari toggle
+    const saveBtn = page.getByRole("button", { name: "Save", exact: true });
+    await saveBtn.click();
+    await expect(page.getByRole("button", { name: "Saved", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    await page.getByRole("button", { name: "Devanagari" }).click();
+    await expect(page.getByRole("button", { name: "Devanagari" })).toHaveAttribute(
+      "aria-pressed",
+      "false"
+    );
+    await page.getByRole("button", { name: "Devanagari" }).click();
+
+    // Last-read resume on /chapters
+    await page.goto("/chapters", { waitUntil: "networkidle" });
+    await expect(page.getByRole("link", { name: /Resume reading · BG 2\.47/ })).toBeVisible();
+
+    // /saved lists BG 2.47 and allows removal
+    await page.goto("/saved", { waitUntil: "networkidle" });
+    await expect(page.getByRole("link", { name: /BG 2\.47/ })).toBeVisible();
+    await page.getByRole("button", { name: "Remove BG 2.47 from saved" }).click();
+    await expect(page.getByText(/No verses saved yet/)).toBeVisible();
+
+    // /search finds 13:1 and diacritic-folded word-for-word matches
+    await page.goto("/search", { waitUntil: "networkidle" });
+    const searchInput = page.getByLabel(
+      "Search verse, English, IAST, Sanskrit, or word-for-word"
+    );
+    await searchInput.fill("13:1");
+    await expect(page.getByText("BG 13.1", { exact: true })).toBeVisible();
+    await searchInput.fill("dharmaksetre");
+    await expect(page.getByText("BG 1.1", { exact: true })).toBeVisible();
+  });
+
   for (const scheme of ["light", "dark"] as const) {
     test(`axe-core reports 0 serious/critical violations on every screen (${scheme})`, async ({
       browser,
@@ -236,7 +282,16 @@ test.describe("M2 web core flow, zero-fetch Home, offline PWA, and accessibility
       const page = await context.newPage();
       await page.clock.install({ time: new Date(2026, 11, 27, 21, 0, 0) });
 
-      const routes = ["/", "/record", "/settings", "/chapters", "/chapters/2", "/verse/2.47"];
+      const routes = [
+        "/",
+        "/record",
+        "/settings",
+        "/chapters",
+        "/chapters/2",
+        "/verse/2.47",
+        "/saved",
+        "/search",
+      ];
       for (const route of routes) {
         await page.goto(route, { waitUntil: "networkidle" });
         const results = await new AxeBuilder({ page }).analyze();

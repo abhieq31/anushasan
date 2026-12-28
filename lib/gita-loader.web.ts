@@ -66,3 +66,28 @@ export async function loadVerseById(id: string): Promise<GitaVerse | undefined> 
   const c = await loadCache();
   return c.byId.get(id);
 }
+
+let wfwPromise: Promise<Record<string, string>> | null = null;
+
+export function loadWordForWordMap(): Promise<Record<string, string>> {
+  if (wfwPromise !== null) {
+    return wfwPromise;
+  }
+  wfwPromise = fetch("/data/word-for-word.json")
+    .then((res) => {
+      if (!res.ok) {
+        throw new Error(`Could not load local word-for-word data (HTTP ${res.status})`);
+      }
+      return res.json() as Promise<Record<string, string>>;
+    })
+    .catch((err: unknown) => {
+      wfwPromise = null;
+      throw err;
+    });
+  return wfwPromise;
+}
+
+export async function loadWordForWordById(id: string): Promise<string | null> {
+  const map = await loadWordForWordMap();
+  return map[id] ?? null;
+}

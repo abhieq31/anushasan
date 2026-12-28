@@ -3,11 +3,13 @@ import { Platform, StyleSheet, Text, View } from "react-native";
 import { PageShell } from "../../components/PageShell";
 import copy from "../../data/copy.json";
 import { CHAPTERS } from "../../lib/gita-catalog";
+import { useAppState } from "../../lib/state";
 import { FONT_FAMILIES, useTheme } from "../../lib/theme";
 
 export default function ChaptersIndexScreen() {
   const palette = useTheme();
   const isWeb = Platform.OS === "web";
+  const { state } = useAppState();
 
   return (
     <PageShell>
@@ -33,6 +35,19 @@ export default function ChaptersIndexScreen() {
       >
         {copy.headings.chapters}
       </Text>
+
+      {state.lastReadVerseId ? (
+        <Link
+          href={`/verse/${state.lastReadVerseId}`}
+          accessibilityRole="link"
+          style={[
+            styles.resumeBand,
+            { borderColor: palette.accent, backgroundColor: palette.surface, color: palette.accent },
+          ]}
+        >
+          {`Resume reading · BG ${state.lastReadVerseId} →`}
+        </Link>
+      ) : null}
 
       <View style={[styles.list, { borderTopColor: palette.rule }]}>
         {CHAPTERS.map((ch) => {
@@ -95,6 +110,15 @@ const styles = StyleSheet.create({
     fontSize: 30,
     lineHeight: 38,
     marginTop: 24,
+    marginBottom: 20,
+  },
+  resumeBand: {
+    borderWidth: 1,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    minHeight: 44,
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 13,
     marginBottom: 20,
   },
   list: {

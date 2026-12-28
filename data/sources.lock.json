@@ -2457,5 +2457,13 @@
     "sha256": "dd38c34ea60e44338f5771b2b3969cc73884837b9f57b5ca5eeff933d047e40b",
     "bytes": 101154,
     "note": "Reference IAST verification witness only (not bundled into app runtime)."
+  },
+  "bhagavanDas1905": {
+    "url": "https://archive.org/download/annie-besant-bhagavadgita-word-by-word/Annie%20Besant%20-%20Bhagavadgita%20word%20by%20word%20-%202.2.pdf",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "bytes": 1751376,
+    "sha1": "aa9d91b260f7a0a718b1878837a8de5dddd3c8f4",
+    "sha256": "6bca69f244da67a9a81f6c3e959dc6fd3f921c3c314824eca86a31080f11dc13",
+    "edition": "Annie Besant & Bhagavan Das (1905), The Bhagavad-gita with word-for-word translation (2.2.pdf)"
   }
 }

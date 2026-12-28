@@ -12,6 +12,7 @@ describe("gita.json, today-pool.json, chapters.json, attributes.json, and source
     const res = validateGitaData(ROOT);
     assert.equal(res.chapterCount, 18);
     assert.equal(res.verseCount, 700);
+    assert.equal(res.wordForWordCount, 700);
     assert.equal(res.todayPoolCount, 29);
     assert.equal(res.spotChecksPassed, CHAPTER_13_SPOT_CHECKS.length);
     assert.equal(res.attributeCount, 10);

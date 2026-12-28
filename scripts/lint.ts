@@ -5,8 +5,9 @@ import ts from "typescript";
 const ROOT = process.cwd();
 const SCAN_DIRS = ["app", "components", "lib", "scripts", "tests", "e2e"];
 const RUNTIME_DIRS = new Set(["app", "components", "lib"]);
-const ALLOWED_STATIC_ASSET_FETCH_FILE = "lib/gita-loader.web.ts";
-const ALLOWED_STATIC_ASSET_URL = "/data/gita.json";
+const ALLOWED_STATIC_ASSET_FETCHES = new Map<string, ReadonlySet<string>>([
+  ["lib/gita-loader.web.ts", new Set(["/data/gita.json", "/data/word-for-word.json"])],
+]);
 
 const FORBIDDEN_NETWORK_GLOBALS = new Set([
   "fetch",
@@ -39,7 +40,8 @@ function collectSourceFiles(dirPath: string): string[] {
 }
 
 function isAllowedSameOriginGitaFetch(rel: string, node: ts.Identifier): boolean {
-  if (rel !== ALLOWED_STATIC_ASSET_FETCH_FILE || node.text !== "fetch") {
+  const allowedUrls = ALLOWED_STATIC_ASSET_FETCHES.get(rel);
+  if (!allowedUrls || node.text !== "fetch") {
     return false;
   }
   const parent = node.parent;
@@ -50,7 +52,7 @@ function isAllowedSameOriginGitaFetch(rel: string, node: ts.Identifier): boolean
     return false;
   }
   const firstArg = parent.arguments[0];
-  return firstArg !== undefined && ts.isStringLiteral(firstArg) && firstArg.text === ALLOWED_STATIC_ASSET_URL;
+  return firstArg !== undefined && ts.isStringLiteral(firstArg) && allowedUrls.has(firstArg.text);
 }
 
 function checkFile(filePath: string, issues: LintIssue[]): void {

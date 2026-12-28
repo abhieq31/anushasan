@@ -51,6 +51,8 @@ interface AppStateContextValue {
   completeActiveDecision: (decidedDateKey: string) => void;
   clearActiveDecision: () => void;
   updateSettings: (patch: Partial<UserSettings>) => Promise<void>;
+  toggleBookmark: (verseId: string) => void;
+  setLastReadVerseId: (verseId: string) => void;
   replaceStateFromImport: (rawJson: string) => void;
   resetAllData: () => Promise<void>;
 }
@@ -256,6 +258,33 @@ export function AppStateProvider({ children }: PropsWithChildren) {
     [commit]
   );
 
+  const toggleBookmark = useCallback(
+    (verseId: string): void => {
+      const prev = stateRef.current;
+      const exists = prev.bookmarks.includes(verseId);
+      const nextBookmarks = exists
+        ? prev.bookmarks.filter((id) => id !== verseId)
+        : [verseId, ...prev.bookmarks];
+      commit({
+        ...prev,
+        bookmarks: nextBookmarks,
+      });
+    },
+    [commit]
+  );
+
+  const setLastReadVerseId = useCallback(
+    (verseId: string): void => {
+      const prev = stateRef.current;
+      if (prev.lastReadVerseId === verseId) return;
+      commit({
+        ...prev,
+        lastReadVerseId: verseId,
+      });
+    },
+    [commit]
+  );
+
   const replaceStateFromImport = useCallback(
     (rawJson: string): void => {
       const imported = importAppStateJson(rawJson);
@@ -284,6 +313,8 @@ export function AppStateProvider({ children }: PropsWithChildren) {
       completeActiveDecision,
       clearActiveDecision,
       updateSettings,
+      toggleBookmark,
+      setLastReadVerseId,
       replaceStateFromImport,
       resetAllData,
     }),
@@ -298,6 +329,8 @@ export function AppStateProvider({ children }: PropsWithChildren) {
       completeActiveDecision,
       clearActiveDecision,
       updateSettings,
+      toggleBookmark,
+      setLastReadVerseId,
       replaceStateFromImport,
       resetAllData,
     ]

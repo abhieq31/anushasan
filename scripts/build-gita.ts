@@ -2,6 +2,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { devanagariToIast, normalizeIastForComparison } from "../lib/iast.ts";
+import { parseBhagavanDasPdf } from "./parse-bhagavan-das.ts";
 import type {
   AttributeDefinition,
   ChapterInfo,
@@ -9,6 +10,7 @@ import type {
   GretilVerse,
   LockedRevision,
   SourcesLock,
+  VerseSpeaker,
 } from "../lib/types.ts";
 
 const ROOT = process.cwd();
@@ -18,9 +20,12 @@ const RAW_DIR = path.join(ROOT, "sources", "raw");
 const RAW_SA_DIR = path.join(RAW_DIR, "sa-wikisource");
 const RAW_EN_DIR = path.join(RAW_DIR, "en-besant");
 const RAW_GRETIL_PATH = path.join(RAW_DIR, "gretil", "bhagvg_u.htm");
+const RAW_BHAGAVAN_DAS_PATH = path.join(RAW_DIR, "bhagavan-das-1905", "bhagavadgita-word-by-word-1905.pdf");
 const LOCK_PATH = path.join(DATA_DIR, "sources.lock.json");
 const GITA_PATH = path.join(DATA_DIR, "gita.json");
 const PUBLIC_GITA_PATH = path.join(PUBLIC_DATA_DIR, "gita.json");
+const WFW_PATH = path.join(DATA_DIR, "word-for-word.json");
+const PUBLIC_WFW_PATH = path.join(PUBLIC_DATA_DIR, "word-for-word.json");
 const TODAY_POOL_PATH = path.join(DATA_DIR, "today-pool.json");
 const CHAPTERS_PATH = path.join(DATA_DIR, "chapters.json");
 const GRETIL_PATH = path.join(DATA_DIR, "gretil-witness.json");
@@ -31,6 +36,7 @@ const ATTRIBUTES_PATH = path.join(DATA_DIR, "attributes.json");
 const SA_API = "https://sa.wikisource.org/w/api.php";
 const EN_API = "https://en.wikisource.org/w/api.php";
 const GRETIL_URL = "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhagvg_u.htm";
+const BHAGAVAN_DAS_URL = "https://archive.org/download/annie-besant-bhagavadgita-word-by-word/Annie%20Besant%20-%20Bhagavadgita%20word%20by%20word%20-%202.2.pdf";
 const USER_AGENT = "AnushasanBuilder/1.0 (https://github.com/abhieq31/anushasan; public-domain text build)";
 
 export const EXPECTED_CHAPTER_COUNTS: readonly number[] = [
@@ -1113,6 +1119,17 @@ async function main(): Promise<void> {
         bytes: gretilBytes.byteLength,
         note: "Reference IAST verification witness only (not bundled into app runtime).",
       },
+      bhagavanDas1905: (() => {
+        const bdLockBytes = fs.readFileSync(RAW_BHAGAVAN_DAS_PATH);
+        return {
+          url: BHAGAVAN_DAS_URL,
+          license: "http://creativecommons.org/publicdomain/mark/1.0/",
+          bytes: bdLockBytes.byteLength,
+          sha1: crypto.createHash("sha1").update(bdLockBytes).digest("hex"),
+          sha256: sha256(bdLockBytes),
+          edition: "Annie Besant & Bhagavan Das (1905), The Bhagavad-gita with word-for-word translation (2.2.pdf)",
+        };
+      })(),
     };
     fs.writeFileSync(LOCK_PATH, `${JSON.stringify(lock, null, 2)}\n`, "utf8");
     console.log(`Wrote ${LOCK_PATH} (18 sa chapters, 18 en discourses, 264 djvu pages, 1 GRETIL witness).`);
@@ -1197,6 +1214,19 @@ async function main(): Promise<void> {
     }
   }
 
+  if (!fs.existsSync(RAW_BHAGAVAN_DAS_PATH)) {
+    throw new Error(`Missing Bhagavan Das 1905 PDF snapshot: ${path.relative(ROOT, RAW_BHAGAVAN_DAS_PATH)}`);
+  }
+  const bdBytes = fs.readFileSync(RAW_BHAGAVAN_DAS_PATH);
+  const bdSha256 = sha256(bdBytes);
+  const bdSha1 = crypto.createHash("sha1").update(bdBytes).digest("hex");
+  if (bdSha256 !== lock.bhagavanDas1905.sha256 || bdSha1 !== lock.bhagavanDas1905.sha1) {
+    throw new Error(
+      `Snapshot checksum mismatch for Bhagavan Das 1905 PDF: expected sha256=${lock.bhagavanDas1905.sha256}, got ${bdSha256}`
+    );
+  }
+  console.log("Bhagavan Das 1905 word-for-word PDF verified against data/sources.lock.json.");
+
   if (writeSnapshots) {
     fs.mkdirSync(RAW_SA_DIR, { recursive: true });
     fs.mkdirSync(RAW_EN_DIR, { recursive: true });
@@ -1225,6 +1255,25 @@ async function main(): Promise<void> {
   const anomalies: string[] = [];
   let minSimilarity = 1;
   let minSimRef = "";
+
+  function detectExplicitSpeaker(sanskrit: string, english: string): VerseSpeaker | null {
+    const firstSaLine = sanskrit.split(/\r?\n/)[0] ?? "";
+    if (/धृतराष्ट्र\s*उवाच/.test(firstSaLine) || /^Dhritarâshtra said:/m.test(english)) {
+      return "Dhritarashtra";
+    }
+    if (/(?:सञ्जय|संजय)\s*उवाच/.test(firstSaLine) || /^Sanjaya said:/m.test(english)) {
+      return "Sanjaya";
+    }
+    if (/अर्जुन\s*उवाच/.test(firstSaLine) || /^Arjuna said:/m.test(english)) {
+      return "Arjuna";
+    }
+    if (/श्रीभगवान्?\s*उवाच/.test(firstSaLine) || /^The Blessed Lord said:/m.test(english)) {
+      return "Krishna";
+    }
+    return null;
+  }
+
+  let currentSpeaker: VerseSpeaker | null = null;
 
   for (const dInfo of lock.englishBesantWikisource.discourses) {
     const ch = dInfo.chapter;
@@ -1290,6 +1339,14 @@ async function main(): Promise<void> {
         anomalies.push(`${ch}.${sa.verse} -> Besant (${matched.besantNumber}) [sim=${bestSim.toFixed(4)}]`);
       }
 
+      const explicitSpeaker = detectExplicitSpeaker(sa.text, matched.enText);
+      if (explicitSpeaker !== null) {
+        currentSpeaker = explicitSpeaker;
+      }
+      if (currentSpeaker === null) {
+        throw new Error(`No speaker determined for ${ch}.${sa.verse}`);
+      }
+
       const pageTag =
         matched.pages.length > 0
           ? `djvu p.${matched.pages.join(",")}`
@@ -1300,6 +1357,7 @@ async function main(): Promise<void> {
         id: `${ch}.${sa.verse}`,
         chapter: ch,
         verse: sa.verse,
+        speaker: currentSpeaker,
         sanskrit: sa.text,
         transliteration_iast: devanagariToIast(sa.text),
         translation_en: matched.enText,
@@ -1335,6 +1393,10 @@ async function main(): Promise<void> {
     throw new Error(`Expected 700 final verses, got ${finalVerses.length}`);
   }
 
+  const wordForWord = parseBhagavanDasPdf(
+    RAW_BHAGAVAN_DAS_PATH,
+    finalVerses.map((v) => v.id)
+  );
   const gretilHtml = new TextDecoder("utf-8").decode(gretilBytes);
   const { gretilVerses } = parseGretilWitness(gretilHtml, saVersesByChapter);
   const versesById = new Map<string, GitaVerse>(finalVerses.map((v) => [v.id, v]));
@@ -1350,8 +1412,11 @@ async function main(): Promise<void> {
   const todayPool = finalVerses.filter((v) => poolIdSet.has(v.id));
 
   const gitaSerialized = `${JSON.stringify(finalVerses, null, 2)}\n`;
+  const wfwSerialized = `${JSON.stringify(wordForWord, null, 2)}\n`;
   fs.writeFileSync(GITA_PATH, gitaSerialized, "utf8");
   fs.writeFileSync(PUBLIC_GITA_PATH, gitaSerialized, "utf8");
+  fs.writeFileSync(WFW_PATH, wfwSerialized, "utf8");
+  fs.writeFileSync(PUBLIC_WFW_PATH, wfwSerialized, "utf8");
   fs.writeFileSync(TODAY_POOL_PATH, `${JSON.stringify(todayPool, null, 2)}\n`, "utf8");
   fs.writeFileSync(CHAPTERS_PATH, `${JSON.stringify(chaptersInfo, null, 2)}\n`, "utf8");
   fs.writeFileSync(GRETIL_PATH, `${JSON.stringify(gretilVerses, null, 2)}\n`, "utf8");
@@ -1359,6 +1424,7 @@ async function main(): Promise<void> {
   fs.writeFileSync(CURATION_PATH, buildCurationMarkdown(attributes, versesById), "utf8");
 
   console.log(`Built ${finalVerses.length} verses -> data/gita.json & public/data/gita.json`);
+  console.log(`Built ${Object.keys(wordForWord).length} word-for-word glosses -> data/word-for-word.json & public/data/word-for-word.json`);
   console.log(`Built ${todayPool.length} pooled verses -> data/today-pool.json`);
   console.log(`Built ${chaptersInfo.length} chapters -> data/chapters.json`);
   console.log(`Lowest content-alignment similarity across all 700 verses: ${minSimilarity.toFixed(4)} at ${minSimRef}`);

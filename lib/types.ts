@@ -1,7 +1,10 @@
+export type VerseSpeaker = "Dhritarashtra" | "Sanjaya" | "Arjuna" | "Krishna";
+
 export interface GitaVerse {
   id: string;
   chapter: number;
   verse: number;
+  speaker: VerseSpeaker;
   sanskrit: string;
   transliteration_iast: string;
   translation_en: string;
@@ -60,6 +63,14 @@ export interface SourcesLock {
     sha256: string;
     bytes: number;
     note: string;
+  };
+  bhagavanDas1905: {
+    url: string;
+    license: string;
+    bytes: number;
+    sha1: string;
+    sha256: string;
+    edition: string;
   };
 }
 

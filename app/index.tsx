@@ -18,8 +18,6 @@ import { ATTRIBUTES, TODAY_POOL_BY_ID } from "../lib/today-catalog";
 
 const QUICK_JUMP_PLANNED: readonly { label: string; milestone: string }[] = [
   { label: copy.headings.attributes, milestone: "P4" },
-  { label: copy.headings.saved, milestone: "P2" },
-  { label: copy.headings.search, milestone: "P2" },
 ];
 
 const emptySubscribe = (): (() => void) => () => {};
@@ -58,12 +56,14 @@ export default function HomeScreen() {
     setActiveDecision,
     completeActiveDecision,
     clearActiveDecision,
+    toggleBookmark,
   } = useAppState();
 
   const assignment = getDailyAssignmentForDateKey(dateKey, ATTRIBUTES, TODAY_POOL_BY_ID);
   const attrNumber = String(assignment.attributeIndex + 1).padStart(2, "0");
   const dailyEntry = state.daily[dateKey];
   const carriedOut = dailyEntry?.orderCarriedOut === true;
+  const isBookmarked = state.bookmarks.includes(assignment.verse.id);
 
   // Decision drill local draft state
   const [decisionDraft, setDecisionDraft] = useState("");
@@ -196,14 +196,38 @@ export default function HomeScreen() {
           <Text style={[styles.refText, { color: palette.muted }]}>
             {`BG ${assignment.verse.id}`}
           </Text>
-          <Link
-            href={`/verse/${assignment.verse.id}`}
-            style={[styles.textLink, { color: palette.accent }]}
-            accessibilityRole="link"
-            accessibilityLabel={`Read in chapter (Bhagavad Gita ${assignment.verse.id})`}
-          >
-            Read in chapter →
-          </Link>
+          <View style={styles.refActions}>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={isWeb ? undefined : { checked: isBookmarked }}
+              {...(isWeb ? ({ "aria-pressed": isBookmarked } as Record<string, boolean>) : {})}
+              onPress={() => toggleBookmark(assignment.verse.id)}
+              style={[
+                styles.saveButton,
+                {
+                  borderColor: isBookmarked ? palette.accent : palette.rule,
+                  backgroundColor: isBookmarked ? palette.accent : "transparent",
+                },
+              ]}
+            >
+              <Text
+                style={[
+                  styles.saveButtonText,
+                  { color: isBookmarked ? palette.onAccent : palette.ink },
+                ]}
+              >
+                {isBookmarked ? "Saved" : "Save"}
+              </Text>
+            </Pressable>
+            <Link
+              href={`/verse/${assignment.verse.id}`}
+              style={[styles.textLink, { color: palette.accent }]}
+              accessibilityRole="link"
+              accessibilityLabel={`Read in chapter (Bhagavad Gita ${assignment.verse.id})`}
+            >
+              Read in chapter →
+            </Link>
+          </View>
         </View>
       </View>
 
@@ -520,6 +544,22 @@ export default function HomeScreen() {
           </Link>
 
           <Link
+            href="/saved"
+            style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
+            accessibilityRole="link"
+          >
+            {copy.headings.saved}
+          </Link>
+
+          <Link
+            href="/search"
+            style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
+            accessibilityRole="link"
+          >
+            {copy.headings.search}
+          </Link>
+
+          <Link
             href="/record"
             style={[styles.navLinkLive, { borderColor: palette.accent, color: palette.accent }]}
             accessibilityRole="link"
@@ -621,6 +661,23 @@ const styles = StyleSheet.create({
     fontFamily: FONT_FAMILIES.mono,
     fontSize: 13,
     letterSpacing: 0.6,
+  },
+  refActions: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 10,
+  },
+  saveButton: {
+    borderWidth: 1,
+    minHeight: 44,
+    minWidth: 64,
+    paddingHorizontal: 14,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  saveButtonText: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
   },
   textLink: {
     fontFamily: FONT_FAMILIES.mono,

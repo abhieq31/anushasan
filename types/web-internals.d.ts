@@ -1,0 +1,9 @@
+declare module "react-native-web/dist/exports/StyleSheet";
+declare module "react-native-web/dist/exports/View";
+declare module "react-native-web/dist/exports/Text";
+declare module "react-native-web/dist/exports/TextInput";
+declare module "react-native-web/dist/exports/ScrollView";
+declare module "react-native-web/dist/exports/Pressable";
+declare module "expo-router/build/react-navigation/native";
+declare module "expo-router/build/fork/NavigationContainer";
+declare module "expo-router/build/global-state/useStore";

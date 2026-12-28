@@ -137,3 +137,15 @@ All three bundled web/mobile font families are licensed under the [SIL Open Font
 - **Sanskrit (Devanagari):** [Noto Serif Devanagari](https://fonts.google.com/noto/specimen/Noto+Serif+Devanagari) (`@expo-google-fonts/noto-serif-devanagari`)
 - **English serif:** [Newsreader](https://fonts.google.com/specimen/Newsreader) (`@expo-google-fonts/newsreader`)
 - **Monospace (24-hour times, refs, counts):** [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) (`@expo-google-fonts/ibm-plex-mono`)
+
+---
+
+## 6. Word-for-Word Meanings (1905) & Audio Policy
+
+- **Work:** *The Bhagavad-gītā: with Saṁskr̥ta text, free translation into English, a word-for-word translation, and an introduction on Saṁskr̥ta grammar*
+- **Authors:** Annie Besant & Bhagavan Das (1905)
+- **Source:** [Internet Archive — `annie-besant-bhagavadgita-word-by-word`](https://archive.org/details/annie-besant-bhagavadgita-word-by-word) (`Annie Besant - Bhagavadgita word by word - 2.2.pdf`, `1,751,376` bytes).
+- **License:** [CC Public Domain Mark 1.0](http://creativecommons.org/publicdomain/mark/1.0/) (published 1905).
+- **Committed snapshot:** `sources/raw/bhagavan-das-1905/bhagavadgita-word-by-word-1905.pdf` (SHA-1 `aa9d91b260f7a0a718b1878837a8de5dddd3c8f4`, SHA-256 `6bca69f244da67a9a81f6c3e959dc6fd3f921c3c314824eca86a31080f11dc13`, locked in `data/sources.lock.json`).
+- **Extraction:** Parsed deterministically offline from native PDF ToUnicode CMaps and `/ActualText` UTF-16BE Devanagari spans by [`scripts/parse-bhagavan-das.ts`](scripts/parse-bhagavan-das.ts) into `data/word-for-word.json` and `public/data/word-for-word.json` (700/700 verses, loaded lazily outside the initial Home JS bundle).
+- **Audio:** Intentionally skipped. Public-domain LibriVox audio (`bhagavad_gita_0803_librivox`) reads Sir Edwin Arnold's poetic paraphrase (not Besant or Sanskrit), and modern Sanskrit chanting uploads checked on Archive.org lacked an unambiguous public-domain or Creative Commons license.

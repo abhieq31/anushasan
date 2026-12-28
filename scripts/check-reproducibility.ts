@@ -7,6 +7,8 @@ const ROOT = process.cwd();
 const TRACKED_OUTPUTS = [
   "data/gita.json",
   "public/data/gita.json",
+  "data/word-for-word.json",
+  "public/data/word-for-word.json",
   "data/today-pool.json",
   "data/chapters.json",
   "data/gretil-witness.json",

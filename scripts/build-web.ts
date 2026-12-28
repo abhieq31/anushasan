@@ -34,11 +34,17 @@ execFileSync("npx", ["expo", "export", "--platform", "web", "--output-dir", "dis
   stdio: "inherit",
 });
 
-// 2. Ensure dist/data/gita.json matches data/gita.json byte-for-byte
+// 2. Ensure dist/data/gita.json and dist/data/word-for-word.json match data/* byte-for-byte
+const DATA_WFW = path.join(ROOT, "data", "word-for-word.json");
+const DIST_WFW = path.join(DIST_DIR, "data", "word-for-word.json");
 fs.mkdirSync(path.dirname(DIST_GITA), { recursive: true });
 const srcGita = fs.readFileSync(DATA_GITA);
 if (!fs.existsSync(DIST_GITA) || Buffer.compare(srcGita, fs.readFileSync(DIST_GITA)) !== 0) {
   fs.writeFileSync(DIST_GITA, srcGita);
+}
+const srcWfw = fs.readFileSync(DATA_WFW);
+if (!fs.existsSync(DIST_WFW) || Buffer.compare(srcWfw, fs.readFileSync(DIST_WFW)) !== 0) {
+  fs.writeFileSync(DIST_WFW, srcWfw);
 }
 
 // 2b. Copy approved web fonts to dist/fonts/ for native CSS @font-face loading (no expo-font runtime on web)
@@ -85,6 +91,7 @@ for (const full of allFiles) {
     rel.endsWith(".html") ||
     rel === "manifest.json" ||
     rel === "data/gita.json" ||
+    rel === "data/word-for-word.json" ||
     rel.endsWith(".js") ||
     rel.endsWith(".css") ||
     rel.endsWith(".ttf") ||

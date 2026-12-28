@@ -18,16 +18,52 @@ interface RenderRootModule {
 function bootChunked(): void {
   const steps: readonly (() => void)[] = [
     () => {
+      require("react");
+    },
+    () => {
+      require("react-dom");
+    },
+    () => {
       require("react-dom/client");
     },
     () => {
+      require("react-native-web/dist/exports/StyleSheet");
+    },
+    () => {
+      require("react-native-web/dist/exports/View");
+    },
+    () => {
+      require("react-native-web/dist/exports/Text");
+    },
+    () => {
+      require("react-native-web/dist/exports/TextInput");
+    },
+    () => {
+      require("react-native-web/dist/exports/ScrollView");
+    },
+    () => {
+      require("react-native-web/dist/exports/Pressable");
+    },
+    () => {
       require("react-native");
+    },
+    () => {
+      require("expo-router/build/react-navigation/native");
+    },
+    () => {
+      require("expo-router/build/fork/NavigationContainer");
+    },
+    () => {
+      require("expo-router/build/global-state/useStore");
     },
     () => {
       require("expo-router/build/ExpoRoot");
     },
     () => {
       require("expo-router/build/qualified-entry");
+    },
+    () => {
+      require("expo-router/build/renderRootComponent");
     },
     () => {
       const { App } = require("expo-router/build/qualified-entry") as QualifiedEntryModule;

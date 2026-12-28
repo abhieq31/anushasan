@@ -1,7 +1,8 @@
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { devanagariToIast } from "../lib/iast.ts";
-import type { AttributeDefinition, ChapterInfo, GitaVerse, SourcesLock } from "../lib/types.ts";
+import type { AttributeDefinition, ChapterInfo, GitaVerse, SourcesLock, VerseSpeaker } from "../lib/types.ts";
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, "data");
@@ -11,6 +12,28 @@ const LOCK_PATH = path.join(DATA_DIR, "sources.lock.json");
 
 const EXPECTED_CHAPTER_COUNTS: readonly number[] = [
   47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 34, 27, 20, 24, 28, 78,
+];
+
+const VALID_SPEAKERS = new Set<VerseSpeaker>(["Dhritarashtra", "Sanjaya", "Arjuna", "Krishna"]);
+
+export const SPEAKER_SPOT_CHECKS: readonly { id: string; speaker: VerseSpeaker }[] = [
+  { id: "1.1", speaker: "Dhritarashtra" },
+  { id: "1.2", speaker: "Sanjaya" },
+  { id: "1.21", speaker: "Arjuna" },
+  { id: "1.24", speaker: "Sanjaya" },
+  { id: "1.28", speaker: "Arjuna" },
+  { id: "1.47", speaker: "Sanjaya" },
+  { id: "2.1", speaker: "Sanjaya" },
+  { id: "2.2", speaker: "Krishna" },
+  { id: "2.4", speaker: "Arjuna" },
+  { id: "2.9", speaker: "Sanjaya" },
+  { id: "2.11", speaker: "Krishna" },
+  { id: "5.1", speaker: "Arjuna" },
+  { id: "5.2", speaker: "Krishna" },
+  { id: "11.15", speaker: "Arjuna" },
+  { id: "11.32", speaker: "Krishna" },
+  { id: "18.73", speaker: "Arjuna" },
+  { id: "18.74", speaker: "Sanjaya" },
 ];
 
 interface SpotCheck {
@@ -58,12 +81,16 @@ export interface ValidationResult {
   todayPoolCount: number;
   spotChecksPassed: number;
   attributeCount: number;
+  wordForWordCount: number;
 }
 
 export function validateGitaData(rootDir: string = ROOT): ValidationResult {
   const dataDir = path.join(rootDir, "data");
   const gitaPath = path.join(dataDir, "gita.json");
   const publicGitaPath = path.join(rootDir, "public", "data", "gita.json");
+  const wfwPath = path.join(dataDir, "word-for-word.json");
+  const publicWfwPath = path.join(rootDir, "public", "data", "word-for-word.json");
+  const rawBdPath = path.join(rootDir, "sources", "raw", "bhagavan-das-1905", "bhagavadgita-word-by-word-1905.pdf");
   const todayPoolPath = path.join(dataDir, "today-pool.json");
   const chaptersPath = path.join(dataDir, "chapters.json");
   const attributesPath = path.join(dataDir, "attributes.json");
@@ -77,9 +104,20 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
     lock.sanskritWikisource.chapters.length !== 18 ||
     lock.englishBesantWikisource.discourses.length !== 18 ||
     lock.englishBesantWikisource.pages.length !== 264 ||
-    !/^[0-9a-f]{64}$/.test(lock.gretilWitness.sha256)
+    !/^[0-9a-f]{64}$/.test(lock.gretilWitness.sha256) ||
+    !/^[0-9a-f]{64}$/.test(lock.bhagavanDas1905?.sha256 ?? "")
   ) {
     throw new Error("data/sources.lock.json is incomplete or malformed");
+  }
+
+  if (fs.existsSync(rawBdPath)) {
+    const bdBuf = fs.readFileSync(rawBdPath);
+    const bdDigest = crypto.createHash("sha256").update(bdBuf).digest("hex");
+    if (bdDigest !== lock.bhagavanDas1905.sha256) {
+      throw new Error(`Bhagavan Das 1905 PDF checksum mismatch: expected ${lock.bhagavanDas1905.sha256}, got ${bdDigest}`);
+    }
+  } else {
+    throw new Error("Missing sources/raw/bhagavan-das-1905/bhagavadgita-word-by-word-1905.pdf");
   }
 
   const gitaRaw = fs.readFileSync(gitaPath);
@@ -96,6 +134,16 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
     throw new Error("public/data/gita.json is not byte-identical to data/gita.json");
   }
 
+  if (!fs.existsSync(wfwPath) || !fs.existsSync(publicWfwPath)) {
+    throw new Error("Missing data/word-for-word.json or public/data/word-for-word.json");
+  }
+  const wfwRaw = fs.readFileSync(wfwPath);
+  const publicWfwRaw = fs.readFileSync(publicWfwPath);
+  if (Buffer.compare(wfwRaw, publicWfwRaw) !== 0) {
+    throw new Error("public/data/word-for-word.json is not byte-identical to data/word-for-word.json");
+  }
+  const wfw = JSON.parse(wfwRaw.toString("utf8")) as Record<string, string>;
+
   const seenIds = new Set<string>();
   const byChapter = new Map<number, GitaVerse[]>();
   const byId = new Map<string, GitaVerse>();
@@ -103,12 +151,23 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
   for (const v of verses) {
     if (
       !v.id.trim() ||
+      !VALID_SPEAKERS.has(v.speaker) ||
       !v.sanskrit.trim() ||
       !v.transliteration_iast.trim() ||
       !v.translation_en.trim() ||
       !v.source.trim()
     ) {
-      throw new Error(`Empty field detected in verse ${v.id || "(missing id)"}`);
+      throw new Error(`Empty or invalid field detected in verse ${v.id || "(missing id)"}`);
+    }
+    const gloss = wfw[v.id];
+    if (
+      !gloss ||
+      gloss.trim().length < 15 ||
+      !/[\u0900-\u097F]/.test(gloss) ||
+      !/[A-Za-z]/.test(gloss) ||
+      /\[p\.|DISCOURSE|इति\s+श्रीमद्|Thus\s+in\s+the\s+glorious/.test(gloss)
+    ) {
+      throw new Error(`Missing or invalid word-for-word gloss for ${v.id}`);
     }
     if (v.id !== `${v.chapter}.${v.verse}`) {
       throw new Error(`Verse ID "${v.id}" does not match chapter.verse "${v.chapter}.${v.verse}"`);
@@ -268,19 +327,30 @@ export function validateGitaData(rootDir: string = ROOT): ValidationResult {
     }
   }
 
+  // Speaker spot-checks (including Besant-caught 1.21, 1.28, 5.2)
+  for (const check of SPEAKER_SPOT_CHECKS) {
+    const v = byId.get(check.id);
+    if (!v || v.speaker !== check.speaker) {
+      throw new Error(
+        `Speaker spot-check failed for ${check.id}: expected ${check.speaker}, got ${v?.speaker ?? "missing"}`
+      );
+    }
+  }
+
   return {
     verseCount: verses.length,
     chapterCount: byChapter.size,
     todayPoolCount: todayPool.length,
     spotChecksPassed: CHAPTER_13_SPOT_CHECKS.length,
     attributeCount: attributes.length,
+    wordForWordCount: Object.keys(wfw).length,
   };
 }
 
 if (process.argv[1] !== undefined && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
   const result = validateGitaData();
   console.log(
-    `Validation passed: ${result.chapterCount} chapters, ${result.verseCount} verses, ${result.todayPoolCount} today-pool verses, ${result.spotChecksPassed}/5 Ch.13 content spot-checks, ${result.attributeCount} attributes.`
+    `Validation passed: ${result.chapterCount} chapters, ${result.verseCount} verses, ${result.wordForWordCount} word-for-word glosses, ${result.todayPoolCount} today-pool verses, ${result.spotChecksPassed}/5 Ch.13 content spot-checks, ${SPEAKER_SPOT_CHECKS.length} speaker spot-checks, ${result.attributeCount} attributes.`
   );
-  console.log(`Files checked: ${path.relative(ROOT, GITA_PATH)}, public/data/gita.json, data/today-pool.json, data/chapters.json, ${path.relative(ROOT, ATTRIBUTES_PATH)}, ${path.relative(ROOT, LOCK_PATH)}`);
+  console.log(`Files checked: ${path.relative(ROOT, GITA_PATH)}, public/data/gita.json, data/word-for-word.json, public/data/word-for-word.json, data/today-pool.json, data/chapters.json, ${path.relative(ROOT, ATTRIBUTES_PATH)}, ${path.relative(ROOT, LOCK_PATH)}`);
 }
