@@ -9,7 +9,7 @@ on:
       tag:
         description: "Android release tag to build and publish"
         required: false
-        default: "android-v1.0.0"
+        default: "android-v1.1.0"
 
 permissions:
   contents: write
@@ -152,7 +152,7 @@ jobs:
           APK="anushasan-${TAG}-arm64.apk"
           SHA256="$(awk '{print $1}' SHA256SUMS.txt)"
           cat > notes.md <<EOF
-          Standalone Android release of **Bhagavad Gita — Daily English Reader**: free forever, ad-free, 100% offline, English-only UI, no login or analytics.
+          Standalone Android release of **Bhagavad Gita — Daily English Reader (${TAG})**: Celestial Sanctuary redesign, offline zero-API **GitAsk** Q&A, live Dark/Light theme switching, and full native edge-to-edge polish. Free forever, ad-free, 100% offline, English-only UI, no login or analytics.
 
           **Assets**
           - \`${APK}\` — Signed \`arm64-v8a\` APK (**${{ steps.apk.outputs.size_mb }} MB**, \`${{ steps.apk.outputs.size_bytes }}\` bytes)

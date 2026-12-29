@@ -1,12 +1,27 @@
 {
   "name": "Bhagavad Gita — Daily English Reader",
   "short_name": "Bhagavad Gita",
-  "description": "Free, ad-free, offline Bhagavad Gita reader in English with daily verses and reading plans.",
+  "description": "Free, ad-free, offline Bhagavad Gita reader in English with daily verses, reading plans, and zero-API GitAsk Q&A.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#030508",
+  "theme_color": "#030508",
+  "categories": ["books", "education", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Daily Verse",
+      "short_name": "Daily",
+      "url": "/daily",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "GitAsk",
+      "short_name": "GitAsk",
+      "url": "/gitask",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
   "icons": [
     {
       "src": "/icons/icon-192.png",

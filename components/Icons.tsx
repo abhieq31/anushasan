@@ -4,9 +4,10 @@ interface IconProps {
   color: string;
   size?: number;
   filled?: boolean;
+  cutoutColor?: string;
 }
 
-export function HomeIcon({ color, size = 22, filled = false }: IconProps) {
+export function HomeIcon({ color, size = 22, filled = false, cutoutColor }: IconProps) {
   const roofBoxW = Math.round(size * 0.9);
   const roofBoxH = Math.round(size * 0.46);
   const diamond = Math.round(size * 0.56);
@@ -53,12 +54,12 @@ export function HomeIcon({ color, size = 22, filled = false }: IconProps) {
           justifyContent: "flex-end",
         }}
       >
-        {filled ? (
+        {filled && cutoutColor ? (
           <View
             style={{
               width: 5,
               height: 5,
-              backgroundColor: "#26282B",
+              backgroundColor: cutoutColor,
               borderTopLeftRadius: 1,
               borderTopRightRadius: 1,
             }}
@@ -132,7 +133,7 @@ export function SearchIcon({ color, size = 22 }: IconProps) {
   );
 }
 
-export function BookmarkIcon({ color, size = 22, filled = false }: IconProps) {
+export function BookmarkIcon({ color, size = 22, filled = false, cutoutColor }: IconProps) {
   const w = Math.round(size * 0.58);
   const h = Math.round(size * 0.72);
   return (
@@ -176,7 +177,7 @@ export function BookmarkIcon({ color, size = 22, filled = false }: IconProps) {
               alignSelf: "center",
               width: w * 0.68,
               height: w * 0.68,
-              backgroundColor: "#000000",
+              backgroundColor: cutoutColor ?? "#030508",
               transform: [{ rotate: "45deg" }, { translateY: w * 0.45 }, { translateX: w * 0.45 }],
             }}
           />
@@ -385,6 +386,226 @@ export function CloseIcon({ color, size = 20 }: IconProps) {
           borderRadius: 1,
           backgroundColor: color,
           transform: [{ rotate: "-45deg" }],
+        }}
+      />
+    </View>
+  );
+}
+
+export function FocusIcon({
+  color,
+  size = 20,
+  active = false,
+}: IconProps & { active?: boolean }) {
+  const box = Math.round(size * 0.8);
+  const seg = 5;
+  const stroke = 1.8;
+  return (
+    <View style={[styles.center, { width: size, height: size }]}>
+      <View style={{ width: box, height: box, position: "relative", alignItems: "center", justifyContent: "center" }}>
+        <View
+          style={{
+            position: "absolute",
+            top: 0,
+            left: 0,
+            width: seg,
+            height: seg,
+            borderTopWidth: stroke,
+            borderLeftWidth: stroke,
+            borderColor: color,
+          }}
+        />
+        <View
+          style={{
+            position: "absolute",
+            top: 0,
+            right: 0,
+            width: seg,
+            height: seg,
+            borderTopWidth: stroke,
+            borderRightWidth: stroke,
+            borderColor: color,
+          }}
+        />
+        <View
+          style={{
+            position: "absolute",
+            bottom: 0,
+            left: 0,
+            width: seg,
+            height: seg,
+            borderBottomWidth: stroke,
+            borderLeftWidth: stroke,
+            borderColor: color,
+          }}
+        />
+        <View
+          style={{
+            position: "absolute",
+            bottom: 0,
+            right: 0,
+            width: seg,
+            height: seg,
+            borderBottomWidth: stroke,
+            borderRightWidth: stroke,
+            borderColor: color,
+          }}
+        />
+        {active ? (
+          <View
+            style={{
+              width: 5,
+              height: 5,
+              borderRadius: 2.5,
+              backgroundColor: color,
+            }}
+          />
+        ) : null}
+      </View>
+    </View>
+  );
+}
+
+export function ThemeIcon({
+  color,
+  size = 20,
+  isDark,
+  cutoutColor,
+}: IconProps & { isDark: boolean }) {
+  if (isDark) {
+    // Crisp 3-view Sun icon when currently dark (tap to switch to light)
+    const halo = Math.round(size * 0.64);
+    const core = Math.round(size * 0.46);
+    return (
+      <View style={[styles.center, { width: size, height: size }]}>
+        <View
+          style={{
+            position: "absolute",
+            width: halo,
+            height: halo,
+            borderWidth: 1.4,
+            borderColor: color,
+            transform: [{ rotate: "45deg" }],
+          }}
+        />
+        <View
+          style={{
+            width: core,
+            height: core,
+            borderRadius: core / 2,
+            borderWidth: 1.8,
+            borderColor: color,
+            backgroundColor: color,
+          }}
+        />
+      </View>
+    );
+  }
+  // Show crisp crescent moon when currently light (tap to switch to dark)
+  const moon = Math.round(size * 0.68);
+  return (
+    <View style={[styles.center, { width: size, height: size }]}>
+      <View
+        style={{
+          width: moon,
+          height: moon,
+          borderRadius: moon / 2,
+          backgroundColor: color,
+          overflow: "hidden",
+        }}
+      >
+        <View
+          style={{
+            position: "absolute",
+            width: moon,
+            height: moon,
+            borderRadius: moon / 2,
+            backgroundColor: cutoutColor ?? "#F6F4EE",
+            top: -Math.round(moon * 0.24),
+            right: -Math.round(moon * 0.34),
+          }}
+        />
+      </View>
+    </View>
+  );
+}
+
+export function SparkIcon({ color, size = 16 }: IconProps) {
+  const outer = Math.round(size * 0.62);
+  return (
+    <View style={[styles.center, { width: size, height: size }]}>
+      <View
+        style={{
+          width: outer,
+          height: outer,
+          borderWidth: 1.6,
+          borderColor: color,
+          transform: [{ rotate: "45deg" }],
+          alignItems: "center",
+          justifyContent: "center",
+        }}
+      >
+        <View style={{ width: 3, height: 3, borderRadius: 1.5, backgroundColor: color }} />
+      </View>
+    </View>
+  );
+}
+
+export function CheckIcon({ color, size = 14 }: IconProps) {
+  return (
+    <View style={[styles.center, { width: size, height: size }]}>
+      <View
+        style={{
+          width: Math.round(size * 0.64),
+          height: Math.round(size * 0.38),
+          borderLeftWidth: 2,
+          borderBottomWidth: 2,
+          borderColor: color,
+          marginTop: -2,
+          transform: [{ rotate: "-45deg" }],
+        }}
+      />
+    </View>
+  );
+}
+
+export function AskIcon({ color, size = 22, filled = false, cutoutColor }: IconProps) {
+  const bubbleW = Math.round(size * 0.84);
+  const bubbleH = Math.round(size * 0.68);
+  const dotColor = filled ? (cutoutColor ?? "#030508") : color;
+  return (
+    <View style={[styles.center, { width: size, height: size }]}>
+      <View
+        style={{
+          width: bubbleW,
+          height: bubbleH,
+          marginTop: -2,
+          borderWidth: 2,
+          borderColor: color,
+          backgroundColor: filled ? color : "transparent",
+          borderRadius: 6,
+          flexDirection: "row",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: 3,
+        }}
+      >
+        <View style={{ width: 2.5, height: 2.5, borderRadius: 1.5, backgroundColor: dotColor }} />
+        <View style={{ width: 4, height: 4, backgroundColor: dotColor, transform: [{ rotate: "45deg" }] }} />
+        <View style={{ width: 2.5, height: 2.5, borderRadius: 1.5, backgroundColor: dotColor }} />
+      </View>
+      <View
+        style={{
+          position: "absolute",
+          bottom: 3,
+          left: Math.round(size * 0.28),
+          width: 6,
+          height: 6,
+          backgroundColor: filled ? color : "transparent",
+          borderBottomWidth: filled ? 0 : 2,
+          borderRightWidth: filled ? 0 : 2,
+          borderColor: color,
+          transform: [{ rotate: "45deg" }],
         }}
       />
     </View>

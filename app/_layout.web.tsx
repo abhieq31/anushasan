@@ -17,7 +17,7 @@ export default function RootLayoutWeb() {
         void navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {
           // Registration can fail on non-HTTPS non-localhost origins or restricted contexts.
         });
-      }, 0);
+      }, 120);
     };
     if (document.readyState === "complete") {
       registerSw();

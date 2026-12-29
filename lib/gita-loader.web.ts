@@ -91,3 +91,23 @@ export async function loadWordForWordById(id: string): Promise<string | null> {
   const map = await loadWordForWordMap();
   return map[id] ?? null;
 }
+
+let concernsPromise: Promise<readonly import("./sandesh.ts").SandeshConcern[]> | null = null;
+
+export function loadConcerns(): Promise<readonly import("./sandesh.ts").SandeshConcern[]> {
+  if (concernsPromise !== null) {
+    return concernsPromise;
+  }
+  concernsPromise = fetch("/data/sandesh-concerns.json")
+    .then((res) => {
+      if (!res.ok) {
+        throw new Error(`Could not load local concerns data (HTTP ${res.status})`);
+      }
+      return res.json() as Promise<readonly import("./sandesh.ts").SandeshConcern[]>;
+    })
+    .catch((err: unknown) => {
+      concernsPromise = null;
+      throw err;
+    });
+  return concernsPromise;
+}

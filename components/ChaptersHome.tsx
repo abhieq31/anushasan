@@ -5,16 +5,22 @@ import { CHAPTERS, parseVerseId } from "../lib/gita-catalog";
 import { useAppState } from "../lib/state";
 import { FONT_FAMILIES, useTheme } from "../lib/theme";
 import { ChapterRing } from "./ChapterRing";
-import { BookmarkIcon, CloseIcon, SearchIcon } from "./Icons";
+import { BookmarkIcon, CloseIcon, SearchIcon, SparkIcon, ThemeIcon } from "./Icons";
 import { PageShell } from "./PageShell";
+import { SacredHalo } from "./SacredHalo";
 
 export function ChaptersHome() {
   const palette = useTheme();
   const isWeb = Platform.OS === "web";
-  const { state, recoveredFromCorruption, dismissCorruptionNotice, dismissHomeBanner } =
-    useAppState();
+  const {
+    state,
+    recoveredFromCorruption,
+    dismissCorruptionNotice,
+    dismissHomeBanner,
+    updateSettings,
+  } = useAppState();
 
-  const readByChapter = useMemo(() => {
+  const { readByChapter, completedChapters } = useMemo(() => {
     const counts = new Map<number, number>();
     for (const verseId of state.readVerses) {
       const parsed = parseVerseId(verseId);
@@ -22,10 +28,19 @@ export function ChaptersHome() {
         counts.set(parsed.chapter, (counts.get(parsed.chapter) ?? 0) + 1);
       }
     }
-    return counts;
+    let completed = 0;
+    for (const ch of CHAPTERS) {
+      if ((counts.get(ch.chapter) ?? 0) >= ch.verseCount) {
+        completed += 1;
+      }
+    }
+    return { readByChapter: counts, completedChapters: completed };
   }, [state.readVerses]);
 
+  const totalRead = Math.min(700, state.readVerses.length);
+  const overallPct = Math.min(100, (totalRead / 700) * 100);
   const lastReadParsed = state.lastReadVerseId ? parseVerseId(state.lastReadVerseId) : null;
+  const currentMode = state.settings.themePreference === "light" ? "light" : "dark";
 
   return (
     <PageShell activeTab="home">
@@ -50,16 +65,40 @@ export function ChaptersHome() {
         </View>
       ) : null}
 
-      {/* Top Header matching Reference Screenshot 1 (no ads, no Remove Ads) */}
+      {/* Editorial Header */}
       <View style={styles.headerRow}>
-        <Text
-          accessibilityRole="header"
-          style={[styles.heading, { color: palette.ink }]}
-          {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
-        >
-          Chapters
-        </Text>
+        <View style={styles.headerTitleCol}>
+          <Text style={[styles.eyebrow, { color: palette.gold }]}>
+            18 DISCOURSES · 700 VERSES
+          </Text>
+          <Text
+            accessibilityRole="header"
+            style={[styles.heading, { color: palette.ink }]}
+            {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
+          >
+            Chapters
+          </Text>
+        </View>
         <View style={styles.headerActions}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={
+              currentMode === "light" ? "Switch to dark theme" : "Switch to light theme"
+            }
+            onPress={() => {
+              void updateSettings({
+                themePreference: currentMode === "light" ? "dark" : "light",
+              });
+            }}
+            style={styles.iconBtn}
+          >
+            <ThemeIcon
+              color={palette.ink}
+              size={20}
+              isDark={currentMode === "dark"}
+              cutoutColor={palette.bg}
+            />
+          </Pressable>
           <Link
             href="/search"
             accessibilityRole="link"
@@ -67,7 +106,7 @@ export function ChaptersHome() {
             style={styles.iconLink}
           >
             <View style={styles.iconBtn}>
-              <SearchIcon color={palette.ink} size={22} />
+              <SearchIcon color={palette.ink} size={21} />
             </View>
           </Link>
           <Link
@@ -78,30 +117,83 @@ export function ChaptersHome() {
           >
             <View style={styles.iconBtn}>
               <BookmarkIcon
-                color={palette.ink}
+                color={state.bookmarks.length > 0 ? palette.gold : palette.ink}
                 size={21}
                 filled={state.bookmarks.length > 0}
+                cutoutColor={palette.bg}
               />
             </View>
           </Link>
         </View>
       </View>
 
+      {/* Journey Sanctuary Card */}
+      <View
+        style={[
+          styles.journeyCard,
+          { backgroundColor: palette.featuredBg, borderColor: palette.rule },
+        ]}
+      >
+        <SacredHalo size={156} style={styles.journeyHalo} />
+        <View style={styles.journeyStatsRow}>
+          <Text style={[styles.journeyStatMain, { color: palette.ink }]}>
+            {`${totalRead} of 700 verses read`}
+          </Text>
+          <Text style={[styles.journeyStatMeta, { color: palette.muted }]}>
+            {`${completedChapters}/18 chapters`}
+          </Text>
+        </View>
+        <View style={[styles.progressTrack, { backgroundColor: palette.pillBg }]}>
+          <View
+            style={[
+              styles.progressFill,
+              {
+                width: `${overallPct}%`,
+                backgroundColor: completedChapters === 18 ? palette.gold : palette.accent,
+              },
+            ]}
+          />
+        </View>
+        {lastReadParsed && state.lastReadVerseId ? (
+          <Link
+            href={`/verse/${state.lastReadVerseId}`}
+            accessibilityRole="link"
+            style={styles.resumeLink}
+          >
+            <Text style={[styles.resumeText, { color: palette.accent }]}>
+              {`Continue reading · Chapter ${lastReadParsed.chapter}, Verse ${lastReadParsed.verse} →`}
+            </Text>
+          </Link>
+        ) : (
+          <Link href="/verse/1.1" accessibilityRole="link" style={styles.resumeLink}>
+            <Text style={[styles.resumeText, { color: palette.accent }]}>
+              Begin at Chapter 1, Verse 1 →
+            </Text>
+          </Link>
+        )}
+      </View>
+
       {/* Dismissible Reading Plan Promo Card */}
       {!state.dismissedHomeBanner ? (
-        <View style={[styles.promoCard, { backgroundColor: palette.surface }]}>
-          <Link
-            href="/daily"
-            accessibilityRole="link"
-            style={styles.promoLink}
-          >
-            <View style={styles.promoTextWrap}>
-              <Text style={[styles.promoTitle, { color: palette.ink }]}>
-                New: The Gita in 21 days
-              </Text>
-              <Text style={[styles.promoSub, { color: palette.muted }]}>
-                3 verses a day · about 3 minutes
-              </Text>
+        <View
+          style={[
+            styles.promoCard,
+            { backgroundColor: palette.surface, borderColor: palette.rule },
+          ]}
+        >
+          <Link href="/daily" accessibilityRole="link" style={styles.promoLink}>
+            <View style={styles.promoInner}>
+              <View style={[styles.promoIconWrap, { backgroundColor: palette.pillBg }]}>
+                <SparkIcon color={palette.gold} size={16} />
+              </View>
+              <View style={styles.promoTextWrap}>
+                <Text style={[styles.promoTitle, { color: palette.ink }]}>
+                  New: The Gita in 21 days
+                </Text>
+                <Text style={[styles.promoSub, { color: palette.muted }]}>
+                  3 verses a day · about 3 minutes
+                </Text>
+              </View>
             </View>
           </Link>
           <Pressable
@@ -115,32 +207,18 @@ export function ChaptersHome() {
         </View>
       ) : null}
 
-      {/* Subtle Resume Pill if a verse was previously opened */}
-      {lastReadParsed && state.lastReadVerseId ? (
-        <Link
-          href={`/verse/${state.lastReadVerseId}`}
-          accessibilityRole="link"
-          style={[
-            styles.resumePill,
-            { backgroundColor: palette.featuredBg, borderColor: palette.rule },
-          ]}
-        >
-          <Text style={[styles.resumeText, { color: palette.accent }]}>
-            {`Continue reading · Chapter ${lastReadParsed.chapter}, Verse ${lastReadParsed.verse} →`}
-          </Text>
-        </Link>
-      ) : null}
-
       {/* 18 Rounded Chapter Cards */}
       <View style={styles.list}>
         {CHAPTERS.map((ch) => {
           const readCount = readByChapter.get(ch.chapter) ?? 0;
+          const isCompleted = ch.verseCount > 0 && readCount >= ch.verseCount;
           const progress = ch.verseCount > 0 ? readCount / ch.verseCount : 0;
           const countLabel = readCount > 0 ? `${readCount}/${ch.verseCount}` : `${ch.verseCount}`;
-          const subtitle =
-            readCount > 0
+          const subtitle = isCompleted
+            ? `Completed · ${ch.verseCount} verses`
+            : readCount > 0
               ? `${readCount} of ${ch.verseCount} verses read`
-              : `Chapter ${ch.chapter} · ${ch.verseCount} verses`;
+              : `${ch.verseCount} verses`;
 
           return (
             <Link
@@ -150,15 +228,33 @@ export function ChaptersHome() {
               accessibilityLabel={
                 isWeb ? undefined : `Chapter ${ch.chapter}: ${ch.titleEn}, ${countLabel} verses`
               }
-              style={[styles.card, { backgroundColor: palette.surface }]}
+              style={[
+                styles.card,
+                {
+                  backgroundColor: palette.surface,
+                  borderColor: isCompleted ? palette.gold : palette.rule,
+                },
+              ]}
             >
               <View style={styles.cardInner}>
-                <ChapterRing chapter={ch.chapter} progress={progress} size={46} />
+                <ChapterRing
+                  chapter={ch.chapter}
+                  progress={progress}
+                  size={46}
+                  completed={isCompleted}
+                />
                 <View style={styles.cardText}>
                   <Text style={[styles.cardTitle, { color: palette.ink }]}>{ch.titleEn}</Text>
                   <Text style={[styles.cardSubtitle, { color: palette.muted }]}>{subtitle}</Text>
                 </View>
-                <Text style={[styles.cardCount, { color: palette.muted }]}>{countLabel}</Text>
+                <Text
+                  style={[
+                    styles.cardCount,
+                    { color: isCompleted ? palette.gold : palette.muted },
+                  ]}
+                >
+                  {countLabel}
+                </Text>
               </View>
             </Link>
           );
@@ -188,21 +284,31 @@ const styles = StyleSheet.create({
   },
   headerRow: {
     flexDirection: "row",
-    alignItems: "center",
+    alignItems: "flex-end",
     justifyContent: "space-between",
-    paddingTop: 4,
-    paddingBottom: 14,
+    paddingTop: 6,
+    paddingBottom: 16,
+    gap: 8,
+  },
+  headerTitleCol: {
+    gap: 4,
+    flex: 1,
+  },
+  eyebrow: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 11,
+    letterSpacing: 0.9,
   },
   heading: {
-    fontFamily: FONT_FAMILIES.ui,
-    fontSize: 30,
-    fontWeight: "600",
+    fontFamily: FONT_FAMILIES.serif,
+    fontSize: 34,
+    lineHeight: 38,
     letterSpacing: -0.4,
   },
   headerActions: {
     flexDirection: "row",
     alignItems: "center",
-    gap: 4,
+    gap: 2,
   },
   iconLink: {
     minWidth: 44,
@@ -216,11 +322,64 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
+  journeyCard: {
+    borderWidth: 1,
+    borderRadius: 20,
+    paddingHorizontal: 18,
+    paddingTop: 16,
+    paddingBottom: 10,
+    marginBottom: 12,
+    overflow: "hidden",
+    position: "relative",
+    gap: 10,
+  },
+  journeyHalo: {
+    position: "absolute",
+    right: -38,
+    top: -42,
+  },
+  journeyStatsRow: {
+    flexDirection: "row",
+    alignItems: "baseline",
+    justifyContent: "space-between",
+    gap: 8,
+  },
+  journeyStatMain: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 13,
+    fontWeight: "600",
+  },
+  journeyStatMeta: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
+  },
+  progressTrack: {
+    height: 5,
+    borderRadius: 999,
+    overflow: "hidden",
+    width: "100%",
+  },
+  progressFill: {
+    height: "100%",
+    borderRadius: 999,
+  },
+  resumeLink: {
+    minHeight: 44,
+    paddingVertical: 10,
+    justifyContent: "center",
+    alignSelf: "flex-start",
+  },
+  resumeText: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 14,
+    fontWeight: "600",
+  },
   promoCard: {
+    borderWidth: 1,
     borderRadius: 16,
-    paddingLeft: 18,
-    paddingRight: 6,
-    paddingVertical: 14,
+    paddingLeft: 14,
+    paddingRight: 4,
+    paddingVertical: 10,
     marginBottom: 14,
     flexDirection: "row",
     alignItems: "center",
@@ -232,36 +391,36 @@ const styles = StyleSheet.create({
     minHeight: 44,
     justifyContent: "center",
   },
+  promoInner: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+  },
+  promoIconWrap: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    alignItems: "center",
+    justifyContent: "center",
+  },
   promoTextWrap: {
-    gap: 3,
+    flex: 1,
+    gap: 2,
   },
   promoTitle: {
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 16,
+    fontSize: 15,
     fontWeight: "600",
   },
   promoSub: {
     fontFamily: FONT_FAMILIES.ui,
     fontSize: 13,
   },
-  resumePill: {
-    borderRadius: 12,
-    borderWidth: 1,
-    paddingHorizontal: 14,
-    paddingVertical: 11,
-    marginBottom: 12,
-    minHeight: 44,
-    justifyContent: "center",
-  },
-  resumeText: {
-    fontFamily: FONT_FAMILIES.ui,
-    fontSize: 14,
-    fontWeight: "500",
-  },
   list: {
     gap: 10,
   },
   card: {
+    borderWidth: 1,
     borderRadius: 16,
     paddingHorizontal: 14,
     paddingVertical: 14,
@@ -280,7 +439,7 @@ const styles = StyleSheet.create({
   },
   cardTitle: {
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 17,
+    fontSize: 16,
     lineHeight: 22,
     fontWeight: "500",
   },

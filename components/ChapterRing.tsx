@@ -5,11 +5,14 @@ interface ChapterRingProps {
   chapter: number;
   progress: number;
   size?: number;
+  completed?: boolean;
 }
 
-export function ChapterRing({ chapter, progress, size = 44 }: ChapterRingProps) {
+export function ChapterRing({ chapter, progress, size = 44, completed }: ChapterRingProps) {
   const palette = useTheme();
   const clamped = Math.max(0, Math.min(1, progress));
+  const isCompleted = completed ?? clamped >= 1;
+  const ringColor = isCompleted ? palette.gold : palette.accent;
   const stroke = 3;
   const half = size / 2;
   const rightDegrees = Math.min(clamped, 0.5) * 360 - 135;
@@ -41,8 +44,8 @@ export function ChapterRing({ chapter, progress, size = 44 }: ChapterRingProps) 
                 left: -half,
                 borderRadius: half,
                 borderWidth: stroke,
-                borderTopColor: palette.accent,
-                borderRightColor: palette.accent,
+                borderTopColor: ringColor,
+                borderRightColor: ringColor,
                 borderBottomColor: "transparent",
                 borderLeftColor: "transparent",
                 transform: [{ rotate: `${rightDegrees}deg` }],
@@ -62,8 +65,8 @@ export function ChapterRing({ chapter, progress, size = 44 }: ChapterRingProps) 
                 height: size,
                 borderRadius: half,
                 borderWidth: stroke,
-                borderBottomColor: palette.accent,
-                borderLeftColor: palette.accent,
+                borderBottomColor: ringColor,
+                borderLeftColor: ringColor,
                 borderTopColor: "transparent",
                 borderRightColor: "transparent",
                 transform: [{ rotate: `${leftDegrees}deg` }],
@@ -73,7 +76,7 @@ export function ChapterRing({ chapter, progress, size = 44 }: ChapterRingProps) 
         </View>
       ) : null}
 
-      <Text style={[styles.label, { color: palette.accent }]}>{String(chapter)}</Text>
+      <Text style={[styles.label, { color: ringColor }]}>{String(chapter)}</Text>
     </View>
   );
 }

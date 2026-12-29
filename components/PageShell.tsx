@@ -3,11 +3,11 @@ import type { ReactNode } from "react";
 import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { FONT_FAMILIES, useTheme } from "../lib/theme";
-import { CalendarIcon, HomeIcon } from "./Icons";
+import { AskIcon, CalendarIcon, HomeIcon } from "./Icons";
 
 interface PageShellProps {
   children: ReactNode;
-  activeTab?: "home" | "daily";
+  activeTab?: "home" | "daily" | "gitask";
   hideBottomBar?: boolean;
 }
 
@@ -22,6 +22,9 @@ export function PageShell({ children, activeTab = "home", hideBottomBar = false 
     <View style={[styles.root, { backgroundColor: palette.bg, paddingTop: topInset }]}>
       <ScrollView
         style={[styles.scroll, { backgroundColor: palette.bg }]}
+        keyboardShouldPersistTaps="handled"
+        keyboardDismissMode="on-drag"
+        {...(Platform.OS === "ios" ? { automaticallyAdjustKeyboardInsets: true } : {})}
         contentContainerStyle={[
           styles.contentContainer,
           { paddingBottom: (hideBottomBar ? 112 : 96) + bottomInset },
@@ -68,12 +71,14 @@ export function PageShell({ children, activeTab = "home", hideBottomBar = false 
                     {
                       backgroundColor:
                         activeTab === "home" ? palette.surfaceElevated : "transparent",
+                      borderColor: activeTab === "home" ? palette.rule : "transparent",
                     },
                   ]}
                 >
                   <HomeIcon
                     color={activeTab === "home" ? palette.ink : palette.muted}
                     filled={activeTab === "home"}
+                    cutoutColor={palette.surfaceElevated}
                   />
                 </View>
                 <Text
@@ -106,6 +111,7 @@ export function PageShell({ children, activeTab = "home", hideBottomBar = false 
                     {
                       backgroundColor:
                         activeTab === "daily" ? palette.surfaceElevated : "transparent",
+                      borderColor: activeTab === "daily" ? palette.rule : "transparent",
                     },
                   ]}
                 >
@@ -124,6 +130,46 @@ export function PageShell({ children, activeTab = "home", hideBottomBar = false 
                   ]}
                 >
                   Daily
+                </Text>
+              </View>
+            </Link>
+
+            <Link
+              href="/gitask"
+              accessibilityRole="link"
+              accessibilityLabel="GitAsk"
+              {...(isWeb && activeTab === "gitask"
+                ? ({ "aria-current": "page" } as Record<string, string>)
+                : {})}
+              style={styles.tabLink}
+            >
+              <View style={styles.tabItem}>
+                <View
+                  style={[
+                    styles.tabPill,
+                    {
+                      backgroundColor:
+                        activeTab === "gitask" ? palette.surfaceElevated : "transparent",
+                      borderColor: activeTab === "gitask" ? palette.rule : "transparent",
+                    },
+                  ]}
+                >
+                  <AskIcon
+                    color={activeTab === "gitask" ? palette.ink : palette.muted}
+                    filled={activeTab === "gitask"}
+                    cutoutColor={palette.surfaceElevated}
+                  />
+                </View>
+                <Text
+                  style={[
+                    styles.tabLabel,
+                    {
+                      color: activeTab === "gitask" ? palette.ink : palette.muted,
+                      fontWeight: activeTab === "gitask" ? "600" : "400",
+                    },
+                  ]}
+                >
+                  GitAsk
                 </Text>
               </View>
             </Link>
@@ -176,7 +222,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   tabLink: {
-    minWidth: 96,
+    flex: 1,
+    minWidth: 84,
     minHeight: 52,
     alignItems: "center",
     justifyContent: "center",
@@ -190,6 +237,7 @@ const styles = StyleSheet.create({
     width: 60,
     height: 32,
     borderRadius: 16,
+    borderWidth: 1,
     alignItems: "center",
     justifyContent: "center",
   },

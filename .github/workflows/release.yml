@@ -9,7 +9,7 @@ on:
       tag:
         description: "Release tag to build and publish"
         required: false
-        default: "v1.0.0"
+        default: "v1.1.0"
 
 permissions:
   contents: write
@@ -197,6 +197,16 @@ jobs:
       - name: Expo prebuild iOS
         run: CI=1 npx expo prebuild --platform ios --clean
 
+      - name: Select newest Xcode available
+        run: |
+          XCODE_APP="$(ls -d /Applications/Xcode_26*.app /Applications/Xcode-26*.app /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1 || true)"
+          if [ -n "$XCODE_APP" ]; then
+            echo "Selecting $XCODE_APP"
+            sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          fi
+          xcodebuild -version
+          swift --version
+
       - name: Install CocoaPods
         working-directory: ios
         run: pod install
@@ -283,7 +293,7 @@ jobs:
           APK_BYTES="$(stat -c%s "$APK")"
           APK_MB="$(awk -v b="$APK_BYTES" 'BEGIN{printf "%.2f", b/1048576}')"
           {
-            echo "Ad-free, offline English Bhagavad Gita reader with Chapters, Daily Verse of the Day, and 3 reading plans."
+            echo "Bhagavad Gita — Daily English Reader (${TAG}): Celestial Sanctuary redesign, offline zero-API **GitAsk** Q&A, live Dark/Light theme switching, Daily Verse of the Day, and 3 reading plans across Android, iOS, and Web."
             echo ""
             echo "**Included assets:**"
             echo "- \`${APK}\` — Signed Android \`arm64-v8a\` APK (${APK_MB} MB, \`${APK_BYTES}\` bytes, sideloadable directly)"
@@ -294,7 +304,7 @@ jobs:
             echo "- \`SHA256SUMS.txt\` — SHA-256 verification checksums"
             if [ ! -f "$IPA" ]; then
               echo ""
-              echo "**iOS build note:** GitHub's hosted macOS runner (\`macos-15\`) was unavailable during this workflow run, so the unsigned IPA was not attached. Build iOS anytime with:"
+              echo "**iOS build note:** GitHub's hosted macOS runner lacked Xcode 26 / Swift 6.2 (or was unavailable) during this workflow run, so the unsigned IPA was not attached. Build iOS anytime with:"
               echo "\`\`\`bash"
               echo "npx eas build --platform ios --profile preview"
               echo "# or locally on macOS with Xcode:"
@@ -302,7 +312,7 @@ jobs:
               echo "\`\`\`"
             fi
             echo ""
-            echo "*Sources: Annie Besant 4th ed. (1922, public domain) and Bhagavan Das word meanings (1905, public domain).*"
+            echo "*Sources: Annie Besant 4th ed. (1922, public domain) and Bhagavan Das word meanings (1905, public domain). Zero AI-generated scripture or commentary.*"
           } > ../notes.md
           TITLE="Bhagavad Gita ${TAG} — English Reader (Android, iOS & Web)"
           if gh release view "$TAG" >/dev/null 2>&1; then

@@ -1,10 +1,12 @@
 import { Link, useLocalSearchParams } from "expo-router";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ComponentRef } from "react";
 import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
-import { BackArrowIcon, GridIcon } from "../../components/Icons";
+import { BackArrowIcon, CheckIcon, GridIcon, HeartIcon } from "../../components/Icons";
 import { PageShell } from "../../components/PageShell";
+import { SacredHalo } from "../../components/SacredHalo";
 import { CHAPTERS, CHAPTERS_BY_NUMBER } from "../../lib/gita-catalog";
 import { loadChapterVerses } from "../../lib/gita-loader";
+import { useAppState } from "../../lib/state";
 import { FONT_FAMILIES, useTheme } from "../../lib/theme";
 import type { GitaVerse, VerseSpeaker } from "../../lib/types";
 
@@ -46,9 +48,23 @@ export default function ChapterDetailScreen() {
   const params = useLocalSearchParams<{ chapter?: string }>();
   const chapterNum = Number.parseInt(params.chapter ?? "", 10);
   const info = Number.isInteger(chapterNum) ? CHAPTERS_BY_NUMBER.get(chapterNum) : undefined;
+  const { state } = useAppState();
 
   const [loaded, setLoaded] = useState<LoadedChapterState | null>(null);
   const [wholeChapterMode, setWholeChapterMode] = useState(false);
+  const stripRef = useRef<ComponentRef<typeof ScrollView> | null>(null);
+
+  const scrollToActiveChapter = useCallback((): void => {
+    if (!info) return;
+    stripRef.current?.scrollTo({
+      x: Math.max(0, (info.chapter - 1) * 96 - 80),
+      animated: false,
+    });
+  }, [info]);
+
+  useEffect(() => {
+    scrollToActiveChapter();
+  }, [scrollToActiveChapter]);
 
   useEffect(() => {
     if (!info) {
@@ -84,11 +100,33 @@ export default function ChapterDetailScreen() {
     return groupVersesBySpeaker(verses);
   }, [verses]);
 
+  const readSet = useMemo(() => new Set<string>(state.readVerses), [state.readVerses]);
+  const bookmarkSet = useMemo(() => new Set<string>(state.bookmarks), [state.bookmarks]);
+
+  const { readInChapter, nextUnreadNum } = useMemo(() => {
+    if (!info) return { readInChapter: 0, nextUnreadNum: 1 };
+    let count = 0;
+    let firstUnread = 0;
+    for (let v = 1; v <= info.verseCount; v++) {
+      if (readSet.has(`${info.chapter}.${v}`)) {
+        count += 1;
+      } else if (firstUnread === 0) {
+        firstUnread = v;
+      }
+    }
+    return { readInChapter: count, nextUnreadNum: firstUnread || 1 };
+  }, [info, readSet]);
+
   if (!info) {
     return (
       <PageShell activeTab="home">
         <View style={styles.topBar}>
-          <Link href="/" accessibilityRole="link" accessibilityLabel="Back to Chapters" style={styles.iconBtn}>
+          <Link
+            href="/"
+            accessibilityRole="link"
+            accessibilityLabel="Back to Chapters"
+            style={styles.iconBtn}
+          >
             <View style={styles.iconCenter}>
               <BackArrowIcon color={palette.ink} />
             </View>
@@ -109,9 +147,12 @@ export default function ChapterDetailScreen() {
     );
   }
 
+  const chapterPct = info.verseCount > 0 ? Math.min(100, (readInChapter / info.verseCount) * 100) : 0;
+  const isCompleted = info.verseCount > 0 && readInChapter >= info.verseCount;
+
   return (
     <PageShell activeTab="home">
-      {/* Top Bar matching Reference Screenshot 3 (no ads, no Remove Ads) */}
+      {/* Top Bar */}
       <View style={styles.topBar}>
         <Link
           href="/"
@@ -147,9 +188,14 @@ export default function ChapterDetailScreen() {
 
       {/* Horizontal Chapter Strip */}
       <ScrollView
+        ref={stripRef}
         horizontal
         showsHorizontalScrollIndicator={false}
-        style={[styles.stripScroll, { flexGrow: 0, flexShrink: 0, height: 46, borderBottomColor: palette.rule }]}
+        onLayout={scrollToActiveChapter}
+        style={[
+          styles.stripScroll,
+          { flexGrow: 0, flexShrink: 0, height: 46, borderBottomColor: palette.rule },
+        ]}
         contentContainerStyle={styles.stripContent}
       >
         {CHAPTERS.map((ch) => {
@@ -164,7 +210,7 @@ export default function ChapterDetailScreen() {
               style={[
                 styles.stripTab,
                 {
-                  borderBottomColor: active ? palette.ink : "transparent",
+                  borderBottomColor: active ? palette.accent : "transparent",
                 },
               ]}
             >
@@ -184,6 +230,52 @@ export default function ChapterDetailScreen() {
         })}
       </ScrollView>
 
+      {/* Chapter Hero Card */}
+      <View
+        style={[
+          styles.heroCard,
+          {
+            backgroundColor: palette.featuredBg,
+            borderColor: isCompleted ? palette.gold : palette.rule,
+          },
+        ]}
+      >
+        <SacredHalo size={160} style={styles.heroHalo} />
+        <Text style={[styles.heroEyebrow, { color: isCompleted ? palette.gold : palette.accent }]}>
+          {`CHAPTER ${info.chapter} OF 18`}
+        </Text>
+        <Text style={[styles.heroTitle, { color: palette.ink }]}>{info.titleEn}</Text>
+        <View style={[styles.progressTrack, { backgroundColor: palette.pillBg }]}>
+          <View
+            style={[
+              styles.progressFill,
+              {
+                width: `${chapterPct}%`,
+                backgroundColor: isCompleted ? palette.gold : palette.accent,
+              },
+            ]}
+          />
+        </View>
+        <View style={styles.heroFooter}>
+          <Text style={[styles.heroMeta, { color: palette.muted }]}>
+            {`${readInChapter} of ${info.verseCount} verses read`}
+          </Text>
+          <Link
+            href={`/verse/${info.chapter}.${nextUnreadNum}`}
+            accessibilityRole="link"
+            style={styles.heroCtaLink}
+          >
+            <Text style={[styles.heroCtaText, { color: palette.accent }]}>
+              {readInChapter > 0 && !isCompleted
+                ? `Continue Verse ${nextUnreadNum} →`
+                : isCompleted
+                  ? "Read again from Verse 1 →"
+                  : "Start at Verse 1 →"}
+            </Text>
+          </Link>
+        </View>
+      </View>
+
       {/* Whole Chapter Reading Toggle Pill */}
       <Pressable
         accessibilityRole="button"
@@ -193,7 +285,7 @@ export default function ChapterDetailScreen() {
           styles.modePill,
           {
             backgroundColor: wholeChapterMode ? palette.pillBg : palette.surface,
-            borderColor: wholeChapterMode ? palette.accent : "transparent",
+            borderColor: wholeChapterMode ? palette.accent : palette.rule,
           },
         ]}
       >
@@ -203,20 +295,27 @@ export default function ChapterDetailScreen() {
             { color: wholeChapterMode ? palette.accent : palette.ink },
           ]}
         >
-          {wholeChapterMode ? "Showing whole chapter · Switch to verse list" : "Whole chapter, English reading"}
+          {wholeChapterMode
+            ? "Showing whole chapter · Switch to verse list"
+            : "Whole chapter, English reading"}
         </Text>
       </Pressable>
 
       {errorMsg ? (
-        <View style={[styles.statusCard, { backgroundColor: palette.surface }]}>
+        <View style={[styles.statusCard, { backgroundColor: palette.surface, borderColor: palette.rule }]}>
           <Text style={[styles.body, { color: palette.ink }]}>{errorMsg}</Text>
         </View>
       ) : verses === null ? (
-        <View style={[styles.statusCard, { backgroundColor: palette.surface }]}>
+        <View style={[styles.statusCard, { backgroundColor: palette.surface, borderColor: palette.rule }]}>
           <Text style={[styles.metaMono, { color: palette.muted }]}>Loading verses…</Text>
         </View>
       ) : wholeChapterMode ? (
-        <View style={[styles.readingCard, { backgroundColor: palette.surface }]}>
+        <View
+          style={[
+            styles.readingCard,
+            { backgroundColor: palette.surface, borderColor: palette.rule },
+          ]}
+        >
           {speakerGroups.map((group) => (
             <View key={`${group.speaker}-${group.startVerse}`} style={styles.readingGroup}>
               <Text style={[styles.speakerTitle, { color: palette.accent }]}>
@@ -230,7 +329,9 @@ export default function ChapterDetailScreen() {
                   style={styles.readingRow}
                 >
                   <Text style={[styles.readingParagraph, { color: palette.ink }]}>
-                    <Text style={[styles.inlineNum, { color: palette.accent }]}>{`${v.verse}  `}</Text>
+                    <Text style={[styles.inlineNum, { color: palette.accent }]}>
+                      {`${v.verse}  `}
+                    </Text>
                     {v.translation_en}
                   </Text>
                 </Link>
@@ -255,10 +356,18 @@ export default function ChapterDetailScreen() {
                   <Text style={[styles.rangeLabel, { color: palette.muted }]}>{rangeLabel}</Text>
                 </View>
 
-                <View style={[styles.groupCard, { backgroundColor: palette.surface }]}>
+                <View
+                  style={[
+                    styles.groupCard,
+                    { backgroundColor: palette.surface, borderColor: palette.rule },
+                  ]}
+                >
                   {group.verses.map((v, idx) => {
                     const preview = v.translation_en.replace(/\n/g, " ");
                     const isLast = idx === group.verses.length - 1;
+                    const isRead = readSet.has(v.id);
+                    const isSaved = bookmarkSet.has(v.id);
+
                     return (
                       <Link
                         key={v.id}
@@ -267,7 +376,9 @@ export default function ChapterDetailScreen() {
                         accessibilityLabel={isWeb ? undefined : `Verse ${v.verse}: ${preview}`}
                         style={[
                           styles.verseRow,
-                          !isLast ? { borderBottomWidth: 1, borderBottomColor: palette.rule } : undefined,
+                          !isLast
+                            ? { borderBottomWidth: 1, borderBottomColor: palette.rule }
+                            : undefined,
                         ]}
                       >
                         <View style={styles.verseRowInner}>
@@ -280,6 +391,20 @@ export default function ChapterDetailScreen() {
                           >
                             {preview}
                           </Text>
+                          {isRead || isSaved ? (
+                            <View
+                              importantForAccessibility="no-hide-descendants"
+                              {...(isWeb ? ({ "aria-hidden": true } as Record<string, boolean>) : {})}
+                              style={styles.statusMarkers}
+                            >
+                              {isSaved ? (
+                                <HeartIcon color={palette.gold} filled size={13} />
+                              ) : null}
+                              {isRead ? (
+                                <CheckIcon color={palette.accent} size={13} />
+                              ) : null}
+                            </View>
+                          ) : null}
                         </View>
                       </Link>
                     );
@@ -321,7 +446,7 @@ const styles = StyleSheet.create({
   topTitle: {
     flex: 1,
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 19,
+    fontSize: 18,
     fontWeight: "600",
   },
   stripScroll: {
@@ -346,6 +471,62 @@ const styles = StyleSheet.create({
     fontFamily: FONT_FAMILIES.ui,
     fontSize: 14,
   },
+  heroCard: {
+    borderWidth: 1,
+    borderRadius: 20,
+    paddingHorizontal: 18,
+    paddingTop: 18,
+    paddingBottom: 12,
+    marginBottom: 14,
+    gap: 10,
+    overflow: "hidden",
+    position: "relative",
+  },
+  heroHalo: {
+    position: "absolute",
+    right: -40,
+    top: -40,
+  },
+  heroEyebrow: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 11,
+    letterSpacing: 0.9,
+  },
+  heroTitle: {
+    fontFamily: FONT_FAMILIES.serif,
+    fontSize: 24,
+    lineHeight: 30,
+  },
+  progressTrack: {
+    height: 5,
+    borderRadius: 999,
+    overflow: "hidden",
+    width: "100%",
+  },
+  progressFill: {
+    height: "100%",
+    borderRadius: 999,
+  },
+  heroFooter: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    flexWrap: "wrap",
+    gap: 8,
+  },
+  heroMeta: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
+  },
+  heroCtaLink: {
+    minHeight: 40,
+    justifyContent: "center",
+  },
+  heroCtaText: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 14,
+    fontWeight: "600",
+  },
   modePill: {
     borderRadius: 999,
     borderWidth: 1,
@@ -358,11 +539,12 @@ const styles = StyleSheet.create({
   },
   modePillText: {
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 15,
+    fontSize: 14,
     fontWeight: "600",
     textAlign: "center",
   },
   statusCard: {
+    borderWidth: 1,
     borderRadius: 16,
     padding: 20,
   },
@@ -393,10 +575,11 @@ const styles = StyleSheet.create({
     fontWeight: "600",
   },
   rangeLabel: {
-    fontFamily: FONT_FAMILIES.ui,
-    fontSize: 13,
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
   },
   groupCard: {
+    borderWidth: 1,
     borderRadius: 16,
     overflow: "hidden",
   },
@@ -422,10 +605,17 @@ const styles = StyleSheet.create({
   versePreview: {
     flex: 1,
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 16,
-    lineHeight: 23,
+    fontSize: 15,
+    lineHeight: 22,
+  },
+  statusMarkers: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+    paddingTop: 4,
   },
   readingCard: {
+    borderWidth: 1,
     borderRadius: 18,
     padding: 20,
     gap: 22,

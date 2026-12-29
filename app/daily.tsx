@@ -1,7 +1,9 @@
 import { Link, useRouter } from "expo-router";
 import { useMemo, useSyncExternalStore } from "react";
 import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
+import { HeartIcon } from "../components/Icons";
 import { PageShell } from "../components/PageShell";
+import { SacredHalo } from "../components/SacredHalo";
 import { getDailyAssignmentForDateKey, getLocalDateParts } from "../lib/daily";
 import { getPlanProgress, READING_PLANS } from "../lib/reading-plans";
 import { getServerExportDateKey } from "../lib/ssr-date";
@@ -37,14 +39,18 @@ export default function DailyScreen() {
   const isWeb = Platform.OS === "web";
   const router = useRouter();
   const dateKey = useDailyDateKey();
-  const { state, startPlan } = useAppState();
+  const { state, startPlan, toggleBookmark } = useAppState();
 
   const assignment = getDailyAssignmentForDateKey(dateKey, ATTRIBUTES, TODAY_POOL_BY_ID);
   const readSet = useMemo(() => new Set<string>(state.readVerses), [state.readVerses]);
+  const isTodaySaved = state.bookmarks.includes(assignment.verse.id);
 
   return (
     <PageShell activeTab="daily">
       <View style={styles.headerRow}>
+        <Text style={[styles.headerEyebrow, { color: palette.gold }]}>
+          {`DAILY SANCTUARY · ${dateKey}`}
+        </Text>
         <Text
           accessibilityRole="header"
           style={[styles.heading, { color: palette.ink }]}
@@ -55,10 +61,37 @@ export default function DailyScreen() {
       </View>
 
       {/* Featured Verse of the Day Card (Zero-fetch from inline today-pool.json) */}
-      <View style={[styles.featuredCard, { backgroundColor: palette.featuredBg }]}>
-        <Text style={[styles.eyebrow, { color: palette.accent }]}>
-          {`Verse of the Day · ${assignment.verse.id}`}
-        </Text>
+      <View
+        style={[
+          styles.featuredCard,
+          { backgroundColor: palette.featuredBg, borderColor: palette.rule },
+        ]}
+      >
+        <SacredHalo size={216} style={styles.featuredHalo} />
+        <View style={styles.featuredTopRow}>
+          <View style={styles.eyebrowGroup}>
+            <Text style={[styles.eyebrow, { color: palette.accent }]}>
+              {`Verse of the Day · ${assignment.verse.id}`}
+            </Text>
+            <Text style={[styles.attrBadge, { color: palette.gold }]}>
+              {assignment.attribute.title}
+            </Text>
+          </View>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Bookmark verse of the day"
+            accessibilityState={isWeb ? undefined : { checked: isTodaySaved }}
+            {...(isWeb ? ({ "aria-pressed": isTodaySaved } as Record<string, boolean>) : {})}
+            onPress={() => toggleBookmark(assignment.verse.id)}
+            style={[styles.bookmarkBtn, { backgroundColor: palette.pillBg }]}
+          >
+            <HeartIcon
+              color={isTodaySaved ? palette.gold : palette.accent}
+              filled={isTodaySaved}
+              size={18}
+            />
+          </Pressable>
+        </View>
 
         <Text selectable style={[styles.verseText, { color: palette.ink }]}>
           {assignment.verse.translation_en}
@@ -93,11 +126,22 @@ export default function DailyScreen() {
         {READING_PLANS.map((plan) => {
           const isActive = state.activePlanIds.includes(plan.id);
           const progress = getPlanProgress(plan, readSet);
+          const pct =
+            progress.totalCount > 0
+              ? Math.min(100, (progress.completedCount / progress.totalCount) * 100)
+              : 0;
+          const showBar = isActive || progress.completedCount > 0;
 
           return (
             <View
               key={plan.id}
-              style={[styles.planCard, { backgroundColor: palette.surface }]}
+              style={[
+                styles.planCard,
+                {
+                  backgroundColor: palette.surface,
+                  borderColor: isActive ? palette.accent : palette.rule,
+                },
+              ]}
             >
               <View style={styles.planTopRow}>
                 <View style={styles.planTextCol}>
@@ -125,6 +169,23 @@ export default function DailyScreen() {
                   </Text>
                 </Pressable>
               </View>
+
+              {showBar ? (
+                <View style={[styles.planTrack, { backgroundColor: palette.pillBg }]}>
+                  <View
+                    style={[
+                      styles.planFill,
+                      {
+                        width: `${pct}%`,
+                        backgroundColor:
+                          progress.completedCount >= progress.totalCount
+                            ? palette.gold
+                            : palette.accent,
+                      },
+                    ]}
+                  />
+                </View>
+              ) : null}
 
               {isActive ? (
                 <View style={styles.todayRow}>
@@ -167,37 +228,74 @@ export default function DailyScreen() {
 
 const styles = StyleSheet.create({
   headerRow: {
-    paddingTop: 4,
-    paddingBottom: 14,
+    paddingTop: 6,
+    paddingBottom: 16,
+    gap: 4,
+  },
+  headerEyebrow: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 11,
+    letterSpacing: 0.9,
   },
   heading: {
-    fontFamily: FONT_FAMILIES.ui,
-    fontSize: 30,
-    fontWeight: "600",
+    fontFamily: FONT_FAMILIES.serif,
+    fontSize: 34,
+    lineHeight: 38,
     letterSpacing: -0.4,
   },
   featuredCard: {
-    borderRadius: 20,
-    padding: 20,
+    borderWidth: 1,
+    borderRadius: 22,
+    padding: 22,
     gap: 14,
     marginBottom: 24,
+    overflow: "hidden",
+    position: "relative",
+  },
+  featuredHalo: {
+    position: "absolute",
+    right: -56,
+    top: -58,
+  },
+  featuredTopRow: {
+    flexDirection: "row",
+    alignItems: "flex-start",
+    justifyContent: "space-between",
+    gap: 12,
+  },
+  eyebrowGroup: {
+    flex: 1,
+    gap: 4,
   },
   eyebrow: {
-    fontFamily: FONT_FAMILIES.ui,
-    fontSize: 15,
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 13,
     fontWeight: "600",
+  },
+  attrBadge: {
+    fontFamily: FONT_FAMILIES.ui,
+    fontSize: 12,
+    fontWeight: "600",
+    letterSpacing: 0.3,
+  },
+  bookmarkBtn: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    alignItems: "center",
+    justifyContent: "center",
   },
   verseText: {
     fontFamily: FONT_FAMILIES.serif,
     fontSize: 22,
-    lineHeight: 32,
+    lineHeight: 34,
   },
   speakerMeta: {
     fontFamily: FONT_FAMILIES.mono,
     fontSize: 12,
   },
   ctaButton: {
-    marginTop: 6,
+    marginTop: 4,
     borderRadius: 999,
     minHeight: 48,
     alignItems: "center",
@@ -213,14 +311,16 @@ const styles = StyleSheet.create({
   },
   sectionTitle: {
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 16,
+    fontSize: 15,
     fontWeight: "600",
     marginBottom: 12,
+    letterSpacing: 0.2,
   },
   plansList: {
     gap: 12,
   },
   planCard: {
+    borderWidth: 1,
     borderRadius: 18,
     padding: 16,
     gap: 12,
@@ -237,7 +337,7 @@ const styles = StyleSheet.create({
   },
   planTitle: {
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 18,
+    fontSize: 17,
     lineHeight: 23,
     fontWeight: "600",
   },
@@ -258,6 +358,16 @@ const styles = StyleSheet.create({
     fontFamily: FONT_FAMILIES.ui,
     fontSize: 15,
     fontWeight: "600",
+  },
+  planTrack: {
+    height: 5,
+    borderRadius: 999,
+    overflow: "hidden",
+    width: "100%",
+  },
+  planFill: {
+    height: "100%",
+    borderRadius: 999,
   },
   todayRow: {
     flexDirection: "row",

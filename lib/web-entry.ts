@@ -18,6 +18,9 @@ interface RenderRootModule {
 function bootChunked(): void {
   const steps: readonly (() => void)[] = [
     () => {
+      require("scheduler");
+    },
+    () => {
       require("react");
     },
     () => {
@@ -28,6 +31,9 @@ function bootChunked(): void {
     },
     () => {
       require("react-native-web/dist/exports/StyleSheet");
+    },
+    () => {
+      require("react-native-web/dist/modules/createDOMProps");
     },
     () => {
       require("react-native-web/dist/exports/View");
@@ -58,6 +64,33 @@ function bootChunked(): void {
     },
     () => {
       require("expo-router/build/ExpoRoot");
+    },
+    () => {
+      require("./theme");
+    },
+    () => {
+      require("./storage");
+    },
+    () => {
+      require("./gita-catalog");
+    },
+    () => {
+      require("./state");
+    },
+    () => {
+      require("../components/Icons");
+    },
+    () => {
+      require("../components/SacredHalo");
+    },
+    () => {
+      require("../components/ChapterRing");
+    },
+    () => {
+      require("../components/PageShell");
+    },
+    () => {
+      require("../components/ChaptersHome");
     },
     () => {
       require("expo-router/build/qualified-entry");

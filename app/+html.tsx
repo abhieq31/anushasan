@@ -26,45 +26,55 @@ const BASE_CSS = `
 }
 :root {
   color-scheme: dark;
-  --bg-bg: #000000;
-  --bg-surface: #1C1D1F;
-  --bg-surface-elevated: #26282B;
-  --bg-featured: #0F2734;
-  --bg-pill: #163342;
-  --bg-ink: #F5F6F8;
-  --bg-muted: #9EA3AB;
-  --bg-rule: #2C2E33;
-  --bg-accent: #38BDF8;
-  --bg-on-accent: #04121A;
+  --bg-bg: #030508;
+  --bg-surface: #101620;
+  --bg-surface-elevated: #182130;
+  --bg-featured: #0B1E2D;
+  --bg-pill: #122B3E;
+  --bg-ink: #F4F7FB;
+  --bg-muted: #9AA8BA;
+  --bg-rule: #223042;
+  --bg-accent: #4CC9FF;
+  --bg-gold: #F5C469;
+  --bg-halo: rgba(76, 201, 255, 0.14);
+  --bg-on-accent: #03131D;
 }
 html[data-theme="light"] {
   color-scheme: light;
-  --bg-bg: #F5F7FA;
+  --bg-bg: #F6F4EE;
   --bg-surface: #FFFFFF;
-  --bg-surface-elevated: #E8EEF4;
-  --bg-featured: #E6F4FB;
-  --bg-pill: #DCEEF8;
-  --bg-ink: #111315;
-  --bg-muted: #525860;
-  --bg-rule: #DDE3EA;
-  --bg-accent: #035E91;
+  --bg-surface-elevated: #ECEAE2;
+  --bg-featured: #EAF3F9;
+  --bg-pill: #DCECF7;
+  --bg-ink: #12161C;
+  --bg-muted: #4F5965;
+  --bg-rule: #D8D6CE;
+  --bg-accent: #035C8E;
+  --bg-gold: #7A5208;
+  --bg-halo: rgba(3, 92, 142, 0.11);
   --bg-on-accent: #FFFFFF;
 }
 html[data-theme="dark"] {
   color-scheme: dark;
-  --bg-bg: #000000;
-  --bg-surface: #1C1D1F;
-  --bg-surface-elevated: #26282B;
-  --bg-featured: #0F2734;
-  --bg-pill: #163342;
-  --bg-ink: #F5F6F8;
-  --bg-muted: #9EA3AB;
-  --bg-rule: #2C2E33;
-  --bg-accent: #38BDF8;
-  --bg-on-accent: #04121A;
+  --bg-bg: #030508;
+  --bg-surface: #101620;
+  --bg-surface-elevated: #182130;
+  --bg-featured: #0B1E2D;
+  --bg-pill: #122B3E;
+  --bg-ink: #F4F7FB;
+  --bg-muted: #9AA8BA;
+  --bg-rule: #223042;
+  --bg-accent: #4CC9FF;
+  --bg-gold: #F5C469;
+  --bg-halo: rgba(76, 201, 255, 0.14);
+  --bg-on-accent: #03131D;
 }
 *, *::before, *::after {
   box-sizing: border-box;
+}
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--bg-rule) transparent;
 }
 html, body, #root {
   margin: 0;
@@ -74,15 +84,29 @@ html, body, #root {
   color: var(--bg-ink);
   -webkit-font-smoothing: antialiased;
 }
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-rule);
+  border-radius: 999px;
+}
 a {
   color: inherit;
   text-decoration: none;
 }
 a, button, [role="button"], input, textarea {
-  transition: opacity 150ms ease;
+  transition: opacity 150ms ease, transform 150ms ease;
 }
 a:hover, button:hover, [role="button"]:hover {
   opacity: 0.9;
+}
+a:active, button:active, [role="button"]:active {
+  transform: scale(0.985);
 }
 :focus-visible {
   outline: 2px solid var(--bg-accent);
@@ -105,14 +129,21 @@ export default function RootHtml({ children }: PropsWithChildren) {
       <head>
         <meta charSet="utf-8" />
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1, viewport-fit=cover, shrink-to-fit=no"
+        />
         <title>Bhagavad Gita — Daily English Reader</title>
         <meta
           name="description"
-          content="Free, ad-free, offline Bhagavad Gita reader in English with daily verses and reading plans."
+          content="Free, ad-free, offline Bhagavad Gita reader in English with daily verses, reading plans, and zero-API GitAsk Q&A."
         />
         <meta name="anushasan-ssr-date" content={getServerExportDateKey()} />
-        <meta name="theme-color" content="#000000" />
+        <meta name="theme-color" content="#030508" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+        <meta name="apple-mobile-web-app-title" content="Bhagavad Gita" />
         <link rel="manifest" href="/manifest.json" />
         <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
         <link rel="apple-touch-icon" href="/icons/icon-192.png" />

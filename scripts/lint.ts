@@ -6,7 +6,10 @@ const ROOT = process.cwd();
 const SCAN_DIRS = ["app", "components", "lib", "scripts", "tests", "e2e"];
 const RUNTIME_DIRS = new Set(["app", "components", "lib"]);
 const ALLOWED_STATIC_ASSET_FETCHES = new Map<string, ReadonlySet<string>>([
-  ["lib/gita-loader.web.ts", new Set(["/data/gita.json", "/data/word-for-word.json"])],
+  [
+    "lib/gita-loader.web.ts",
+    new Set(["/data/gita.json", "/data/word-for-word.json", "/data/sandesh-concerns.json"]),
+  ],
   ["lib/sandesh-embedder.web.ts", new Set(["/data/sandesh-embeddings.i8"])],
 ]);
 

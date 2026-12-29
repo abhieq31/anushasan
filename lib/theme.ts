@@ -1,5 +1,8 @@
+import { createContext, useContext } from "react";
 import { Platform, useColorScheme } from "react-native";
 import type { FontScale, ThemePreference } from "./types";
+
+export const ThemePreferenceContext = createContext<ThemePreference>("dark");
 
 export interface Palette {
   mode: "light" | "dark";
@@ -12,34 +15,40 @@ export interface Palette {
   muted: string;
   rule: string;
   accent: string;
+  gold: string;
+  halo: string;
   onAccent: string;
 }
 
 export const DARK_PALETTE: Palette = {
   mode: "dark",
-  bg: "#000000",
-  surface: "#1C1D1F",
-  surfaceElevated: "#26282B",
-  featuredBg: "#0F2734",
-  pillBg: "#163342",
-  ink: "#F5F6F8",
-  muted: "#9EA3AB",
-  rule: "#2C2E33",
-  accent: "#38BDF8",
-  onAccent: "#04121A",
+  bg: "#030508",
+  surface: "#101620",
+  surfaceElevated: "#182130",
+  featuredBg: "#0B1E2D",
+  pillBg: "#122B3E",
+  ink: "#F4F7FB",
+  muted: "#9AA8BA",
+  rule: "#223042",
+  accent: "#4CC9FF",
+  gold: "#F5C469",
+  halo: "rgba(76, 201, 255, 0.14)",
+  onAccent: "#03131D",
 };
 
 export const LIGHT_PALETTE: Palette = {
   mode: "light",
-  bg: "#F5F7FA",
+  bg: "#F6F4EE",
   surface: "#FFFFFF",
-  surfaceElevated: "#E8EEF4",
-  featuredBg: "#E6F4FB",
-  pillBg: "#DCEEF8",
-  ink: "#111315",
-  muted: "#525860",
-  rule: "#DDE3EA",
-  accent: "#035E91",
+  surfaceElevated: "#ECEAE2",
+  featuredBg: "#EAF3F9",
+  pillBg: "#DCECF7",
+  ink: "#12161C",
+  muted: "#4F5965",
+  rule: "#D8D6CE",
+  accent: "#035C8E",
+  gold: "#7A5208",
+  halo: "rgba(3, 92, 142, 0.11)",
   onAccent: "#FFFFFF",
 };
 
@@ -54,6 +63,8 @@ const WEB_CSS_PALETTE: Palette = {
   muted: "var(--bg-muted)",
   rule: "var(--bg-rule)",
   accent: "var(--bg-accent)",
+  gold: "var(--bg-gold)",
+  halo: "var(--bg-halo)",
   onAccent: "var(--bg-on-accent)",
 };
 
@@ -82,10 +93,12 @@ export const FONT_SCALE_MULTIPLIER: Readonly<Record<FontScale, number>> = {
 
 export function useTheme(override?: ThemePreference): Palette {
   const scheme = useColorScheme();
+  const contextPref = useContext(ThemePreferenceContext);
   if (Platform.OS === "web") {
     return WEB_CSS_PALETTE;
   }
-  if (override === "light") return LIGHT_PALETTE;
-  if (override === "dark") return DARK_PALETTE;
+  const pref = override ?? contextPref;
+  if (pref === "light") return LIGHT_PALETTE;
+  if (pref === "dark") return DARK_PALETTE;
   return scheme === "light" ? LIGHT_PALETTE : DARK_PALETTE;
 }

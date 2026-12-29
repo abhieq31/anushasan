@@ -1,14 +1,17 @@
 import { Link, useLocalSearchParams, useRouter } from "expo-router";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ComponentRef } from "react";
 import { PanResponder, Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
   BackArrowIcon,
   ChevronIcon,
+  FocusIcon,
   HeartIcon,
   ShareIcon,
   SlidersIcon,
 } from "../../components/Icons";
 import { PageShell } from "../../components/PageShell";
+import { SacredHalo } from "../../components/SacredHalo";
 import { formatEnglishWordMeanings } from "../../lib/english-wfw";
 import { CHAPTERS_BY_NUMBER, getAdjacentVerseId, parseVerseId } from "../../lib/gita-catalog";
 import { getBundledVerseSync, loadVerseById, loadWordForWordById } from "../../lib/gita-loader";
@@ -37,6 +40,7 @@ const FONT_OPTIONS: readonly { key: FontScale; label: string; aria: string }[] =
 export default function VerseReaderScreen() {
   const palette = useTheme();
   const isWeb = Platform.OS === "web";
+  const insets = useSafeAreaInsets();
   const router = useRouter();
   const params = useLocalSearchParams<{ id?: string }>();
   const id = typeof params.id === "string" ? params.id : "";
@@ -56,6 +60,42 @@ export default function VerseReaderScreen() {
   const [wfwState, setWfwState] = useState<AsyncWfwState | null>(null);
   const [showWordMeanings, setShowWordMeanings] = useState(true);
   const [showDisplayControls, setShowDisplayControls] = useState(false);
+  const [focusMode, setFocusMode] = useState(false);
+  const [toastMsg, setToastMsg] = useState<string | null>(null);
+
+  const verseStripRef = useRef<ComponentRef<typeof ScrollView> | null>(null);
+  const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const showToast = useCallback((message: string): void => {
+    setToastMsg(message);
+    if (toastTimerRef.current !== null) {
+      clearTimeout(toastTimerRef.current);
+    }
+    toastTimerRef.current = setTimeout(() => {
+      setToastMsg(null);
+      toastTimerRef.current = null;
+    }, 1800);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current !== null) {
+        clearTimeout(toastTimerRef.current);
+      }
+    };
+  }, []);
+
+  const scrollToActiveVerse = useCallback((): void => {
+    if (!parsed) return;
+    verseStripRef.current?.scrollTo({
+      x: Math.max(0, (parsed.verse - 1) * 82 - 100),
+      animated: false,
+    });
+  }, [parsed]);
+
+  useEffect(() => {
+    scrollToActiveVerse();
+  }, [scrollToActiveVerse, focusMode]);
 
   useEffect(() => {
     if (!hasValidId) return;
@@ -129,7 +169,7 @@ export default function VerseReaderScreen() {
     [router]
   );
 
-  // Keyboard arrow navigation on web
+  // Keyboard arrow navigation & Escape to exit Focus mode on web
   useEffect(() => {
     if (!isWeb || typeof window === "undefined") {
       return;
@@ -138,7 +178,10 @@ export default function VerseReaderScreen() {
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       const target = event.target as HTMLElement | null;
       if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
-      if (event.key === "ArrowLeft" && prevId) {
+      if (event.key === "Escape") {
+        setFocusMode(false);
+        setShowDisplayControls(false);
+      } else if (event.key === "ArrowLeft" && prevId) {
         event.preventDefault();
         goToVerse(prevId);
       } else if (event.key === "ArrowRight" && nextId) {
@@ -179,7 +222,12 @@ export default function VerseReaderScreen() {
     return (
       <PageShell activeTab="home">
         <View style={styles.topBar}>
-          <Link href="/" accessibilityRole="link" accessibilityLabel="Back to Chapters" style={styles.iconBtn}>
+          <Link
+            href="/"
+            accessibilityRole="link"
+            accessibilityLabel="Back to Chapters"
+            style={styles.iconBtn}
+          >
             <View style={styles.iconCenter}>
               <BackArrowIcon color={palette.ink} />
             </View>
@@ -196,85 +244,136 @@ export default function VerseReaderScreen() {
     );
   }
 
+  const chapterPositionPct = Math.min(100, (parsed.verse / chapterInfo.verseCount) * 100);
+
   return (
     <View style={[styles.screenRoot, { backgroundColor: palette.bg }]}>
       <PageShell activeTab="home" hideBottomBar>
-        {/* Top Bar matching Reference Screenshot 4 */}
-        <View style={styles.topBar}>
-          <Link
-            href={`/chapters/${parsed.chapter}`}
-            accessibilityRole="link"
-            accessibilityLabel={`Back to Chapter ${parsed.chapter}`}
-            style={styles.iconBtn}
-          >
-            <View style={styles.iconCenter}>
-              <BackArrowIcon color={palette.ink} />
-            </View>
-          </Link>
-
-          <Text
-            accessibilityRole="header"
-            numberOfLines={1}
-            style={[styles.topTitle, { color: palette.ink }]}
-            {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
-          >
-            {`Chapter ${parsed.chapter} - ${chapterInfo.titleEn}`}
-          </Text>
-        </View>
-
-        {/* Horizontal Verse Strip */}
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          style={[styles.stripScroll, { flexGrow: 0, flexShrink: 0, height: 46, borderBottomColor: palette.rule }]}
-          contentContainerStyle={styles.stripContent}
-        >
-          {verseNumbers.map((vNum) => {
-            const active = vNum === parsed.verse;
-            return (
+        {!focusMode ? (
+          <>
+            {/* Top Bar */}
+            <View style={styles.topBar}>
               <Link
-                key={vNum}
-                href={`/verse/${parsed.chapter}.${vNum}`}
+                href={`/chapters/${parsed.chapter}`}
                 accessibilityRole="link"
-                accessibilityLabel={`Verse ${vNum}`}
-                {...(isWeb && active ? ({ "aria-current": "page" } as Record<string, string>) : {})}
-                style={[
-                  styles.stripTab,
-                  {
-                    borderBottomColor: active ? palette.ink : "transparent",
-                  },
-                ]}
+                accessibilityLabel={`Back to Chapter ${parsed.chapter}`}
+                style={styles.iconBtn}
               >
-                <Text
-                  style={[
-                    styles.stripLabel,
-                    {
-                      color: active ? palette.ink : palette.muted,
-                      fontWeight: active ? "600" : "400",
-                    },
-                  ]}
-                >
-                  {`Verse ${vNum}`}
-                </Text>
+                <View style={styles.iconCenter}>
+                  <BackArrowIcon color={palette.ink} />
+                </View>
               </Link>
-            );
-          })}
-        </ScrollView>
 
-        <View style={styles.bodyWrap} {...panResponder.panHandlers}>
+              <Text
+                accessibilityRole="header"
+                numberOfLines={1}
+                style={[styles.topTitle, { color: palette.ink }]}
+                {...(isWeb ? ({ "aria-level": 1 } as Record<string, number>) : {})}
+              >
+                {`Chapter ${parsed.chapter} - ${chapterInfo.titleEn}`}
+              </Text>
+            </View>
+
+            {/* Horizontal Verse Strip */}
+            <ScrollView
+              ref={verseStripRef}
+              horizontal
+              showsHorizontalScrollIndicator={false}
+              onLayout={scrollToActiveVerse}
+              style={[
+                styles.stripScroll,
+                { flexGrow: 0, flexShrink: 0, height: 46, borderBottomColor: palette.rule },
+              ]}
+              contentContainerStyle={styles.stripContent}
+            >
+              {verseNumbers.map((vNum) => {
+                const active = vNum === parsed.verse;
+                return (
+                  <Link
+                    key={vNum}
+                    href={`/verse/${parsed.chapter}.${vNum}`}
+                    accessibilityRole="link"
+                    accessibilityLabel={`Verse ${vNum}`}
+                    {...(isWeb && active
+                      ? ({ "aria-current": "page" } as Record<string, string>)
+                      : {})}
+                    style={[
+                      styles.stripTab,
+                      {
+                        borderBottomColor: active ? palette.accent : "transparent",
+                      },
+                    ]}
+                  >
+                    <Text
+                      style={[
+                        styles.stripLabel,
+                        {
+                          color: active ? palette.ink : palette.muted,
+                          fontWeight: active ? "600" : "400",
+                        },
+                      ]}
+                    >
+                      {`Verse ${vNum}`}
+                    </Text>
+                  </Link>
+                );
+              })}
+            </ScrollView>
+          </>
+        ) : null}
+
+        <View
+          style={[styles.bodyWrap, focusMode ? styles.bodyWrapFocus : undefined]}
+          {...panResponder.panHandlers}
+        >
           {errorMsg ? (
-            <View style={[styles.featuredCard, { backgroundColor: palette.surface }]}>
+            <View
+              style={[
+                styles.featuredCard,
+                { backgroundColor: palette.surface, borderColor: palette.rule },
+              ]}
+            >
               <Text style={[styles.body, { color: palette.ink }]}>{errorMsg}</Text>
             </View>
           ) : verse === null ? (
-            <View style={[styles.featuredCard, { backgroundColor: palette.surface }]}>
+            <View
+              style={[
+                styles.featuredCard,
+                { backgroundColor: palette.surface, borderColor: palette.rule },
+              ]}
+            >
               <Text style={[styles.metaMono, { color: palette.muted }]}>Loading verse…</Text>
             </View>
           ) : (
             <>
-              {/* Featured English Verse Card */}
-              <View style={[styles.featuredCard, { backgroundColor: palette.featuredBg }]}>
-                <Text style={[styles.speakerEyebrow, { color: palette.accent }]}>
+              {/* Chapter Position Hairline */}
+              <View style={[styles.positionTrack, { backgroundColor: palette.pillBg }]}>
+                <View
+                  style={[
+                    styles.positionFill,
+                    { width: `${chapterPositionPct}%`, backgroundColor: palette.accent },
+                  ]}
+                />
+              </View>
+
+              {/* Featured Sanctuary Verse Card */}
+              <View
+                style={[
+                  styles.featuredCard,
+                  focusMode ? styles.featuredCardFocus : undefined,
+                  { backgroundColor: palette.featuredBg, borderColor: palette.rule },
+                ]}
+              >
+                <SacredHalo
+                  size={focusMode ? 260 : 204}
+                  style={focusMode ? styles.haloFocus : styles.haloNormal}
+                />
+                <Text
+                  style={[
+                    styles.speakerEyebrow,
+                    { color: palette.accent },
+                  ]}
+                >
                   {`${verse.speaker} said · Chapter ${verse.chapter}, Verse ${verse.verse}`}
                 </Text>
                 <Text
@@ -283,77 +382,115 @@ export default function VerseReaderScreen() {
                     styles.verseEnglish,
                     {
                       color: palette.ink,
-                      fontSize: Math.round(22 * scale),
-                      lineHeight: Math.round(33 * scale),
+                      fontSize: Math.round((focusMode ? 25 : 22) * scale),
+                      lineHeight: Math.round((focusMode ? 39 : 34) * scale),
                     },
                   ]}
                 >
                   {verse.translation_en}
                 </Text>
-              </View>
-
-              {/* Collapsible English Word-by-Word Meanings Section */}
-              <View style={styles.meaningsSection}>
-                <Pressable
-                  accessibilityRole="button"
-                  {...(isWeb
-                    ? ({ "aria-expanded": showWordMeanings } as Record<string, boolean>)
-                    : {})}
-                  onPress={() => setShowWordMeanings((prev) => !prev)}
-                  style={styles.collapseHeader}
-                >
-                  <Text style={[styles.collapseTitle, { color: palette.accent }]}>
-                    Word-by-word meaning
+                {focusMode ? (
+                  <Text style={[styles.focusHint, { color: palette.muted }]}>
+                    {`${chapterInfo.titleEn} · Press focus icon or Esc to exit`}
                   </Text>
-                  <ChevronIcon
-                    color={palette.accent}
-                    direction={showWordMeanings ? "up" : "down"}
-                    size={16}
-                  />
-                </Pressable>
-
-                {showWordMeanings ? (
-                  <View style={styles.meaningsBody}>
-                    {englishMeanings.length > 0 ? (
-                      <Text
-                        selectable
-                        style={[
-                          styles.meaningsText,
-                          {
-                            color: palette.ink,
-                            fontSize: Math.round(17 * scale),
-                            lineHeight: Math.round(28 * scale),
-                          },
-                        ]}
-                      >
-                        {englishMeanings.join(" · ")}
-                      </Text>
-                    ) : (
-                      <Text style={[styles.metaMono, { color: palette.muted }]}>
-                        Loading word meanings…
-                      </Text>
-                    )}
-
-                    <Text style={[styles.attribution, { color: palette.muted }]}>
-                      Translation: Annie Besant, 4th ed. (1922, public domain). Word meanings:
-                      Bhagavan Das (1905, public domain).
-                    </Text>
-                  </View>
                 ) : null}
               </View>
+
+              {/* Collapsible English Word-by-Word Lexicon Chips */}
+              {!focusMode ? (
+                <View style={styles.meaningsSection}>
+                  <Pressable
+                    accessibilityRole="button"
+                    {...(isWeb
+                      ? ({ "aria-expanded": showWordMeanings } as Record<string, boolean>)
+                      : {})}
+                    onPress={() => setShowWordMeanings((prev) => !prev)}
+                    style={styles.collapseHeader}
+                  >
+                    <Text style={[styles.collapseTitle, { color: palette.accent }]}>
+                      Word-by-word meaning
+                    </Text>
+                    <ChevronIcon
+                      color={palette.accent}
+                      direction={showWordMeanings ? "up" : "down"}
+                      size={16}
+                    />
+                  </Pressable>
+
+                  {showWordMeanings ? (
+                    <View style={styles.meaningsBody}>
+                      {englishMeanings.length > 0 ? (
+                        <View style={styles.lexiconGrid}>
+                          {englishMeanings.map((meaning, idx) => (
+                            <View
+                              key={`${idx}-${meaning}`}
+                              style={[
+                                styles.lexiconChip,
+                                {
+                                  backgroundColor: palette.surface,
+                                  borderColor: palette.rule,
+                                },
+                              ]}
+                            >
+                              <Text style={[styles.lexiconIndex, { color: palette.muted }]}>
+                                {String(idx + 1)}
+                              </Text>
+                              <Text
+                                selectable
+                                style={[
+                                  styles.lexiconWord,
+                                  {
+                                    color: palette.ink,
+                                    fontSize: Math.round(16 * scale),
+                                    lineHeight: Math.round(22 * scale),
+                                  },
+                                ]}
+                              >
+                                {meaning}
+                              </Text>
+                            </View>
+                          ))}
+                        </View>
+                      ) : (
+                        <Text style={[styles.metaMono, { color: palette.muted }]}>
+                          Loading word meanings…
+                        </Text>
+                      )}
+
+                      <Text style={[styles.attribution, { color: palette.muted }]}>
+                        Translation: Annie Besant, 4th ed. (1922, public domain). Word meanings:
+                        Bhagavan Das (1905, public domain).
+                      </Text>
+                    </View>
+                  ) : null}
+                </View>
+              ) : null}
             </>
           )}
         </View>
       </PageShell>
 
-      {/* Floating Bottom Display Popover + Pill matching Reference Screenshot 4 */}
+      {/* Floating Bottom Toast, Display Popover + Pill */}
       <View
         style={[
           styles.floatingWrap,
           isWeb ? styles.floatingWrapWeb : undefined,
+          { bottom: isWeb ? 20 : Math.max(20, insets.bottom + 12) },
         ]}
         pointerEvents="box-none"
       >
+        {toastMsg ? (
+          <View
+            pointerEvents="none"
+            style={[
+              styles.toastPill,
+              { backgroundColor: palette.surfaceElevated, borderColor: palette.rule },
+            ]}
+          >
+            <Text style={[styles.toastText, { color: palette.ink }]}>{toastMsg}</Text>
+          </View>
+        ) : null}
+
         {showDisplayControls ? (
           <View
             style={[
@@ -447,10 +584,18 @@ export default function VerseReaderScreen() {
             accessibilityLabel="Save verse"
             accessibilityState={isWeb ? undefined : { checked: isBookmarked }}
             {...(isWeb ? ({ "aria-pressed": isBookmarked } as Record<string, boolean>) : {})}
-            onPress={() => toggleBookmark(id)}
+            onPress={() => {
+              const wasSaved = isBookmarked;
+              toggleBookmark(id);
+              showToast(wasSaved ? "Removed from saved" : "Saved to bookmarks");
+            }}
             style={styles.pillBtn}
           >
-            <HeartIcon color={palette.accent} filled={isBookmarked} size={20} />
+            <HeartIcon
+              color={isBookmarked ? palette.gold : palette.accent}
+              filled={isBookmarked}
+              size={20}
+            />
           </Pressable>
 
           <Pressable
@@ -463,7 +608,11 @@ export default function VerseReaderScreen() {
                 verse,
                 eyebrow: `Chapter ${parsed.chapter} · ${chapterInfo.titleEn}`,
                 dark: state.settings.themePreference !== "light",
-              }).catch(() => {});
+              })
+                .then(() => {
+                  showToast("Share card ready");
+                })
+                .catch(() => {});
             }}
             style={[styles.pillBtn, verse === null ? { opacity: 0.45 } : undefined]}
           >
@@ -473,11 +622,28 @@ export default function VerseReaderScreen() {
           <Pressable
             accessibilityRole="button"
             accessibilityLabel="Display options"
-            {...(isWeb ? ({ "aria-expanded": showDisplayControls } as Record<string, boolean>) : {})}
+            {...(isWeb
+              ? ({ "aria-expanded": showDisplayControls } as Record<string, boolean>)
+              : {})}
             onPress={() => setShowDisplayControls((prev) => !prev)}
             style={styles.pillBtn}
           >
             <SlidersIcon color={palette.accent} size={20} />
+          </Pressable>
+
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Focus mode"
+            accessibilityState={isWeb ? undefined : { checked: focusMode }}
+            {...(isWeb ? ({ "aria-pressed": focusMode } as Record<string, boolean>) : {})}
+            onPress={() => setFocusMode((prev) => !prev)}
+            style={styles.pillBtn}
+          >
+            <FocusIcon
+              color={focusMode ? palette.gold : palette.accent}
+              active={focusMode}
+              size={20}
+            />
           </Pressable>
 
           <Pressable
@@ -544,7 +710,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     marginHorizontal: -16,
     paddingHorizontal: 16,
-    marginBottom: 18,
+    marginBottom: 16,
   },
   stripContent: {
     flexDirection: "row",
@@ -563,23 +729,61 @@ const styles = StyleSheet.create({
     fontSize: 14,
   },
   bodyWrap: {
-    gap: 22,
+    gap: 18,
     paddingBottom: 24,
   },
+  bodyWrapFocus: {
+    paddingTop: 52,
+    gap: 16,
+  },
+  positionTrack: {
+    height: 3,
+    borderRadius: 999,
+    overflow: "hidden",
+    width: "100%",
+  },
+  positionFill: {
+    height: "100%",
+    borderRadius: 999,
+  },
   featuredCard: {
-    borderRadius: 18,
-    padding: 20,
-    gap: 12,
+    borderWidth: 1,
+    borderRadius: 22,
+    padding: 22,
+    gap: 14,
+    overflow: "hidden",
+    position: "relative",
+  },
+  featuredCardFocus: {
+    paddingVertical: 34,
+    paddingHorizontal: 26,
+    gap: 20,
+  },
+  haloNormal: {
+    position: "absolute",
+    right: -52,
+    top: -54,
+  },
+  haloFocus: {
+    position: "absolute",
+    right: -68,
+    top: -68,
   },
   speakerEyebrow: {
-    fontFamily: FONT_FAMILIES.ui,
-    fontSize: 14,
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
     fontWeight: "600",
+    letterSpacing: 0.2,
   },
   verseEnglish: {
     fontFamily: FONT_FAMILIES.serif,
     fontSize: 22,
-    lineHeight: 33,
+    lineHeight: 34,
+  },
+  focusHint: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 11,
+    marginTop: 6,
   },
   meaningsSection: {
     gap: 12,
@@ -594,16 +798,34 @@ const styles = StyleSheet.create({
   },
   collapseTitle: {
     fontFamily: FONT_FAMILIES.ui,
-    fontSize: 16,
+    fontSize: 15,
     fontWeight: "600",
   },
   meaningsBody: {
-    gap: 18,
+    gap: 16,
   },
-  meaningsText: {
+  lexiconGrid: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: 8,
+  },
+  lexiconChip: {
+    flexDirection: "row",
+    alignItems: "baseline",
+    gap: 7,
+    borderWidth: 1,
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+  },
+  lexiconIndex: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 11,
+  },
+  lexiconWord: {
     fontFamily: FONT_FAMILIES.serif,
-    fontSize: 17,
-    lineHeight: 28,
+    fontSize: 16,
+    lineHeight: 22,
   },
   attribution: {
     fontFamily: FONT_FAMILIES.ui,
@@ -631,6 +853,17 @@ const styles = StyleSheet.create({
   floatingWrapWeb: {
     position: "fixed" as "absolute",
     zIndex: 50,
+  },
+  toastPill: {
+    borderWidth: 1,
+    borderRadius: 999,
+    paddingHorizontal: 16,
+    paddingVertical: 8,
+  },
+  toastText: {
+    fontFamily: FONT_FAMILIES.mono,
+    fontSize: 12,
+    fontWeight: "600",
   },
   popover: {
     flexDirection: "row",
@@ -668,12 +901,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
     borderWidth: 1,
     borderRadius: 999,
-    paddingHorizontal: 10,
+    paddingHorizontal: 8,
     paddingVertical: 4,
-    gap: 4,
+    gap: 2,
   },
   pillBtn: {
-    width: 48,
+    width: 44,
     height: 44,
     alignItems: "center",
     justifyContent: "center",

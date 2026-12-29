@@ -23,6 +23,7 @@ import {
   loadAppState,
   saveAppState,
 } from "./storage";
+import { ThemePreferenceContext } from "./theme";
 import type { AppStateV1, DailyLogEntry, UserSettings } from "./types";
 
 interface NightlyReportInput {
@@ -132,6 +133,14 @@ export function AppStateProvider({ children }: PropsWithChildren) {
     } else {
       document.documentElement.dataset.theme = pref;
     }
+    const resolvedLight =
+      pref === "light" ||
+      (pref === "system" &&
+        typeof window !== "undefined" &&
+        Boolean(window.matchMedia?.("(prefers-color-scheme: light)").matches));
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", resolvedLight ? "#F6F4EE" : "#030508");
   }, [state.settings.themePreference]);
 
   const commit = useCallback((next: AppStateV1): void => {
@@ -378,7 +387,13 @@ export function AppStateProvider({ children }: PropsWithChildren) {
     ]
   );
 
-  return <AppStateContext.Provider value={value}>{children}</AppStateContext.Provider>;
+  return (
+    <AppStateContext.Provider value={value}>
+      <ThemePreferenceContext.Provider value={state.settings.themePreference}>
+        {children}
+      </ThemePreferenceContext.Provider>
+    </AppStateContext.Provider>
+  );
 }
 
 export function useAppState(): AppStateContextValue {

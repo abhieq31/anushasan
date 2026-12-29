@@ -1,5 +1,6 @@
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
+import { Platform } from "react-native";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { useAppFonts } from "../lib/fonts";
 import { AppStateProvider, useAppState } from "../lib/state";
@@ -11,11 +12,15 @@ function NativeShell() {
 
   return (
     <>
-      <StatusBar style={palette.mode === "dark" ? "light" : "dark"} />
+      <StatusBar style={palette.mode === "dark" ? "light" : "dark"} animated />
       <Stack
         screenOptions={{
           headerShown: false,
           contentStyle: { backgroundColor: palette.bg },
+          animation: Platform.OS === "ios" ? "default" : "fade_from_bottom",
+          gestureEnabled: true,
+          navigationBarColor: palette.bg,
+          statusBarStyle: palette.mode === "dark" ? "light" : "dark",
         }}
       />
     </>

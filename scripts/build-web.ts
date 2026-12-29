@@ -46,6 +46,12 @@ const srcWfw = fs.readFileSync(DATA_WFW);
 if (!fs.existsSync(DIST_WFW) || Buffer.compare(srcWfw, fs.readFileSync(DIST_WFW)) !== 0) {
   fs.writeFileSync(DIST_WFW, srcWfw);
 }
+const DATA_CONCERNS = path.join(ROOT, "data", "sandesh-concerns.json");
+const DIST_CONCERNS = path.join(DIST_DIR, "data", "sandesh-concerns.json");
+const srcConcerns = fs.readFileSync(DATA_CONCERNS);
+if (!fs.existsSync(DIST_CONCERNS) || Buffer.compare(srcConcerns, fs.readFileSync(DIST_CONCERNS)) !== 0) {
+  fs.writeFileSync(DIST_CONCERNS, srcConcerns);
+}
 
 // 2b. Copy approved web fonts to dist/fonts/ for native CSS @font-face loading (no expo-font runtime on web)
 const FONT_COPIES: readonly { src: string; dest: string }[] = [
@@ -120,6 +126,7 @@ for (const full of allFiles) {
     rel === "manifest.json" ||
     rel === "data/gita.json" ||
     rel === "data/word-for-word.json" ||
+    rel === "data/sandesh-concerns.json" ||
     rel.endsWith(".js") ||
     rel.endsWith(".css") ||
     rel.endsWith(".ttf") ||
